@@ -6,7 +6,9 @@ Binary landet unter: **`/usr/local/bin/ppc-contact`**
 Config: **`/etc/ppc-contact/config.yaml`**
 
 **Gesamte PPCWeb-Server-Installation / Updates (Website + Stack):**  
-→ [`INSTALL_PPCWEB.md`](INSTALL_PPCWEB.md)
+→ [`INSTALL_PPCWEB.md`](INSTALL_PPCWEB.md)  
+**Proxy `/api/` für ALTCHA (SeDat / Nginx / Apache):**  
+→ [`PROXY_ALTCHA.md`](PROXY_ALTCHA.md)
 
 Ja: **`git clone` (bzw. später `git pull`) ist der empfohlene Weg.**  
 Sie klonen das ganze PPCWeb-Repo; gebaut wird nur der Unterordner `server/contact-bridge/`.

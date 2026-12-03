@@ -1,0 +1,99 @@
+# SeDat – Beispielrouting für PPCWeb / ALTCHA / ppc-contact
+# Schema: SeDat schema_version = 1 (siehe https://github.com/WPreier/sedat docs/CONFIG.md)
+#
+# Zweck:
+#   https://ppc.at/api/*  → http://127.0.0.1:8690  (ppc-contact: ALTCHA + Kontakt)
+#   https://ppc.at/*      → http://127.0.0.1:9080  (Seda: theweb/)
+#
+# Einbindung: relevante [[routes.hosts]]-Blöcke in Ihre /etc/sedat/*.toml mergen,
+# validieren (--validate), dann reload laut SeDat OPERATIONS.md.
+# NICHT blind die ganze Datei als alleinige Prod-Config verwenden.
+
+schema_version = 1
+
+[server]
+listen = "0.0.0.0:80"
+listen_tls = "0.0.0.0:443"
+http_redirect_listen = "0.0.0.0:8081"
+user = "sedat"
+group = "sedat"
+state_dir = "/var/lib/sedat"
+admin_socket = "/run/sedat/admin.sock"
+metrics_listen = "127.0.0.1:9090"
+
+# TLS: entweder static oder ACME (eines aktiv)
+[tls]
+enabled = false
+# cert_path = "/etc/sedat/tls/fullchain.pem"
+# key_path  = "/etc/sedat/tls/privkey.pem"
+
+[acme]
+enabled = true
+directory = "production"   # zuerst staging testen
+email = "preier@ppc.at"
+domains = ["ppc.at", "www.ppc.at"]
+dns_provider = "file"
+dns_file = "/var/lib/sedat/acme-dns-challenge.txt"
+ari = true
+renew_days_before = 30
+
+# ─── ppc.at: API vor Static (längerer Prefix /api/) ───────────────────────────
+[[routes.hosts]]
+host = "ppc.at"
+
+[[routes.hosts.paths]]
+prefix = "/api/"
+upstream = "http://127.0.0.1:8690"
+upstream_allowlist = ["127.0.0.1"]
+
+[[routes.hosts.paths]]
+prefix = "/"
+upstream = "http://127.0.0.1:9080"
+upstream_allowlist = ["127.0.0.1"]
+
+# ─── www.ppc.at: gleiche Aufteilung ──────────────────────────────────────────
+[[routes.hosts]]
+host = "www.ppc.at"
+
+[[routes.hosts.paths]]
+prefix = "/api/"
+upstream = "http://127.0.0.1:8690"
+upstream_allowlist = ["127.0.0.1"]
+
+[[routes.hosts.paths]]
+prefix = "/"
+upstream = "http://127.0.0.1:9080"
+upstream_allowlist = ["127.0.0.1"]
+
+# PROXY v2 zum Upstream → ppc-contact sieht echte Client-IP (trust_real_ip: false)
+[proxy_protocol]
+outbound = "v2"
+inbound_enabled = false
+inbound_allowlist = []
+inbound_placement = "before_tls"
+
+[limits]
+max_connections = 1024
+max_header_bytes = 16384
+max_headers = 100
+# Kontakt-POST ≤ 64 KiB an der Bridge; hier Edge-Limit großzügig
+max_body_bytes = 1048576
+request_timeout_secs = 30
+idle_timeout_secs = 60
+rate_limit_per_ip = 100
+rate_limit_burst = 20
+
+[logging]
+level = "info"
+request_id = true
+request_id_header = "x-request-id"
+
+[hardening]
+landlock = "auto"
+seccomp = "auto"
+
+[embedded_docs]
+enabled = false
+
+[experimental]
+h3 = false

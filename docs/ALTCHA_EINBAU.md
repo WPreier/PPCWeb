@@ -2,7 +2,8 @@
 
 Stand: **2026-12-03** · Bezug: PPCWeb [`VERSION`](../VERSION)  
 Offizielle ALTCHA-Doku: https://altcha.org · Widget: https://github.com/altcha-org/altcha  
-Go-Lib (wie in PPCWeb): https://github.com/altcha-org/altcha-lib-go
+Go-Lib (wie in PPCWeb): https://github.com/altcha-org/altcha-lib-go  
+**Reverse-Proxy (SeDat / Nginx / Apache):** [`PROXY_ALTCHA.md`](PROXY_ALTCHA.md)
 
 Diese Anleitung beschreibt **wiederverwendbar**, wie das selbst gehostete ALTCHA-Captcha bei PPCWeb funktioniert und wie Sie es auf einer **anderen** Website nachbauen – ohne M-Con und ohne den gesamten `ppc-contact`-Stack.
 

@@ -9,7 +9,15 @@ Bei jeder Veröffentlichung:
 1. Patchnummer erhöhen (Datei `VERSION`)
 2. Eintrag hier mit **Datum** und **Versionsnummer** ergänzen
 3. Versionsnummer in `theweb/index.html` aktualisieren (`meta name="version"` und Footer)
-4. Git-Commit (und Tag optional: `v0.1.1.10`)
+4. Git-Commit (und Tag optional: `v0.2.0.2`)
+
+---
+
+## [0.2.0.2] – 2026-12-03
+
+### Added
+- Proxy-Beispiele für ALTCHA/ppc-contact: SeDat, Nginx, Apache unter `server/deploy/proxy/`
+- Doku `docs/PROXY_ALTCHA.md` (Routing `/api/`, Client-IP, Smoke-Tests)
 
 ---
 

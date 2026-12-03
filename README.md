@@ -13,6 +13,7 @@ Persönlicher IT-Dienstleister in Österreich: Administration und Security. Warm
 **Kontaktformular:** [`docs/KONTAKTFORMULAR.md`](docs/KONTAKTFORMULAR.md)  
 **ppc-contact installieren / kmbhelp-Update:** [`docs/INSTALL_PPC_CONTACT.md`](docs/INSTALL_PPC_CONTACT.md)  
 **tannbru ↔ ppc-contact Sync:** [`docs/BRIDGE_SYNC.md`](docs/BRIDGE_SYNC.md)  
+**Proxy ALTCHA (SeDat/Nginx/Apache):** [`docs/PROXY_ALTCHA.md`](docs/PROXY_ALTCHA.md)  
 **Security-Header:** [`docs/SECURITY_HEADERS.md`](docs/SECURITY_HEADERS.md)  
 **Neues Design „Warm“ (`theweb2/`):** [`docs/DESIGN_WARM.md`](docs/DESIGN_WARM.md)
 
@@ -22,6 +23,7 @@ Persönlicher IT-Dienstleister in Österreich: Administration und Security. Warm
 |---|---|
 | [`docs/INSTALL_PPCWEB.md`](docs/INSTALL_PPCWEB.md) | Neuer Server: installieren & updaten (Website + Vollstack) |
 | [`docs/ALTCHA_EINBAU.md`](docs/ALTCHA_EINBAU.md) | ALTCHA-Captcha in andere Websites einbauen |
+| [`docs/PROXY_ALTCHA.md`](docs/PROXY_ALTCHA.md) | SeDat / Nginx / Apache: `/api/` → ppc-contact |
 | [`DOKUMENTATION.md`](DOKUMENTATION.md) | Aufbau, Pflege, Deploy, Checklisten |
 | [`CHANGELOG.md`](CHANGELOG.md) | Alle Änderungen mit Datum und Versionsnummer |
 | [`VERSION`](VERSION) | Aktuelle Versionsnummer (eine Zeile) |

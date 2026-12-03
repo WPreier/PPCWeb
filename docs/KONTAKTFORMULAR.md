@@ -173,7 +173,9 @@ Inhalt von `theweb/` in das von Seda konfigurierte Root legen und Seda reloaden 
 
 ### 4.6 SeDat: `/api` routen
 
-In der SeDat-Konfiguration Path-Prefix `/api/` auf `http://127.0.0.1:8690` legen (siehe `server/deploy/sedat-ppc-snippet.toml` und SeDat `docs/CONFIG.md`). Danach SeDat reload.
+In der SeDat-Konfiguration Path-Prefix `/api/` auf `http://127.0.0.1:8690` legen.  
+**Vollständige Beispiele (SeDat / Nginx / Apache):** [`PROXY_ALTCHA.md`](PROXY_ALTCHA.md) und `server/deploy/proxy/`.  
+Danach SeDat reload.
 
 **Gesamttest von außen:**
 

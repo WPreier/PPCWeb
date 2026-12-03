@@ -162,7 +162,7 @@ SeDat soll später:
 1. `/*` → Seda (statisch)  
 2. `/api/` → `http://127.0.0.1:8690` (ppc-contact)  
 
-Hinweis: [`../server/deploy/sedat-ppc-snippet.toml`](../server/deploy/sedat-ppc-snippet.toml) und SeDat `docs/CONFIG.md`.
+Beispiele: [`PROXY_ALTCHA.md`](PROXY_ALTCHA.md) und `server/deploy/proxy/` (SeDat/Nginx/Apache).
 
 Ports von M-Con (`8687`/`8688`) und ppc-contact (`8690`) **nicht** öffentlich freigeben – nur Loopback.
 
@@ -419,4 +419,5 @@ Empfehlung langfristig: **Git auf dem Server** (Abschnitte 3–4) – Updates si
 | `server/deploy/smtp-forward.service` | Loopback-SMTP → Relay |
 | `server/deploy/mcon-ppc.yaml.example` | M-Con PPC-Ausschnitt |
 | `server/deploy/mcon-secrets.ppc.example.yaml` | Secrets-Vorlage |
-| `server/deploy/sedat-ppc-snippet.toml` | SeDat-Routing-Hinweis |
+| `server/deploy/proxy/` | SeDat / Nginx / Apache Beispiele für `/api/` → ppc-contact |
+| `docs/PROXY_ALTCHA.md` | Proxy-Doku ALTCHA |
