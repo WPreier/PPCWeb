@@ -47,6 +47,8 @@ M-Con verlangt HMAC-Signaturen. Das Secret darf **nie** im Browser liegen. Desha
 
 **Wahl:** ALTCHA v1 Proof-of-Work, Challenge von `ppc-contact`, Widget selbst unter `theweb/assets/js/altcha.min.js`.
 
+**Wiederverwendbarer Einbau in andere Websites (Minimalbeispiele):** [`ALTCHA_EINBAU.md`](ALTCHA_EINBAU.md)
+
 Zusätzlich (Defense in Depth):
 
 - Honeypot-Feld `website` (für Bots unsichtbar)

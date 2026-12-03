@@ -9,7 +9,14 @@ Bei jeder Veröffentlichung:
 1. Patchnummer erhöhen (Datei `VERSION`)
 2. Eintrag hier mit **Datum** und **Versionsnummer** ergänzen
 3. Versionsnummer in `theweb/index.html` aktualisieren (`meta name="version"` und Footer)
-4. Git-Commit (und Tag optional: `v0.1.1.8`)
+4. Git-Commit (und Tag optional: `v0.1.1.9`)
+
+---
+
+## [0.1.1.9] – 2026-12-03
+
+### Added
+- Doku `docs/ALTCHA_EINBAU.md`: ALTCHA-Captcha wiederverwendbar in andere Websites einbauen (Frontend, Go-/Node-Minimalbeispiel, Proxy, Checkliste)
 
 ---
 
