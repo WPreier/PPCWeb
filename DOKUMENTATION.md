@@ -118,7 +118,7 @@ Das ist **kein** geheimes Systemverzeichnis, sondern ein **Internet-Standard**:
  └─────── Major 0 (Aufbau / Redesign-Phase)
 ```
 
-Aktuell: **0.2.0.2** (Proxy-Doku ALTCHA; Design „Warm“ in `theweb2/`)
+Aktuell: **0.2.0.3** (Proxy-Doku ALTCHA; Design „Warm“ in `theweb2/`)
 
 ### Wo steht die Version?
 
@@ -245,6 +245,7 @@ Siehe auch `README.md` und `CHANGELOG.md`.
 
 | Version | Datum | Kurzbeschreibung |
 |---|---|---|
+| 0.2.0.3 | 2026-12-03 | CSP `worker-src … blob:` – ALTCHA hing bei „Wird geprüft…“ |
 | 0.2.0.2 | 2026-12-03 | Proxy-Beispiele SeDat/Nginx/Apache für ALTCHA (`docs/PROXY_ALTCHA.md`) |
 | 0.2.0.1 | 2026-12-03 | Neues Design „Warm“ in `theweb2/` ([`docs/DESIGN_WARM.md`](docs/DESIGN_WARM.md)) |
 | 0.1.1.10 | 2026-12-03 | ppc-contact = tannbru-Sicherheitsfixes + Bridge-Sync-Prozess |

@@ -1,6 +1,6 @@
 # Reverse-Proxy für ALTCHA / ppc-contact (SeDat · Nginx · Apache)
 
-Stand: **2026-12-03** · PPCWeb **0.2.0.2**
+Stand: **2026-12-03** · PPCWeb **0.2.0.3**
 
 Damit ALTCHA und das Kontaktformular funktionieren, muss der öffentliche
 Webserver **`/api/`** an **ppc-contact** (`127.0.0.1:8690`) weiterleiten.
@@ -155,6 +155,7 @@ sudo apachectl configtest && sudo systemctl reload apache2   # oder httpd
 | Symptom | Ursache | Fix |
 |---|---|---|
 | Challenge liefert HTML/404 | `/api/` zeigt auf Static | Prefix auf `:8690` |
+| Widget hängt bei „Wird geprüft…“ trotz Challenge `200` | CSP blockiert `blob:`-Worker | CSP: `worker-src 'self' blob:` (Meta + ggf. Nginx/`add_header`) |
 | `forbidden` beim POST | Origin fehlt in `allowed_origins` | Config ppc-contact |
 | Rate-Limit alle Clients gleich | IP immer `127.0.0.1` | PROXY oder `trust_real_ip: true` |
 

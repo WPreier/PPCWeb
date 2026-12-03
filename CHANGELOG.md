@@ -9,7 +9,17 @@ Bei jeder Veröffentlichung:
 1. Patchnummer erhöhen (Datei `VERSION`)
 2. Eintrag hier mit **Datum** und **Versionsnummer** ergänzen
 3. Versionsnummer in `theweb/index.html` aktualisieren (`meta name="version"` und Footer)
-4. Git-Commit (und Tag optional: `v0.2.0.2`)
+4. Git-Commit (und Tag optional: `v0.2.0.3`)
+
+---
+
+## [0.2.0.3] – 2026-12-03
+
+### Fixed
+- CSP: `worker-src 'self' blob:` – ALTCHA PoW-Worker wurden von der Policy blockiert; Widget blieb bei „Wird geprüft…“ trotz Challenge-HTTP-200 hängen (`theweb/` + `theweb2/`, `.htaccess`, `_headers`)
+
+### Changed
+- Nginx-Proxy-Beispiel und Doku (`SECURITY_HEADERS`, `PROXY_ALTCHA`) um ALTCHA/`blob:`-Hinweis ergänzt
 
 ---
 

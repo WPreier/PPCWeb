@@ -1,6 +1,6 @@
 # Security-Header & Maßnahmen (statische Seiten)
 
-Stand: PPCWeb **0.1.1.10**
+Stand: PPCWeb **0.2.0.3**
 
 Statische HTML-Seiten können Security-Header **nur eingeschränkt** selbst setzen. Wirkungsvoll sind:
 
@@ -22,6 +22,14 @@ Statische HTML-Seiten können Security-Header **nur eingeschränkt** selbst setz
 **Hinweis:** `X-Frame-Options`, `HSTS`, `Permissions-Policy`, `COOP/CORP`, `frame-ancestors` wirken **nur als HTTP-Header**, nicht zuverlässig als Meta.
 
 Aktuelle CSP erlaubt bewusst `'unsafe-inline'` für Scripts (JSON-LD auf der Startseite) und Styles (vorhandene `style="…"`-Attribute) sowie Bunny Fonts.
+
+**ALTCHA:** Das Widget startet Proof-of-Work in Web Workern aus `blob:`-URLs. Deshalb muss die CSP enthalten:
+
+```text
+worker-src 'self' blob:
+```
+
+Ohne `blob:` bleibt das Widget bei „Wird geprüft…“ hängen (Challenge-API kann trotzdem `200` liefern). Siehe auch [`PROXY_ALTCHA.md`](PROXY_ALTCHA.md).
 
 ---
 
