@@ -9,7 +9,26 @@ Bei jeder Veröffentlichung:
 1. Patchnummer erhöhen (Datei `VERSION`)
 2. Eintrag hier mit **Datum** und **Versionsnummer** ergänzen
 3. Versionsnummer in `theweb/index.html` aktualisieren (`meta name="version"` und Footer)
-4. Git-Commit (und Tag optional: `v0.1.1.9`)
+4. Git-Commit (und Tag optional: `v0.1.1.10`)
+
+---
+
+## [0.1.1.10] – 2026-12-03
+
+### Changed
+- `ppc-contact` an tannbru **0.1.0.2**-Sicherheitsfixes angeglichen (Shared Core)
+
+### Fixed
+- Client-IP: PROXY Protocol; `X-Real-IP` nur mit `trust_real_ip` + Loopback
+- `allowed_origins`: Requests ohne passenden Origin/Referer werden abgelehnt
+- ALTCHA-Challenge setzt `expires` aus `altcha_expires_seconds`
+- Rate-Limit: Token-Bucket (`rps`/`burst`) und Fenster (`per_ip_max`)
+- E-Mail nur als nackte Adresse (M-Con-kompatibel), HTML-Mail mit `<br>`
+
+### Added
+- `/version`, konfigurierbare `site_name` / Topics / M-Con-Tags
+- Doku `docs/BRIDGE_SYNC.md` + Skript `scripts/check-bridge-sync.ps1` (Prüfen vor Port, nur nach Rücksprache)
+- Build-Skripte setzen `main.Version` aus `VERSION`
 
 ---
 

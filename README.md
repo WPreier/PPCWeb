@@ -11,7 +11,8 @@ Persönlicher IT-Dienstleister in Österreich: Administration und Security. Warm
 **Neuinstallation / Update (Server):** [`docs/INSTALL_PPCWEB.md`](docs/INSTALL_PPCWEB.md)  
 **ALTCHA in andere Sites:** [`docs/ALTCHA_EINBAU.md`](docs/ALTCHA_EINBAU.md)  
 **Kontaktformular:** [`docs/KONTAKTFORMULAR.md`](docs/KONTAKTFORMULAR.md)  
-**ppc-contact installieren:** [`docs/INSTALL_PPC_CONTACT.md`](docs/INSTALL_PPC_CONTACT.md)  
+**ppc-contact installieren / kmbhelp-Update:** [`docs/INSTALL_PPC_CONTACT.md`](docs/INSTALL_PPC_CONTACT.md)  
+**tannbru ↔ ppc-contact Sync:** [`docs/BRIDGE_SYNC.md`](docs/BRIDGE_SYNC.md)  
 **Security-Header:** [`docs/SECURITY_HEADERS.md`](docs/SECURITY_HEADERS.md)
 
 ## Dokumentation

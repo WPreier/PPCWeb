@@ -76,7 +76,7 @@ sudo mkdir -p /opt/ppcweb
 sudo chown "$USER":"$USER" /opt/ppcweb
 git clone https://github.com/WPreier/PPCWeb.git /opt/ppcweb
 cd /opt/ppcweb
-git checkout v0.1.1.8    # feste Version; Tag an VERSION anpassen
+git checkout v0.1.1.10    # feste Version; Tag an VERSION anpassen
 ```
 
 Oder lokal auf Windows klonen und nur `theweb/` per SFTP hochladen.
@@ -121,7 +121,7 @@ Reihenfolge einhalten. Platzhalter ersetzen:
 | `IHR_USER` | SSH-Account auf dem Server |
 | `SERVER` | Hostname oder IP |
 | `/PFAD/SEDA/ROOT/` | Von Seda konfiguriertes Website-Root |
-| `v0.1.1.8` | Aktueller Release-Tag |
+| `v0.1.1.10` | Aktueller Release-Tag |
 
 ### 3.1 SSH und Basispakete
 
@@ -151,7 +151,7 @@ sudo mkdir -p /opt/ppcweb
 sudo chown "$USER":"$USER" /opt/ppcweb
 git clone https://github.com/WPreier/PPCWeb.git /opt/ppcweb
 cd /opt/ppcweb
-git checkout v0.1.1.8
+git checkout v0.1.1.10
 ```
 
 ### 3.3 Seda + SeDat installieren
@@ -277,7 +277,7 @@ Checkliste Ende: Abschnitt **6**.
 ```bash
 cd /opt/ppcweb
 git fetch --tags origin
-git checkout v0.1.1.8          # neuer Tag, oder:
+git checkout v0.1.1.10          # neuer Tag, oder:
 # git checkout main && git pull --ff-only
 ```
 
@@ -328,7 +328,7 @@ M-Con Secrets und Produktions-`mcon.yaml` nie blind aus dem Repo überschreiben.
 
 ```bash
 cd /opt/ppcweb
-git fetch --tags && git checkout v0.1.1.8
+git fetch --tags && git checkout v0.1.1.10
 
 sudo rsync -a --delete theweb/ /PFAD/SEDA/ROOT/
 # Seda reload …

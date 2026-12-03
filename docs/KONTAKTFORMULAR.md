@@ -160,7 +160,7 @@ Kurzfassung:
 # auf kmbhelp
 cd /opt
 git clone https://github.com/WPreier/PPCWeb.git ppcweb
-cd /opt/ppcweb && git checkout v0.1.1.8
+cd /opt/ppcweb && git checkout v0.1.1.10
 cd server/contact-bridge
 go mod tidy && go build -o ppc-contact .
 sudo install -m 0755 ppc-contact /usr/local/bin/ppc-contact

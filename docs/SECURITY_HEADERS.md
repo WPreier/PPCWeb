@@ -1,6 +1,6 @@
 # Security-Header & Maßnahmen (statische Seiten)
 
-Stand: PPCWeb **0.1.1.9**
+Stand: PPCWeb **0.1.1.10**
 
 Statische HTML-Seiten können Security-Header **nur eingeschränkt** selbst setzen. Wirkungsvoll sind:
 

@@ -99,7 +99,7 @@ git clone https://github.com/WPreier/PPCWeb.git ppcweb
 cd /opt/ppcweb
 
 # feste Version (empfohlen für Produktion):
-git checkout v0.1.1.8
+git checkout v0.1.1.10
 # oder immer neueste main:
 # git checkout main && git pull
 ```
@@ -253,31 +253,67 @@ Details: [`KONTAKTFORMULAR.md`](KONTAKTFORMULAR.md) Abschnitte 4.5–4.6 und 8 (
 
 ---
 
-## 9. Später aktualisieren (neue Version)
+## 9. Update auf kmbhelp – PPCWeb **0.1.1.10** (ppc-contact + Website)
+
+Zielhost: **kmbhelp** `192.168.36.55`  
+Binary bleibt: `/usr/local/bin/ppc-contact`  
+Config bleibt: `/etc/ppc-contact/config.yaml` (**nicht** mit der Example überschreiben)
+
+### 9.1 Was sich ab 0.1.1.10 ändert (tannbru-Fixes)
+
+| Thema | Verhalten |
+|---|---|
+| Origin/Referer | Ohne passenden `Origin` oder `Referer` → `403 forbidden` |
+| Client-IP | PROXY Protocol; `X-Real-IP` nur wenn `trust_real_ip: true` und Socket von Loopback |
+| ALTCHA | Challenge enthält `expires` |
+| Rate-Limit | Token-Bucket **und** Fenster |
+| Neu optional in Config | `site_name`, `subject_prefix`, `allowed_topics`, `mcon.tags`, `mcon.metadata`, `trust_real_ip` |
+
+Bestehende Secrets/`from`/`to`/`hmac` bleiben. Optional fehlende Keys aus `config.example.yaml` **manuell** ergänzen (`trust_real_ip: false` ist der sichere Default bei SeDat+PROXY).
+
+### 9.2 Auf dem Server: Repo + Binary
 
 ```bash
+ssh IHR_USER@192.168.36.55
+
 cd /opt/ppcweb
-git fetch --tags
-git checkout v0.1.1.8          # oder neuerer Tag / main
-cd server/contact-bridge
+git fetch --tags origin
+git checkout v0.1.1.10
+
+cd /opt/ppcweb/server/contact-bridge
 go mod tidy
-go build -o ppc-contact .
+go build -ldflags "-X main.Version=$(tr -d '\r\n' < ../../VERSION)" -o ppc-contact .
+
+# Optional kurz stoppen, Binary tauschen, starten:
+sudo systemctl stop ppc-contact
 sudo install -m 0755 ppc-contact /usr/local/bin/ppc-contact
-sudo systemctl restart ppc-contact
+sudo systemctl start ppc-contact
+sudo systemctl status ppc-contact --no-pager
+
 curl -sS http://127.0.0.1:8690/healthz
+curl -sS http://127.0.0.1:8690/version
+curl -sS http://127.0.0.1:8690/api/altcha/challenge | head -c 400
+# Erwartung: JSON inkl. expires; version "0.1.1.10"
 ```
 
+Go auf dem Server zu alt? Cross-Compile von Windows (Abschnitt 10), dann nur Binary per SCP und `install` + `restart`.
 
-Config unter `/etc/ppc-contact/config.yaml` bleibt erhalten (nicht überschreiben, außer neue Optionen nötig).
-
-Website-Dateien separat:
+### 9.3 Website (theweb) nach Seda
 
 ```bash
-# Inhalt von /opt/ppcweb/theweb/ in Ihr Seda-Root kopieren, dann Seda reload
-# (Pfad zum Seda-Root Ihrer Installation einsetzen)
+# Pfad zum Seda-Root Ihrer Installation einsetzen
 sudo rsync -a --delete /opt/ppcweb/theweb/ /PFAD/ZUM/SEDA/ROOT/
-# danach Seda reload laut Seda-Doku
+# Seda reload laut Seda-Doku
 ```
+
+### 9.4 Funktionstest von außen
+
+1. https://ppc.at/kontakt.html – ALTCHA „Geprüft“  
+2. Formular absenden → Mail an `preier@ppc.at`  
+3. Bei `forbidden`: `allowed_origins` enthält `https://ppc.at` / `https://www.ppc.at`  
+4. Logs: `journalctl -u ppc-contact -e --no-pager`
+
+Sync-Prozess tannbru → ppc-contact (für künftige Updates): [`BRIDGE_SYNC.md`](BRIDGE_SYNC.md)
 
 ---
 
@@ -291,10 +327,11 @@ PowerShell (Go muss auf dem PC installiert sein):
 
 ```powershell
 cd "C:\Users\Preier.PPC\Meine Ablage\PPCNeu.2026\PPCWeb\server\contact-bridge"
-$env:GOOS="linux"; $env:GOARCH="amd64"; go mod tidy; go build -o ppc-contact .
+$ver = (Get-Content ..\..\VERSION -Raw).Trim()
+$env:GOOS="linux"; $env:GOARCH="amd64"
+go mod tidy
+go build -ldflags "-X main.Version=$ver" -o ppc-contact .
 scp .\ppc-contact IHR_USER@192.168.36.55:/tmp/ppc-contact
-scp .\config.example.yaml IHR_USER@192.168.36.55:/tmp/config.example.yaml
-scp ..\deploy\ppc-contact.service IHR_USER@192.168.36.55:/tmp/ppc-contact.service
 ```
 
 Auf dem Server:
@@ -332,6 +369,8 @@ sudo install -m 0755 ppc-contact /usr/local/bin/ppc-contact
 | Unit fails, M-Con missing | `Requires=mcon.service` | M-Con starten oder Unit anpassen |
 | Challenge JSON ok, Website rot | SeDat `/api` fehlt | SeDat-Route setzen |
 | Absenden `send_failed` / 502 | HMAC falsch oder M-Con down | Secrets vergleichen, `journalctl -u mcon` |
+| Absenden `forbidden` | Origin/Referer nicht in `allowed_origins` | Config prüfen; Browser-Origin exakt matchen |
+| Rate-Limit zu streng | Token-Bucket + Fenster | `rps`/`burst`/`per_ip_max` anpassen |
 
 ---
 
@@ -343,4 +382,6 @@ sudo install -m 0755 ppc-contact /usr/local/bin/ppc-contact
 - [ ] `/etc/ppc-contact/config.yaml` mit echten Secrets  
 - [ ] `systemctl is-active ppc-contact` → `active`  
 - [ ] `curl http://127.0.0.1:8690/healthz` → `ok`  
-- [ ] `curl http://127.0.0.1:8690/api/altcha/challenge` → JSON  
+- [ ] `curl http://127.0.0.1:8690/version` → `0.1.1.10`  
+- [ ] `curl http://127.0.0.1:8690/api/altcha/challenge` → JSON inkl. `expires`  
+

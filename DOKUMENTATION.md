@@ -6,6 +6,7 @@ Stand: **2026-12-03** · Aktuelle Version: siehe Datei [`VERSION`](VERSION) und 
 **ALTCHA in andere Websites:** [`docs/ALTCHA_EINBAU.md`](docs/ALTCHA_EINBAU.md)  
 **Kontaktformular / M-Con / Captcha:** [`docs/KONTAKTFORMULAR.md`](docs/KONTAKTFORMULAR.md)  
 **ppc-contact auf kmbhelp:** [`docs/INSTALL_PPC_CONTACT.md`](docs/INSTALL_PPC_CONTACT.md)  
+**tannbru ↔ ppc-contact Sync (nur nach Rücksprache):** [`docs/BRIDGE_SYNC.md`](docs/BRIDGE_SYNC.md)  
 **Security-Header (HTML + Server):** [`docs/SECURITY_HEADERS.md`](docs/SECURITY_HEADERS.md)
 
 Diese Dokumentation beschreibt Aufbau, Versionierung, Pflege und Deployment der Website von **Penguin Power Communication**.
@@ -116,7 +117,7 @@ Das ist **kein** geheimes Systemverzeichnis, sondern ein **Internet-Standard**:
  └─────── Major 0 (Aufbau / Redesign-Phase)
 ```
 
-Aktuell: **0.1.1.9**
+Aktuell: **0.1.1.10**
 
 ### Wo steht die Version?
 
@@ -243,6 +244,7 @@ Siehe auch `README.md` und `CHANGELOG.md`.
 
 | Version | Datum | Kurzbeschreibung |
 |---|---|---|
+| 0.1.1.10 | 2026-12-03 | ppc-contact = tannbru-Sicherheitsfixes + Bridge-Sync-Prozess |
 | 0.1.1.9 | 2026-12-03 | ALTCHA-Einbau-Doku für andere Websites |
 | 0.1.1.8 | 2026-11-27 | Security-Header/CSP, Install-Dokus ppc-contact & PPCWeb-Server |
 | 0.1.1.6 | 2026-11-25 | ALTCHA Challenge-Diagnose / API-Routing-Hinweis |

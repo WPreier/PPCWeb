@@ -1,8 +1,11 @@
 // ppc-contact: Kontaktformular-Bridge für PPCWeb → M-Con
 // Lauscht nur auf Loopback; SeDat proxied /api/* hierher.
+// Sicherheits-/Verhaltensfixes ab 0.1.1.10 synchron zu tannbru 0.1.0.2
+// (siehe docs/BRIDGE_SYNC.md).
 package main
 
 import (
+	"context"
 	"crypto/hmac"
 	"crypto/rand"
 	"crypto/sha256"
@@ -22,29 +25,41 @@ import (
 	"time"
 
 	altcha "github.com/altcha-org/altcha-lib-go"
+	"github.com/pires/go-proxyproto"
 	"gopkg.in/yaml.v3"
 )
 
+// Version wird per -ldflags gesetzt; Fallback aus Konstante.
+var Version = "dev"
+
 type Config struct {
-	Listen             string   `yaml:"listen"`
-	AltchaSecret       string   `yaml:"altcha_secret"`
-	AltchaMaxNumber    int      `yaml:"altcha_max_number"`
-	AltchaExpiresSecs  int      `yaml:"altcha_expires_seconds"`
-	MCon               MConCfg  `yaml:"mcon"`
-	RateLimit          RateCfg  `yaml:"rate_limit"`
-	FormMinSeconds     int      `yaml:"form_min_seconds"`
-	FormMaxSeconds     int      `yaml:"form_max_seconds"`
-	AllowedOrigins     []string `yaml:"allowed_origins"`
+	Listen            string   `yaml:"listen"`
+	SiteName          string   `yaml:"site_name"`
+	SubjectPrefix     string   `yaml:"subject_prefix"`
+	AltchaSecret      string   `yaml:"altcha_secret"`
+	AltchaMaxNumber   int      `yaml:"altcha_max_number"`
+	AltchaExpiresSecs int      `yaml:"altcha_expires_seconds"`
+	MCon              MConCfg  `yaml:"mcon"`
+	AllowedTopics     []string `yaml:"allowed_topics"`
+	RateLimit         RateCfg  `yaml:"rate_limit"`
+	FormMinSeconds    int      `yaml:"form_min_seconds"`
+	FormMaxSeconds    int      `yaml:"form_max_seconds"`
+	AllowedOrigins    []string `yaml:"allowed_origins"`
+	TrustRealIP       bool     `yaml:"trust_real_ip"`
 }
 
+type ctxProxyClient struct{}
+
 type MConCfg struct {
-	BaseURL         string   `yaml:"base_url"`
-	KeyID           string   `yaml:"key_id"`
-	HMACSecret      string   `yaml:"hmac_secret"`
-	From            string   `yaml:"from"`
-	To              []string `yaml:"to"`
-	Provider        string   `yaml:"provider"`
-	TimeoutSeconds  int      `yaml:"timeout_seconds"`
+	BaseURL        string            `yaml:"base_url"`
+	KeyID          string            `yaml:"key_id"`
+	HMACSecret     string            `yaml:"hmac_secret"`
+	From           string            `yaml:"from"`
+	To             []string          `yaml:"to"`
+	Provider       string            `yaml:"provider"`
+	TimeoutSeconds int               `yaml:"timeout_seconds"`
+	Tags           []string          `yaml:"tags"`
+	Metadata       map[string]string `yaml:"metadata"`
 }
 
 type RateCfg struct {
@@ -55,26 +70,33 @@ type RateCfg struct {
 }
 
 type contactRequest struct {
-	Name      string `json:"name"`
-	Email     string `json:"email"`
-	Phone     string `json:"phone"`
-	Topic     string `json:"topic"`
-	Message   string `json:"message"`
-	Privacy   bool   `json:"privacy"`
-	Website   string `json:"website"` // honeypot
-	Altcha    string `json:"altcha"`
-	IssuedAt  int64  `json:"issued_at"`
+	Name     string `json:"name"`
+	Email    string `json:"email"`
+	Phone    string `json:"phone"`
+	Topic    string `json:"topic"`
+	Message  string `json:"message"`
+	Privacy  bool   `json:"privacy"`
+	Website  string `json:"website"` // honeypot
+	Altcha   string `json:"altcha"`
+	IssuedAt int64  `json:"issued_at"`
 }
 
 type ipBucket struct {
-	times []time.Time
+	times   []time.Time
+	tokens  float64
+	updated time.Time
 }
 
 func main() {
 	cfgPath := flag.String("config", "", "Pfad zu config.yaml")
+	showVersion := flag.Bool("version", false, "Version ausgeben")
 	flag.Parse()
+	if *showVersion {
+		fmt.Println(Version)
+		return
+	}
 	if *cfgPath == "" {
-		*cfgPath = os.Getenv("PPC_CONTACT_CONFIG")
+		*cfgPath = firstNonEmpty(os.Getenv("PPC_CONTACT_CONFIG"), os.Getenv("TANNBRU_CONTACT_CONFIG"))
 	}
 	if *cfgPath == "" {
 		log.Fatal("config required: -config or PPC_CONTACT_CONFIG")
@@ -95,8 +117,10 @@ func main() {
 		w.WriteHeader(http.StatusOK)
 		_, _ = w.Write([]byte("ok"))
 	})
+	mux.HandleFunc("/version", func(w http.ResponseWriter, r *http.Request) {
+		writeJSON(w, http.StatusOK, map[string]string{"version": Version, "service": "ppc-contact"})
+	})
 	mux.HandleFunc("/api/altcha/challenge", func(w http.ResponseWriter, r *http.Request) {
-		// Challenges sind unkritisch (nur PoW-Start); Origin erst bei /api/contact prüfen.
 		if r.Method == http.MethodOptions {
 			setCORS(w, cfg, r)
 			w.WriteHeader(http.StatusNoContent)
@@ -107,11 +131,7 @@ func main() {
 			return
 		}
 		setCORS(w, cfg, r)
-		ch, err := altcha.CreateChallenge(altcha.ChallengeOptions{
-			Algorithm: altcha.SHA256,
-			HMACKey:   cfg.AltchaSecret,
-			MaxNumber: int64(cfg.AltchaMaxNumber),
-		})
+		ch, err := newAltchaChallenge(cfg)
 		if err != nil {
 			log.Printf("altcha challenge: %v", err)
 			http.Error(w, "challenge failed", http.StatusInternalServerError)
@@ -122,15 +142,21 @@ func main() {
 		_ = json.NewEncoder(w).Encode(ch)
 	})
 	mux.HandleFunc("/api/contact", func(w http.ResponseWriter, r *http.Request) {
+		if r.Method == http.MethodOptions {
+			setCORS(w, cfg, r)
+			w.WriteHeader(http.StatusNoContent)
+			return
+		}
 		if r.Method != http.MethodPost {
 			http.Error(w, "method not allowed", http.StatusMethodNotAllowed)
 			return
 		}
+		setCORS(w, cfg, r)
 		if !originOK(cfg, r) {
 			writeJSON(w, http.StatusForbidden, map[string]string{"error": "forbidden"})
 			return
 		}
-		ip := clientIP(r)
+		ip := clientIP(r, cfg.TrustRealIP)
 		if !limiter.allow(ip) {
 			writeJSON(w, http.StatusTooManyRequests, map[string]string{"error": "rate_limited"})
 			return
@@ -142,7 +168,6 @@ func main() {
 			return
 		}
 		if strings.TrimSpace(req.Website) != "" {
-			// Honeypot: stiller Erfolg
 			writeJSON(w, http.StatusAccepted, map[string]string{"status": "accepted"})
 			return
 		}
@@ -150,10 +175,12 @@ func main() {
 			writeJSON(w, http.StatusBadRequest, map[string]string{"error": "privacy_required"})
 			return
 		}
-		if err := validateFields(req); err != nil {
+		email, err := validateFields(cfg, req)
+		if err != nil {
 			writeJSON(w, http.StatusBadRequest, map[string]string{"error": err.Error()})
 			return
 		}
+		req.Email = email
 		now := time.Now().Unix()
 		if req.IssuedAt <= 0 || now-req.IssuedAt < int64(cfg.FormMinSeconds) {
 			writeJSON(w, http.StatusBadRequest, map[string]string{"error": "too_fast"})
@@ -169,9 +196,14 @@ func main() {
 			return
 		}
 
-		subject := fmt.Sprintf("[PPCWeb] %s – %s", safeTopic(req.Topic), truncate(req.Name, 80))
-		text := formatMail(req, ip)
-		html := formatMailHTML(req)
+		topic := safeTopic(cfg, req.Topic)
+		prefix := cfg.SubjectPrefix
+		if prefix == "" {
+			prefix = "[PPCWeb]"
+		}
+		subject := fmt.Sprintf("%s %s – %s", prefix, topic, truncate(req.Name, 80))
+		text := formatMail(cfg, req, ip)
+		html := formatMailHTML(cfg, req)
 		msgID, err := sendMCon(cfg, subject, text, html, req.Email)
 		if err != nil {
 			log.Printf("mcon send failed from %s: %v", ip, err)
@@ -181,16 +213,35 @@ func main() {
 		writeJSON(w, http.StatusAccepted, map[string]string{"status": "accepted", "id": msgID})
 	})
 
+	ln, err := net.Listen("tcp", cfg.Listen)
+	if err != nil {
+		log.Fatal(err)
+	}
+	ln = &proxyproto.Listener{Listener: ln}
 	srv := &http.Server{
-		Addr:              cfg.Listen,
 		Handler:           securityHeaders(mux),
 		ReadHeaderTimeout: 5 * time.Second,
 		ReadTimeout:       15 * time.Second,
 		WriteTimeout:      30 * time.Second,
 		IdleTimeout:       60 * time.Second,
+		ConnContext: func(ctx context.Context, c net.Conn) context.Context {
+			if pc, ok := c.(*proxyproto.Conn); ok && pc.ProxyHeader() != nil {
+				return context.WithValue(ctx, ctxProxyClient{}, true)
+			}
+			return ctx
+		},
 	}
-	log.Printf("ppc-contact listening on %s", cfg.Listen)
-	log.Fatal(srv.ListenAndServe())
+	log.Printf("ppc-contact %s listening on %s (site=%s)", Version, cfg.Listen, cfg.SiteName)
+	log.Fatal(srv.Serve(ln))
+}
+
+func firstNonEmpty(vals ...string) string {
+	for _, v := range vals {
+		if strings.TrimSpace(v) != "" {
+			return v
+		}
+	}
+	return ""
 }
 
 func loadConfig(path string) (Config, error) {
@@ -204,6 +255,12 @@ func loadConfig(path string) (Config, error) {
 	}
 	if c.Listen == "" {
 		c.Listen = "127.0.0.1:8690"
+	}
+	if c.SiteName == "" {
+		c.SiteName = "ppc.at"
+	}
+	if c.SubjectPrefix == "" {
+		c.SubjectPrefix = "[PPCWeb]"
 	}
 	if c.AltchaMaxNumber == 0 {
 		c.AltchaMaxNumber = 100000
@@ -226,17 +283,35 @@ func loadConfig(path string) (Config, error) {
 	if c.RateLimit.PerIPMax == 0 {
 		c.RateLimit.PerIPMax = 5
 	}
+	if c.RateLimit.RPS > 0 && c.RateLimit.Burst <= 0 {
+		c.RateLimit.Burst = 3
+	}
+	if len(c.MCon.Tags) == 0 {
+		c.MCon.Tags = []string{"ppcweb", "contact"}
+	}
+	if c.MCon.Metadata == nil {
+		c.MCon.Metadata = map[string]string{}
+	}
+	if _, ok := c.MCon.Metadata["form"]; !ok {
+		c.MCon.Metadata["form"] = "kontakt"
+	}
+	if _, ok := c.MCon.Metadata["site"]; !ok {
+		c.MCon.Metadata["site"] = c.SiteName
+	}
+	if len(c.AllowedTopics) == 0 {
+		c.AllowedTopics = []string{"security", "administration", "rueckruf", "sonstiges"}
+	}
 	return c, nil
 }
 
 func applyEnvOverrides(c *Config) {
-	if v := os.Getenv("PPC_CONTACT_ALTCHA_SECRET"); v != "" {
+	if v := firstNonEmpty(os.Getenv("PPC_CONTACT_ALTCHA_SECRET"), os.Getenv("TANNBRU_ALTCHA_SECRET")); v != "" {
 		c.AltchaSecret = v
 	}
-	if v := os.Getenv("PPC_CONTACT_MCON_HMAC"); v != "" {
+	if v := firstNonEmpty(os.Getenv("PPC_CONTACT_MCON_HMAC"), os.Getenv("TANNBRU_MCON_HMAC")); v != "" {
 		c.MCon.HMACSecret = v
 	}
-	if v := os.Getenv("PPC_CONTACT_MCON_URL"); v != "" {
+	if v := firstNonEmpty(os.Getenv("PPC_CONTACT_MCON_URL"), os.Getenv("TANNBRU_MCON_URL")); v != "" {
 		c.MCon.BaseURL = v
 	}
 }
@@ -267,18 +342,17 @@ func originOK(cfg Config, r *http.Request) bool {
 		return true
 	}
 	o := r.Header.Get("Origin")
-	if o == "" {
-		ref := r.Header.Get("Referer")
+	if o != "" {
 		for _, a := range cfg.AllowedOrigins {
-			if strings.HasPrefix(ref, a) {
+			if o == a {
 				return true
 			}
 		}
-		// Same-Origin POST ohne Origin-Header (manche Browser)
-		return true
+		return false
 	}
+	ref := r.Header.Get("Referer")
 	for _, a := range cfg.AllowedOrigins {
-		if o == a {
+		if ref == a || strings.HasPrefix(ref, a+"/") || strings.HasPrefix(ref, a+"?") {
 			return true
 		}
 	}
@@ -305,66 +379,105 @@ func setCORS(w http.ResponseWriter, cfg Config, r *http.Request) {
 	}
 }
 
-func validateFields(req contactRequest) error {
+func validateFields(cfg Config, req contactRequest) (string, error) {
 	name := strings.TrimSpace(req.Name)
 	email := strings.TrimSpace(req.Email)
 	msg := strings.TrimSpace(req.Message)
 	if name == "" || len(name) > 120 {
-		return fmt.Errorf("invalid_name")
+		return "", fmt.Errorf("invalid_name")
 	}
-	if _, err := mail.ParseAddress(email); err != nil || len(email) > 200 {
-		return fmt.Errorf("invalid_email")
+	addr, err := mail.ParseAddress(email)
+	if err != nil || len(email) > 200 || !strings.EqualFold(addr.Address, email) {
+		return "", fmt.Errorf("invalid_email")
 	}
+	email = addr.Address
 	if msg == "" || len(msg) > 5000 {
-		return fmt.Errorf("invalid_message")
+		return "", fmt.Errorf("invalid_message")
 	}
 	if len(req.Phone) > 40 {
-		return fmt.Errorf("invalid_phone")
+		return "", fmt.Errorf("invalid_phone")
 	}
 	if strings.ContainsAny(name+req.Phone+req.Topic, "\r\n") {
-		return fmt.Errorf("invalid_chars")
+		return "", fmt.Errorf("invalid_chars")
 	}
 	if req.Altcha == "" {
-		return fmt.Errorf("captcha_required")
+		return "", fmt.Errorf("captcha_required")
 	}
-	return nil
+	if len(cfg.AllowedTopics) > 0 {
+		t := strings.TrimSpace(req.Topic)
+		ok := false
+		for _, a := range cfg.AllowedTopics {
+			if t == a {
+				ok = true
+				break
+			}
+		}
+		if !ok && t != "" {
+			return "", fmt.Errorf("invalid_topic")
+		}
+	}
+	return email, nil
 }
 
-func safeTopic(t string) string {
+func newAltchaChallenge(cfg Config) (altcha.Challenge, error) {
+	exp := time.Now().Add(time.Duration(cfg.AltchaExpiresSecs) * time.Second)
+	return altcha.CreateChallenge(altcha.ChallengeOptions{
+		Algorithm: altcha.SHA256,
+		HMACKey:   cfg.AltchaSecret,
+		MaxNumber: int64(cfg.AltchaMaxNumber),
+		Expires:   &exp,
+	})
+}
+
+func safeTopic(cfg Config, t string) string {
 	t = strings.TrimSpace(t)
-	switch t {
-	case "security", "administration", "rueckruf", "sonstiges":
-		return t
-	default:
+	if t == "" {
 		return "sonstiges"
 	}
+	if len(cfg.AllowedTopics) == 0 {
+		if len(t) > 64 {
+			return t[:64]
+		}
+		return t
+	}
+	for _, a := range cfg.AllowedTopics {
+		if t == a {
+			return t
+		}
+	}
+	return "sonstiges"
 }
 
-func formatMail(req contactRequest, ip string) string {
+func formatMail(cfg Config, req contactRequest, ip string) string {
 	return fmt.Sprintf(
-		"Neue Kontaktanfrage von der Website ppc.at\n\nName: %s\nE-Mail: %s\nTelefon: %s\nThema: %s\nIP: %s\nZeit: %s\n\nNachricht:\n%s\n",
+		"Neue Kontaktanfrage von %s\n\nName: %s\nE-Mail: %s\nTelefon: %s\nThema: %s\nIP: %s\nZeit: %s\n\nNachricht:\n%s\n",
+		cfg.SiteName,
 		strings.TrimSpace(req.Name),
 		strings.TrimSpace(req.Email),
 		strings.TrimSpace(req.Phone),
-		safeTopic(req.Topic),
+		safeTopic(cfg, req.Topic),
 		ip,
 		time.Now().Format(time.RFC3339),
 		strings.TrimSpace(req.Message),
 	)
 }
 
-func formatMailHTML(req contactRequest) string {
+func formatMailHTML(cfg Config, req contactRequest) string {
 	esc := func(s string) string {
 		r := strings.NewReplacer("&", "&amp;", "<", "&lt;", ">", "&gt;", `"`, "&quot;")
 		return r.Replace(s)
 	}
+	msg := esc(strings.TrimSpace(req.Message))
+	msg = strings.ReplaceAll(msg, "\r\n", "\n")
+	msg = strings.ReplaceAll(msg, "\n", "<br>\n")
 	return fmt.Sprintf(
-		"<p><strong>Neue Kontaktanfrage</strong> (ppc.at)</p><ul><li>Name: %s</li><li>E-Mail: %s</li><li>Telefon: %s</li><li>Thema: %s</li></ul><p>%s</p>",
+		"<p><strong>Neue Kontaktanfrage</strong> (%s)</p><ul><li>Name: %s</li><li>E-Mail: %s</li><li>Telefon: %s</li><li>Thema: %s</li></ul><p>%s</p>",
+		esc(cfg.SiteName),
 		esc(strings.TrimSpace(req.Name)),
 		esc(strings.TrimSpace(req.Email)),
 		esc(strings.TrimSpace(req.Phone)),
-		esc(safeTopic(req.Topic)),
-		esc(strings.TrimSpace(req.Message)),
+		esc(safeTopic(cfg, req.Topic)),
+		msg,
 	)
 }
 
@@ -376,8 +489,8 @@ func sendMCon(cfg Config, subject, text, html, replyTo string) (string, error) {
 		"subject":  subject,
 		"text":     text,
 		"html":     html,
-		"tags":     []string{"ppcweb", "contact"},
-		"metadata": map[string]string{"form": "kontakt", "site": "ppc.at"},
+		"tags":     cfg.MCon.Tags,
+		"metadata": cfg.MCon.Metadata,
 		"spam":     map[string]string{"hint": "website contact form"},
 		"provider": cfg.MCon.Provider,
 		"headers":  map[string]string{"X-PPC-Form": "kontakt"},
@@ -430,17 +543,39 @@ func randomNonce(n int) string {
 	return hex.EncodeToString(b)
 }
 
-func clientIP(r *http.Request) string {
-	// Hinter SeDat: echte Client-IP nur aus vertrauenswürdigem PROXY-Protokoll / Header,
-	// die SeDat setzt. Fallback RemoteAddr.
-	if xff := r.Header.Get("X-Real-IP"); xff != "" {
-		return strings.TrimSpace(strings.Split(xff, ",")[0])
+func clientIP(r *http.Request, trustRealIP bool) string {
+	host := remoteHost(r.RemoteAddr)
+	if _, ok := r.Context().Value(ctxProxyClient{}).(bool); ok {
+		return host
 	}
-	host, _, err := net.SplitHostPort(r.RemoteAddr)
-	if err != nil {
-		return r.RemoteAddr
+	if trustRealIP {
+		if peer := net.ParseIP(host); peer != nil && peer.IsLoopback() {
+			if ip := singleIPHeader(r.Header.Get("X-Real-IP")); ip != "" {
+				return ip
+			}
+		}
 	}
 	return host
+}
+
+func remoteHost(addr string) string {
+	host, _, err := net.SplitHostPort(addr)
+	if err != nil {
+		return addr
+	}
+	return host
+}
+
+func singleIPHeader(v string) string {
+	v = strings.TrimSpace(v)
+	if v == "" || strings.Contains(v, ",") {
+		return ""
+	}
+	ip := net.ParseIP(v)
+	if ip == nil {
+		return ""
+	}
+	return ip.String()
 }
 
 func securityHeaders(next http.Handler) http.Handler {
@@ -467,9 +602,15 @@ func truncate(s string, n int) string {
 }
 
 func newIPLimiter(cfg RateCfg) *ipLimiter {
+	burst := cfg.Burst
+	if cfg.RPS > 0 && burst < 1 {
+		burst = 3
+	}
 	return &ipLimiter{
 		window: time.Duration(cfg.PerIPWindowSeconds) * time.Second,
 		max:    cfg.PerIPMax,
+		rps:    cfg.RPS,
+		burst:  burst,
 		m:      map[string]*ipBucket{},
 	}
 }
@@ -478,6 +619,8 @@ type ipLimiter struct {
 	mu     sync.Mutex
 	window time.Duration
 	max    int
+	rps    float64
+	burst  int
 	m      map[string]*ipBucket
 }
 
@@ -485,9 +628,14 @@ func (l *ipLimiter) allow(ip string) bool {
 	l.mu.Lock()
 	defer l.mu.Unlock()
 	now := time.Now()
+	l.prune(now)
 	b := l.m[ip]
 	if b == nil {
-		b = &ipBucket{}
+		start := float64(l.burst)
+		if l.rps <= 0 {
+			start = 0
+		}
+		b = &ipBucket{tokens: start, updated: now}
 		l.m[ip] = b
 	}
 	cut := now.Add(-l.window)
@@ -498,9 +646,46 @@ func (l *ipLimiter) allow(ip string) bool {
 		}
 	}
 	b.times = kept
+	if l.rps > 0 {
+		refill(b, l.rps, l.burst, now)
+		if b.tokens < 1 {
+			return false
+		}
+	}
 	if len(b.times) >= l.max {
 		return false
 	}
+	if l.rps > 0 {
+		b.tokens--
+	}
 	b.times = append(b.times, now)
 	return true
+}
+
+func refill(b *ipBucket, rps float64, burst int, now time.Time) {
+	elapsed := now.Sub(b.updated).Seconds()
+	if elapsed > 0 {
+		b.tokens += elapsed * rps
+	}
+	if b.tokens > float64(burst) {
+		b.tokens = float64(burst)
+	}
+	b.updated = now
+}
+
+func (l *ipLimiter) prune(now time.Time) {
+	cut := now.Add(-l.window)
+	for ip, b := range l.m {
+		fresh := false
+		for _, t := range b.times {
+			if t.After(cut) {
+				fresh = true
+				break
+			}
+		}
+		idle := l.rps <= 0 || (b.tokens >= float64(l.burst) && b.updated.Before(cut))
+		if !fresh && idle {
+			delete(l.m, ip)
+		}
+	}
 }
