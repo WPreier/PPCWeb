@@ -13,7 +13,8 @@ Persönlicher IT-Dienstleister in Österreich: Administration und Security. Warm
 **Kontaktformular:** [`docs/KONTAKTFORMULAR.md`](docs/KONTAKTFORMULAR.md)  
 **ppc-contact installieren / kmbhelp-Update:** [`docs/INSTALL_PPC_CONTACT.md`](docs/INSTALL_PPC_CONTACT.md)  
 **tannbru ↔ ppc-contact Sync:** [`docs/BRIDGE_SYNC.md`](docs/BRIDGE_SYNC.md)  
-**Security-Header:** [`docs/SECURITY_HEADERS.md`](docs/SECURITY_HEADERS.md)
+**Security-Header:** [`docs/SECURITY_HEADERS.md`](docs/SECURITY_HEADERS.md)  
+**Neues Design „Warm“ (`theweb2/`):** [`docs/DESIGN_WARM.md`](docs/DESIGN_WARM.md)
 
 ## Dokumentation
 

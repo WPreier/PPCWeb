@@ -1,0 +1,18 @@
+{
+  "name": "Penguin Power Communication",
+  "short_name": "PPC",
+  "description": "Persönlicher IT-Dienstleister in Ostösterreich – Administration und Security.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf6ef",
+  "theme_color": "#b5532c",
+  "lang": "de-AT",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -25,3 +25,6 @@ server/dev/mcon-src/
 server/dev/mcon-data/
 *.exe
 *~
+
+# Auslieferungs-ZIPs
+/PPCWeb-warm.zip

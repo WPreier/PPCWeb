@@ -117,7 +117,7 @@ Das ist **kein** geheimes Systemverzeichnis, sondern ein **Internet-Standard**:
  └─────── Major 0 (Aufbau / Redesign-Phase)
 ```
 
-Aktuell: **0.1.1.10**
+Aktuell: **0.2.0.1** (Design „Warm“ in `theweb2/`; `theweb/` = Stand 0.1.1.10)
 
 ### Wo steht die Version?
 
@@ -244,6 +244,7 @@ Siehe auch `README.md` und `CHANGELOG.md`.
 
 | Version | Datum | Kurzbeschreibung |
 |---|---|---|
+| 0.2.0.1 | 2026-12-03 | Neues Design „Warm“ in `theweb2/` ([`docs/DESIGN_WARM.md`](docs/DESIGN_WARM.md)) |
 | 0.1.1.10 | 2026-12-03 | ppc-contact = tannbru-Sicherheitsfixes + Bridge-Sync-Prozess |
 | 0.1.1.9 | 2026-12-03 | ALTCHA-Einbau-Doku für andere Websites |
 | 0.1.1.8 | 2026-11-27 | Security-Header/CSP, Install-Dokus ppc-contact & PPCWeb-Server |

@@ -13,6 +13,20 @@ Bei jeder Veröffentlichung:
 
 ---
 
+## [0.2.0.1] – 2026-12-03
+
+### Added
+- Neues Web **Design „Warm“** im Ordner `theweb2/` (bestehendes `theweb/` unverändert)
+  - Farbwelt Terrakotta · Honig · Salbei · Espresso, Hell-/Dunkelmodus, WCAG AA
+  - Schriften Fraunces + Figtree (Bunny Fonts), CSP unverändert
+  - Pinguin warm umgefärbt, Logo freigestellt, Malama-Logo komprimiert (900 KB → 34 KB)
+  - Eigene SVG-Illustrationen für Security, Administration, Kontakt, Partner, Referenzen
+  - Sanfte Scroll-Animationen (respektiert `prefers-reduced-motion`)
+- Kontaktformular unverändert kompatibel zu ppc-contact / M-Con (`contact.js`, ALTCHA, IDs, `/api/*`)
+- Doku `docs/DESIGN_WARM.md`
+
+---
+
 ## [0.1.1.10] – 2026-12-03
 
 ### Changed
