@@ -1,0 +1,358 @@
+{
+  "code": "ro",
+  "og_locale": "ro_RO",
+  "native_name": "Română",
+  "english_name": "Romanian",
+  "common": {
+    "skip_to_content": "Sari la conținut",
+    "nav_aria": "Navigare principală",
+    "logo_aria": "Penguin Power Communication – Acasă",
+    "nav_home": "Acasă",
+    "nav_security": "Securitate",
+    "nav_administration": "Administrare",
+    "nav_references": "Referințe",
+    "nav_partner": "Parteneri",
+    "nav_contact": "Contact",
+    "call_now_title": "Sună acum",
+    "call_aria_prefix": "Sună:",
+    "theme_dark_aria": "Activează modul întunecat",
+    "theme_light_aria": "Activează modul luminos",
+    "menu_open_aria": "Deschide meniul",
+    "menu_close_aria": "Închide meniul",
+    "lang_switcher_aria": "Selectează limba",
+    "breadcrumb_aria": "Cale de navigare",
+    "footer_tagline_short": "Furnizor IT · Estul Austriei",
+    "footer_tagline_long": "Ing. Wolfgang Preier · furnizor personal de servicii IT pentru administrare și securitate în estul Austriei.",
+    "footer_pages": "Pagini",
+    "footer_legal": "Legal",
+    "footer_imprint": "Informații legale",
+    "footer_privacy": "Confidențialitate",
+    "jsonld_description": "Furnizor personal de servicii IT în estul Austriei – Administrare și Securitate.",
+    "area_served": "Estul Austriei"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT care funcționează",
+    "title_warm": "Penguin Power Communication – Administrare & Securitate IT în estul Austriei",
+    "meta_desc": "Furnizor personal de servicii IT în estul Austriei: securitate și administrare fără jargon tehnic. Ing. Wolfgang Preier – de încredere de peste 20 de ani.",
+    "eyebrow": "Servicii IT · Estul Austriei",
+    "hero_h1_before": "IT care ",
+    "hero_h1_accent": "funcționează",
+    "hero_h1_after": " – administrat personal în estul Austriei.",
+    "hero_lead": "Securitate și administrare fără jargon tehnic. Fiabil, prevăzător și accesibil – de peste 20 de ani.",
+    "btn_call": "Sună",
+    "btn_callback": "Solicită reapel",
+    "btn_services": "Vezi serviciile",
+    "trust_years": "ani de experiență",
+    "trust_contact": "persoană de contact dedicată",
+    "trust_costs": "costuri ascunse",
+    "penguin_alt": "Pinguinul PPC – partenerul tău prietenos IT",
+    "float1_title": "Protejat și îngrijit",
+    "float1_sub": "Securitate planificată",
+    "float2_title": "Un singur contact",
+    "float2_sub": "Răspunsuri clare",
+    "services_kicker": "Servicii",
+    "services_h2": "Ce preluăm pentru dumneavoastră",
+    "services_lead": "Două direcții clare – ca IT-ul să funcționeze, iar dumneavoastră să vă concentrați pe afacere.",
+    "service_sec_title": "Securitate",
+    "service_sec_text": "Protecție împotriva virușilor, accesului neautorizat și întreruperilor – explicată clar și gestionată sigur.",
+    "service_admin_title": "Administrare",
+    "service_admin_text": "Mentenanță, actualizări, backup-uri și rețea – intervenim înainte să apară blocaje.",
+    "learn_more": "Află mai multe",
+    "compare_kicker": "Diferența",
+    "compare_h2": "Diferența pe care o simțiți",
+    "compare_lead": "Mai puțină frustrare, mai multă claritate – așa ar trebui să fie IT-ul.",
+    "compare_bad_title": "Întâlnit des",
+    "compare_bad_items": [
+      "Amânări repetate de la o încercare la alta",
+      "Termeni tehnici pe care nu îi înțelege nimeni",
+      "Costuri suplimentare neașteptate"
+    ],
+    "compare_good_title": "La PPC",
+    "compare_good_items": [
+      "Răspunsuri clare și o persoană de contact dedicată",
+      "Explicații pe înțelesul tuturor",
+      "Prețuri transparente – fără taxe de deplasare în estul Austriei"
+    ],
+    "steps_kicker": "În trei pași",
+    "steps_h2": "Cum începem împreună",
+    "steps_lead": "Simplu, fără presiune de vânzare – decideți în liniște.",
+    "steps": [
+      {
+        "title": "Apel sau reapel",
+        "text": "Ne contactați – sau vă sunăm noi înapoi la o oră convenabilă."
+      },
+      {
+        "title": "Scurtă discuție",
+        "text": "Ascultăm, clarificăm nevoile și prezentăm opțiunile cu avantaje și dezavantaje."
+      },
+      {
+        "title": "Îngrijire clară",
+        "text": "Implementare și mentenanță continuă – în parteneriat și transparent."
+      }
+    ],
+    "cta_h2": "Sunați-ne pur și simplu – pinguinul se bucură",
+    "cta_text": "Gratuit și fără obligații. Prezentăm opțiuni și costuri – dumneavoastră decideți.",
+    "cta_contact_btn": "Contact și disponibilitate"
+  },
+  "security": {
+    "title": "Securitate IT | Penguin Power Communication",
+    "meta_desc": "Securitate IT de la Penguin Power Communication: firewall, VPN, antivirus, control al accesului și instruiri în estul Austriei.",
+    "kicker": "Securitate IT",
+    "h1": "Securitate IT",
+    "lead": "Pentru că securitatea digitală este astăzi la fel de importantă precum cheia de la ușa de intrare.",
+    "illu_alt": "Ilustrație: ușă cu scut de protecție și broască",
+    "quote": "O încuietoare bună protejează doar atunci când este încuiată.",
+    "story_p1": "În lumea digitală nu este diferit. Nu ați lăsa ușa deschisă – de ce să faceți compromisuri la securitatea IT?",
+    "story_p2": "Ne asigurăm că nimeni nu se strecoară neobservat prin ușile și ferestrele dumneavoastră digitale. Firewall-uri, antivirus și acces sigur: nimic nu rămâne la voia întâmplării. Verificăm, monitorizăm și securizăm regulat și trasabil.",
+    "story_strong": "Pentru ca firma dumneavoastră să nu fie luată prin surprindere, ci protejată.",
+    "services_kicker": "Servicii",
+    "services_h2": "Serviciile noastre de securitate IT",
+    "cards": [
+      {
+        "title": "Administrare și monitorizare firewall",
+        "text": "Verificări periodice de detectare și apărare – tentativele de intruziune sunt observate din timp."
+      },
+      {
+        "title": "Control al accesului VPN",
+        "text": "Lucru la distanță sigur și acces trasabil – cine poate intra și când?"
+      },
+      {
+        "title": "Antivirus și protecția dispozitivelor",
+        "text": "Verificări regulate local și în rețea. Monitorizarea tuturor dispozitivelor."
+      },
+      {
+        "title": "Switch-uri și securizarea accesului",
+        "text": "Protecția porturilor și control modern al accesului (de ex. token sau card) – doar persoane autorizate."
+      },
+      {
+        "title": "Firewall-uri și gateway-uri",
+        "text": "Routere, gateway-uri și sisteme firewall cu filtru antispam și măsuri suplimentare."
+      },
+      {
+        "title": "VPN, proxy-uri și filtre",
+        "text": "Conexiuni sigure, filtre web și medii separate de navigare – clar documentate."
+      },
+      {
+        "title": "Instruiri de securitate",
+        "text": "Pe înțelesul tuturor și practice – pentru că factorul uman este adesea cea mai mare vulnerabilitate."
+      },
+      {
+        "title": "Echilibrare de sarcină și redundanță",
+        "text": "Conexiuni multiple la internet pentru disponibilitate ridicată dacă o linie cade."
+      }
+    ],
+    "cta_h2": "Verificați-vă acum securitatea IT",
+    "cta_text": "Fără obligații. Confidențial. Pe înțelesul tuturor. Ca să dormiți liniștit.",
+    "cta_call": "Sună",
+    "cta_contact": "Contact"
+  },
+  "administration": {
+    "title": "Administrare IT | Penguin Power Communication",
+    "meta_desc": "Administrare IT de la Penguin Power Communication: monitorizare sisteme, mentenanță, actualizări, backup-uri, rețea și licențe în estul Austriei.",
+    "kicker": "Administrare IT",
+    "h1": "Administrare IT",
+    "lead": "Stabilitate, securitate și eficiență – ca să vă concentrați pe activitatea principală.",
+    "illu_alt": "Ilustrație: server cu roată dințată și grafic de monitorizare",
+    "quote": "Sunteți în mijlocul unui proiect important – și brusc sistemul cedează.",
+    "story_p1": "O întrerupere de care nimeni nu are nevoie. În afacerile de azi, un IT funcțional este esențial. Administrarea noastră asigură că sistemele nu doar merg, ci sunt îngrijite preventiv.",
+    "story_strong": "Nu ținem predici, ci vă însoțim. Avem grijă înainte ca problemele să apară.",
+    "services_kicker": "Servicii",
+    "services_h2": "Serviciile noastre de administrare IT",
+    "cards": [
+      {
+        "title": "Monitorizare sisteme",
+        "text": "Detectare timpurie a problemelor și defecțiunilor – adesea intervenim înainte să observați."
+      },
+      {
+        "title": "Mentenanță și actualizări",
+        "text": "Mereu la zi în privința securității și performanței."
+      },
+      {
+        "title": "Administrare rețea și acces",
+        "text": "Administrare structurată a utilizatorilor și protecția datelor sensibile."
+      },
+      {
+        "title": "Managementul resurselor",
+        "text": "Spațiu de stocare și încărcare optimizate – fără blocaje inutile."
+      },
+      {
+        "title": "Control al temperaturii",
+        "text": "Protecție împotriva avariilor hardware cauzate de supraîncălzire în camere și dulapuri server."
+      },
+      {
+        "title": "Monitorizare lățime de bandă",
+        "text": "Pentru ca internetul să nu devină o frână – depistăm din timp limitările."
+      },
+      {
+        "title": "Concepte de securitate și backup",
+        "text": "Protecție contra pierderii de date, atacurilor și opririlor – backup-uri care chiar funcționează."
+      },
+      {
+        "title": "Software și licențe",
+        "text": "Ordine și claritate pentru programele instalate și licențele aferente."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Fără întreruperi neașteptate",
+        "text": "Mentenanță preventivă în loc de stingerea continuă a incendiilor."
+      },
+      {
+        "title": "Fără costuri ascunse",
+        "text": "Înțelegeri transparente – știți exact pentru ce plătiți."
+      },
+      {
+        "title": "Fără timp pierdut",
+        "text": "O singură persoană de contact, căi scurte, orientare rapidă."
+      }
+    ],
+    "note": "Administrare IT personalizată – fără pachete rigide. Transparent și corect.",
+    "cta_h2": "Cereți acum consultanță fără obligații",
+    "cta_text": "Pentru companii care așteaptă mai mult decât „un IT care merge cumva”.",
+    "cta_call": "Sună",
+    "cta_contact": "Contact"
+  },
+  "references": {
+    "title": "Referințe | Penguin Power Communication",
+    "meta_desc": "Referințe Penguin Power Communication: colaborări de lungă durată cu companii și organizații din Austria.",
+    "kicker": "Referințe",
+    "h1": "Referințe",
+    "lead": "Relații de lungă durată cu clienții – încredere câștigată prin rezultate.",
+    "illu_alt": "Ilustrație: case interconectate într-un peisaj cu dealuri",
+    "note": "Multe alte companii și clienți privați din regiune – adesea de decenii.",
+    "cta_h2": "Doriți să faceți parte din această listă?",
+    "cta_text": "Sunați-ne – discutăm fără obligații cum vă putem sprijini.",
+    "cta_contact": "Contact"
+  },
+  "partner": {
+    "title": "Parteneri | Penguin Power Communication",
+    "meta_desc": "Parteneri Penguin Power Communication: Malama IT – servicii IT complementare cu coordonare clară și un singur punct de contact.",
+    "kicker": "Parteneri",
+    "h1": "Parteneri",
+    "lead": "Colaborare cu parteneri tehnologici și de servicii selectați – pentru a beneficia de rețele solide.",
+    "illu_alt": "Ilustrație: două zale de lanț unite",
+    "malama_kicker": "Partener",
+    "malama_text": "Partenerul nostru pentru servicii IT complementare. Împreună acoperim nevoi care depășesc activitatea zilnică – cu coordonare clară și un singur interlocutor pentru dumneavoastră.",
+    "malama_cta": "Vizitează malama.at",
+    "cta_h2": "Interesat de un parteneriat?",
+    "cta_text": "Contactați-ne cu drag telefonic sau prin e-mail.",
+    "cta_call": "Sună",
+    "cta_contact": "Contact"
+  },
+  "contact": {
+    "title": "Contact | Penguin Power Communication",
+    "meta_desc": "Contact Penguin Power Communication – formular cu protecție anti-bot, telefon sau e-mail. Ing. Wolfgang Preier, estul Austriei.",
+    "kicker": "Contact",
+    "h1_classic": "Contact",
+    "h1_warm": "Hai să discutăm.",
+    "lead": "Solicitați un reapel prin formular – sau sunați ori scrieți direct pe e-mail.",
+    "illu_alt": "Ilustrație: scrisoare, telefon și balon de dialog",
+    "form_h2": "Trimite un mesaj",
+    "form_intro": "Scrieți-ne pe scurt despre ce este vorba – vă răspundem personal.",
+    "label_name": "Nume *",
+    "label_email": "E-mail *",
+    "label_phone": "Telefon (opțional)",
+    "label_topic": "Subiect",
+    "topic_callback": "Reapel",
+    "topic_security": "Securitate",
+    "topic_administration": "Administrare",
+    "topic_other": "Altele",
+    "label_message": "Mesaj *",
+    "privacy_before_link": "Am citit ",
+    "privacy_link_text": "politica de confidențialitate",
+    "privacy_after_link": " și sunt de acord cu prelucrarea datelor pentru soluționarea solicitării mele. *",
+    "altcha_label": "Nu sunt robot",
+    "altcha_verifying": "Se verifică…",
+    "altcha_verified": "Verificat",
+    "altcha_error": "Verificare eșuată – verificați API",
+    "submit_btn": "Trimite mesajul",
+    "privacy_note": "Protecție anti-bot găzduită local (ALTCHA) – fără cookie-uri de urmărire.",
+    "aside_aria": "Contact direct",
+    "card_phone": "Telefon",
+    "card_email": "E-mail",
+    "card_location": "Adresă",
+    "card_person": "Persoană de contact",
+    "js": {
+      "privacy_unchecked": "Vă rugăm să acceptați politica de confidențialitate.",
+      "altcha_incomplete": "Finalizați verificarea anti-bot (bifați caseta și așteptați „Verificat”).",
+      "sending": "Se trimite …",
+      "sent_ok": "Mulțumim! Mesajul dumneavoastră a fost primit. Vă contactăm personal.",
+      "network_error": "Eroare de rețea. Verificați conexiunea sau sunați-ne.",
+      "send_failed_generic": "Trimiterea a eșuat. Încercați mai târziu.",
+      "err_captcha_failed": "Verificarea anti-bot a eșuat. Reîncărcați pagina și încercați din nou.",
+      "err_rate_limited": "Prea multe încercări. Așteptați puțin.",
+      "err_too_fast": "Vă rugăm să trimiteți formularul puțin mai încet.",
+      "err_form_expired": "Formularul a expirat. Reîncărcați pagina.",
+      "err_privacy_required": "Este necesar acordul de confidențialitate.",
+      "err_send_failed": "Trimiterea este temporar indisponibilă. Sunați sau trimiteți un e-mail.",
+      "err_invalid_email": "Introduceți o adresă de e-mail validă.",
+      "err_invalid_message": "Introduceți un mesaj.",
+      "err_invalid_name": "Introduceți numele dumneavoastră.",
+      "err_forbidden": "Cererea din această origine nu este permisă (allowed_origins).",
+      "help_http_prefix": "Verificare anti-bot: API-ul a răspuns cu HTTP ",
+      "help_http_suffix": ". Verificați ppc-contact și rutarea /api/.",
+      "help_not_json": "Verificare anti-bot: /api/altcha/challenge nu returnează JSON.",
+      "help_incomplete_json": "Verificare anti-bot: JSON de verificare incomplet.",
+      "help_unreachable": "Verificare anti-bot: /api/altcha/challenge inaccesibil."
+    }
+  },
+  "imprint": {
+    "title": "Informații legale & Confidențialitate | Penguin Power Communication",
+    "meta_desc": "Informații legale și politica de confidențialitate Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Informații legale",
+    "h1": "Informații legale & Confidențialitate",
+    "imprint_h2": "Informații legale",
+    "owner_label": "Titular:",
+    "country": "Austria",
+    "phone_label": "Telefon:",
+    "email_label": "E-mail:",
+    "website_label": "Website:",
+    "vat_line": "Cod TVA (UID): ATU44653709",
+    "business_line": "Obiect de activitate: Prestare de servicii IT și comerț cu accesorii IT",
+    "chamber_line": "Membru al Camerei Economice din Burgenland (Wirtschaftskammer Burgenland)",
+    "authority_line": "Autoritate competentă: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Legislație aplicabilă: Codul comercial austriac / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Soluționarea online a litigiilor: Comisia Europeană pune la dispoziție o platformă SOL: ",
+    "odr_after": ". Nu suntem obligați și nici dispuși să participăm la proceduri de soluționare în fața unei comisii de arbitraj pentru consumatori.",
+    "privacy_h2": "Confidențialitate",
+    "controller_intro": "Operator responsabil pentru prelucrarea datelor pe acest website:",
+    "contact_data_p": "Datele cu caracter personal sunt prelucrate atunci când ne contactați telefonic, prin e-mail sau prin formularul de contact.",
+    "form_h3": "Formular de contact",
+    "form_p": "Prin formular colectăm numele, adresa de e-mail, telefonul (opțional), subiectul și mesajul, precum și date tehnice de protecție (ex.: marcaj temporal, verificare anti-bot). Verificarea folosește ALTCHA găzduit local (proof-of-work) fără cookie-uri de urmărire și fără transmitere către terți. Mesajul este livrat prin conectorul nostru de mail (M-Con) și poate fi stocat scurt timp pentru livrare și trasabilitate.",
+    "purpose_h3": "Scopuri și temeiuri juridice",
+    "purpose_items": [
+      "Procesarea solicitărilor și demersuri precontractuale (art. 6 alin. 1 lit. b RGPD)",
+      "Consimțământ pentru prelucrarea formularului (art. 6 alin. 1 lit. a RGPD) – revocabil",
+      "Funcționarea și securitatea site-ului (jurnale server, prevenirea abuzurilor) pe baza interesului legitim (art. 6 alin. 1 lit. f RGPD)"
+    ],
+    "hosting_h3": "Găzduire și jurnale",
+    "hosting_p": "La accesarea site-ului pot fi stocate în jurnalele serverului date tehnice de conexiune (adresă IP, oră, pagină accesată, browser) pentru stabilitate și securitate, șterse sau anonimizate de regulă rapid.",
+    "fonts_h3": "Fonturi",
+    "fonts_p": "Fonturile sunt încărcate prin Bunny Fonts (bunny.net), ceea ce poate transmite adresa IP furnizorului. Puteți dezactiva fonturile web în browser pentru a utiliza fontul de sistem.",
+    "cookies_h3": "Cookie-uri și urmărire",
+    "cookies_p_before": "Nu se setează cookie-uri de urmărire sau marketing. Doar stocarea locală a browserului (",
+    "cookies_p_after": ") este utilizată pentru salvarea preferințelor de temă și limbă – fără transmitere către noi.",
+    "retention_h3": "Durata stocării",
+    "retention_p": "Păstrăm solicitările prin e-mail și telefon doar cât este necesar soluționării și obligațiilor legale.",
+    "rights_h3": "Drepturile dumneavoastră",
+    "rights_items": [
+      "Acces, rectificare, ștergere și restricționarea prelucrării",
+      "Portabilitatea datelor",
+      "Opoziție față de prelucrarea bazată pe interes legitim"
+    ],
+    "rights_dsb_before": "Plângere la Autoritatea Austriacă pentru Protecția Datelor (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Pentru întrebări privind protecția datelor, contactați-ne folosind datele de mai sus."
+  },
+  "notfound": {
+    "title": "Pagina nu a fost găsită | Penguin Power Communication",
+    "meta_desc": "Din păcate această pagină nu există.",
+    "kicker": "Eroare 404",
+    "h1_classic": "404 – Pagina nu a fost găsită",
+    "h1_warm": "Pagina nu a fost găsită",
+    "text": "Pinguinul a căutat peste tot, dar această pagină nu există aici. Întoarceți-vă la pagina principală sau sunați-ne.",
+    "btn_home": "La pagina principală",
+    "btn_call": "Sună"
+  }
+}

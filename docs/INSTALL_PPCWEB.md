@@ -1,13 +1,15 @@
 # PPCWeb auf einem neuen Server installieren und updaten
 
-Stand: **2026-11-27** · Quelle: https://github.com/WPreier/PPCWeb  
-Aktuelle Version: Datei [`VERSION`](../VERSION) bzw. Git-Tag `v0.1.1.x`
+Stand: **2026-12-23** · Quelle: https://github.com/WPreier/PPCWeb  
+Aktuelle Version: Datei [`VERSION`](../VERSION) (`0.2.0.4`) bzw. Git-Tag `v0.2.0.4`
 
-Diese Anleitung gilt für **jeden neuen Linux-Server** (nicht nur kmbhelp).  
+Diese Anleitung gilt für **jeden neuen Linux-Server** (inkl. `kmbhelp` / `192.168.36.55`).  
 Spezialdokus:
 
 | Thema | Datei |
 |---|---|
+| Mehrsprachigkeit (EU-22, `/<lang>/`, Generator) | [`MEHRSPRACHIGKEIT.md`](MEHRSPRACHIGKEIT.md) |
+| Design „Warm“ (`theweb2/`) | [`DESIGN_WARM.md`](DESIGN_WARM.md) |
 | Kontaktformular-Architektur & Tests | [`KONTAKTFORMULAR.md`](KONTAKTFORMULAR.md) |
 | Nur `ppc-contact` bauen/installieren | [`INSTALL_PPC_CONTACT.md`](INSTALL_PPC_CONTACT.md) |
 | Security-Header | [`SECURITY_HEADERS.md`](SECURITY_HEADERS.md) |

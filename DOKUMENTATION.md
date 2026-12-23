@@ -1,7 +1,9 @@
 # Dokumentation – PPCWeb (ppc.at)
 
-Stand: **2026-12-03** · Aktuelle Version: siehe Datei [`VERSION`](VERSION) und Footer auf der Startseite (`theweb/index.html`).
+Stand: **2026-12-23** · Aktuelle Version: siehe Datei [`VERSION`](VERSION) (`0.2.0.4`) und Footer aller generierten Seiten (`theweb/<lang>/`, `theweb2/<lang>/`).
 
+**Mehrsprachigkeit (EU-22, Generator, SEO):** [`docs/MEHRSPRACHIGKEIT.md`](docs/MEHRSPRACHIGKEIT.md)  
+**Design „Warm“ (`theweb2/`):** [`docs/DESIGN_WARM.md`](docs/DESIGN_WARM.md)  
 **Neuinstallation / Update auf einem Server:** [`docs/INSTALL_PPCWEB.md`](docs/INSTALL_PPCWEB.md)  
 **ALTCHA in andere Websites:** [`docs/ALTCHA_EINBAU.md`](docs/ALTCHA_EINBAU.md)  
 **Kontaktformular / M-Con / Captcha:** [`docs/KONTAKTFORMULAR.md`](docs/KONTAKTFORMULAR.md)  
@@ -21,8 +23,8 @@ Diese Dokumentation beschreibt Aufbau, Versionierung, Pflege und Deployment der 
 | **Lokaler Pfad** | `…\Meine Ablage\PPCNeu.2026\PPCWeb` (Google Drive / Meine Ablage) |
 | **Remote** | `origin` → https://github.com/WPreier/PPCWeb.git |
 | **Branch** | `main` (tracked: `origin/main`) |
-| **Web-Inhalt** | Ordner `theweb/` |
-| **Versionierung** | aktiv (Schema `0.1.1.<Patch>`, Dateien unten) |
+| **Web-Inhalt** | Ordner `theweb/` (Classic) und `theweb2/` (Warm) – jeweils mit 22 Sprachverzeichnissen |
+| **Versionierung** | aktiv (Schema `0.2.0.<Patch>`, Dateien unten) |
 
 Prüfung (PowerShell im Projektordner):
 
@@ -42,10 +44,11 @@ Wenn `origin` auf `WPreier/PPCWeb` zeigt und `main...origin/main` ohne „ahead/
 
 Statische Website (HTML / CSS / JS) für **https://ppc.at** – persönlicher IT-Dienstleister (Administration, Security) in Ostösterreich.
 
-- Kein Build-Schritt, kein Framework
-- Deutsch als Hauptsprache
+- Reines statisches Ergebnis auf dem Webserver (kein Server-Framework, kein Node-Build)
+- **22 europäische Sprachen** jeweils im eigenen ISO-639-1-Unterverzeichnis (`/<lang>/`), Deutsch (`de`) als Standard (`x-default`); Griechisch (`el`) und Bulgarisch (`bg`) vorerst ausgelassen – siehe [`docs/MEHRSPRACHIGKEIT.md`](docs/MEHRSPRACHIGKEIT.md)
+- Reproduzierbare Erzeugung aus `i18n/*.json` per `go run ./scripts/build-site.go` für beide Designs (`theweb/` Classic und `theweb2/` Warm)
 - Hell-/Dunkelmodus
-- Kontakt primär per **Telefon** und **E-Mail** (kein Formular)
+- Kontakt per **Telefon**, **E-Mail** und **Kontaktformular** mit selbst gehostetem ALTCHA (`ppc-contact` → M-Con)
 
 Inhaber / Ansprechpartner: **Ing. Wolfgang Preier** · `preier@ppc.at` · `+43 664 8585826`
 
@@ -55,22 +58,24 @@ Inhaber / Ansprechpartner: **Ing. Wolfgang Preier** · `preier@ppc.at` · `+43 6
 
 ```
 PPCWeb/                          ← Projekt / Git-Repo
-├── VERSION                      Aktuelle Versionsnummer (eine Zeile)
+├── VERSION                      Aktuelle Versionsnummer (eine Zeile: 0.2.0.4)
 ├── CHANGELOG.md                 Alle Änderungen mit Datum & Version
 ├── DOKUMENTATION.md             Diese Datei
 ├── README.md                    Kurzüberblick
 ├── .gitignore
-└── theweb/                      ← Document Root: nur das auf den Webserver
-    ├── index.html               Startseite (enthält Versionsnummer)
-    ├── security.html / administration.html / …
-    ├── kontakt.html / impressum.html / 404.html
-    ├── robots.txt / sitemap.xml / humans.txt
-    ├── site.webmanifest / .htaccess
-    ├── .well-known/security.txt
-    └── assets/
-        ├── css/style.css
-        ├── js/main.js
-        └── images/ (logo, penguin, favicon.svg, …)
+├── i18n/                        22 Sprachdateien (<lang>.json)
+├── scripts/
+│   └── build-site.go            Statischer Generator + Integritätsprüfung (Go Stdlib)
+├── docs/                        Spezialdokumentationen (u. a. MEHRSPRACHIGKEIT.md)
+├── server/                      Kontakt-Bridge (ppc-contact), Proxy-/systemd-Vorlagen
+├── theweb/                      ← Document Root Classic (oder theweb2/ für Warm)
+│   ├── index.html               Sprach-Weiterleitung & 22-Sprachen-Auswahl
+│   ├── *.html                   Legacy-Redirects auf /<lang>/<seite> + Root-404
+│   ├── robots.txt / sitemap.xml / humans.txt / site.webmanifest / .htaccess / _headers
+│   ├── .well-known/security.txt
+│   ├── assets/                  Gemeinsame CSS, JS (inkl. lang-redirect.js, ALTCHA), Bilder
+│   ├── cs/ da/ de/ en/ es/ …    22 Sprachverzeichnisse (je 8 Seiten)
+└── theweb2/                     ← Document Root Design „Warm“ (identische EU-22-Struktur)
 ```
 
 | Datei / Ordner | Aufgabe |
@@ -118,27 +123,26 @@ Das ist **kein** geheimes Systemverzeichnis, sondern ein **Internet-Standard**:
  └─────── Major 0 (Aufbau / Redesign-Phase)
 ```
 
-Aktuell: **0.2.0.3** (Proxy-Doku ALTCHA; Design „Warm“ in `theweb2/`)
+Aktuell: **0.2.0.4** (Mehrsprachigkeit EU-22 mit eigenem `/<lang>/`-Verzeichnis in `theweb/` und `theweb2/`, Generator `scripts/build-site.go`)
 
 ### Wo steht die Version?
 
 | Ort | Inhalt |
 |---|---|
-| `VERSION` | Nur die Nummer, z. B. `0.1.1.4` |
-| `theweb/index.html` | `<meta name="version" content="…">` und Footer |
-| `CHANGELOG.md` | Abschnitt `## [0.1.1.x] – JJJJ-MM-TT` |
-| Git-Tag (optional) | `v0.1.1.4` |
+| `VERSION` | Nur die Nummer, z. B. `0.2.0.4` |
+| Alle generierten HTML-Seiten (`theweb/`, `theweb2/`) | `<meta name="version" content="…">` und Footer (automatisch durch `build-site.go`) |
+| `CHANGELOG.md` | Abschnitt `## [0.2.0.x] – JJJJ-MM-TT` |
+| Git-Tag | `v0.2.0.4` |
 
 ### Neue Version veröffentlichen (Checkliste)
 
-1. Änderungen am Code/Content in `theweb/` vornehmen
-2. In `VERSION` die Patchnummer erhöhen (z. B. `0.1.1.3` → `0.1.1.4`)
-3. In `theweb/index.html` beide Stellen anpassen (`meta` + Footer + HTML-Kommentar)
+1. Texte in `i18n/<lang>.json` bzw. Templates/CSS/JS anpassen
+2. In `VERSION` die Patchnummer erhöhen (z. B. `0.2.0.4` → `0.2.0.5`)
+3. `go run ./scripts/build-site.go` ausführen (erzeugt und prüft alle 368 HTML-Seiten + Sitemaps)
 4. In `CHANGELOG.md` neuen Abschnitt mit **Datum** und **Nummer** oben einfügen
-5. Optional: diese Doku aktualisieren; bei neuen Seiten `sitemap.xml` ergänzen
-6. Git committen (und pushen)
-7. Optional: `git tag v0.1.1.4` und Tag pushen
-8. **Inhalt von `theweb/`** auf den Webserver deployen (siehe Abschnitt 5)
+5. Optional: diese Doku aktualisieren
+6. Git committen, in `main` mergen, pushen und Tag `v0.2.0.x` setzen/pushen
+7. **Inhalt von `theweb2/` (Warm) bzw. `theweb/` (Classic)** auf den Webserver deployen (siehe Abschnitt 5)
 
 ---
 
@@ -245,6 +249,7 @@ Siehe auch `README.md` und `CHANGELOG.md`.
 
 | Version | Datum | Kurzbeschreibung |
 |---|---|---|
+| 0.2.0.4 | 2026-12-23 | Mehrsprachigkeit (22 EU-Sprachen in `/<lang>/`, ohne `el`/`bg`), Generator `scripts/build-site.go`, [`docs/MEHRSPRACHIGKEIT.md`](docs/MEHRSPRACHIGKEIT.md) |
 | 0.2.0.3 | 2026-12-03 | CSP `worker-src … blob:` – ALTCHA hing bei „Wird geprüft…“ |
 | 0.2.0.2 | 2026-12-03 | Proxy-Beispiele SeDat/Nginx/Apache für ALTCHA (`docs/PROXY_ALTCHA.md`) |
 | 0.2.0.1 | 2026-12-03 | Neues Design „Warm“ in `theweb2/` ([`docs/DESIGN_WARM.md`](docs/DESIGN_WARM.md)) |

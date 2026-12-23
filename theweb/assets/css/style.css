@@ -963,3 +963,180 @@ a.card:hover {
     width: min(100%, 260px);
   }
 }
+
+/* =========================================================
+   Sprachumschalter & Root-Sprachauswahl (EU-22)
+   ========================================================= */
+.lang-switcher {
+  position: relative;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 40px;
+  padding: 0 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.lang-toggle:hover,
+.lang-toggle:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.lang-toggle .chevron {
+  width: 0.85rem;
+  height: 0.85rem;
+  transition: transform 0.2s;
+}
+
+.lang-switcher.open .lang-toggle .chevron {
+  transform: rotate(180deg);
+}
+
+.lang-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: 200;
+  min-width: 310px;
+  max-height: 70vh;
+  overflow-y: auto;
+  padding: 0.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  grid-template-columns: repeat(2, minmax(140px, 1fr));
+  gap: 0.2rem;
+}
+
+.lang-switcher.open .lang-menu {
+  display: grid;
+}
+
+.lang-menu a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.lang-menu a:hover,
+.lang-menu a:focus-visible {
+  background: var(--accent-soft);
+  color: var(--ink);
+  outline: none;
+}
+
+.lang-menu a.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 800;
+}
+
+.lang-code {
+  display: inline-block;
+  min-width: 1.7rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.lang-menu a.active .lang-code {
+  opacity: 1;
+}
+
+.lang-gateway {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 4rem;
+  text-align: center;
+}
+
+.lang-gateway h1 {
+  font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+  color: var(--ink);
+  margin: 1rem 0 0.5rem;
+}
+
+.lang-gateway .lead {
+  color: var(--text-muted);
+  margin: 0 auto 2rem;
+  max-width: 38rem;
+}
+
+.lang-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 0.75rem;
+  text-align: left;
+}
+
+.lang-tile {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.lang-tile:hover,
+.lang-tile:focus-visible {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  outline: none;
+}
+
+.lang-tile-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .lang-menu {
+    min-width: 220px;
+    width: min(260px, 88vw);
+    grid-template-columns: 1fr;
+  }
+}
+

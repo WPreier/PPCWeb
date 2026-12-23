@@ -2,14 +2,36 @@
 
 Alle Änderungen an diesem Projekt werden in dieser Datei dokumentiert.
 
-**Versionsschema:** `0.1.1.<Patchnummer>`  
-Beispiel: `0.1.1.1` = Basis 0.1.1, Patch 1.
+**Versionsschema:** `0.2.0.<Patchnummer>` (früher `0.1.1.<Patchnummer>`)  
+Beispiel: `0.2.0.4` = Produktlinie 0.2, Patch 4.
 
 Bei jeder Veröffentlichung:
 1. Patchnummer erhöhen (Datei `VERSION`)
-2. Eintrag hier mit **Datum** und **Versionsnummer** ergänzen
-3. Versionsnummer in `theweb/index.html` aktualisieren (`meta name="version"` und Footer)
-4. Git-Commit (und Tag optional: `v0.2.0.3`)
+2. `go run ./scripts/build-site.go` ausführen (aktualisiert alle HTML-Seiten in `theweb/` und `theweb2/` inkl. `<meta name="version">` und Footer)
+3. Eintrag hier mit **Datum** und **Versionsnummer** ergänzen
+4. Git-Commit, Merge in `main` und Tag (`v0.2.0.4`)
+
+---
+
+## [0.2.0.4] – 2026-12-23
+
+### Added
+- **Mehrsprachige Verzeichnisstruktur (22 europäische Sprachen)** in `theweb/` (Classic) und `theweb2/` (Warm):
+  - Eigene ISO-639-1-Verzeichnisse: `cs/`, `da/`, `de/`, `en/`, `es/`, `et/`, `fi/`, `fr/`, `ga/`, `hr/`, `hu/`, `it/`, `lt/`, `lv/`, `mt/`, `nl/`, `pl/`, `pt/`, `ro/`, `sk/`, `sl/`, `sv/` (je 8 Seiten: `index.html`, `security.html`, `administration.html`, `referenzen.html`, `partner.html`, `kontakt.html`, `impressum.html`, `404.html`)
+  - Griechisch (`el`) und Bulgarisch (`bg`) wegen abweichender Schriften vorerst bewusst ausgelassen
+- 22 vollständige Übersetzungsdateien unter `i18n/<lang>.json`
+- Reproduzierbarer statischer Generator + Integritätsprüfung `scripts/build-site.go` (reine Go-Standardbibliothek, prüft alle 368 HTML-Dateien, 16.396 Links/Assets, JSON-LD, `contact-i18n`, ALTCHA-Strings, CSP und Sitemaps)
+- Sprachumschalter-Dropdown im Header (`.lang-switcher`) auf allen Unterseiten mit Erhalt der aktuellen Seite und lokaler Speicherung (`localStorage['ppc_lang']`)
+- Automatische Spracherkennung & Weiterleitung im Root über `assets/js/lang-redirect.js` (`/` → `/<lang>/`) inkl. klickbarer 22-Sprachen-Auswahlseite (`/?choose=1` / No-JS)
+- Kompatibilitäts-Redirects für bestehende Root-URLs (`security.html`, `administration.html`, `referenzen.html`, `partner.html`, `kontakt.html`, `impressum.html` inkl. `#datenschutz`)
+- Mehrsprachige `sitemap.xml` mit `xhtml:link rel="alternate" hreflang="…"` (154 URLs pro Theme) sowie vollständige `hreflang`-Tags + `x-default` (`de`) auf allen Seiten
+- Dokumentation [`docs/MEHRSPRACHIGKEIT.md`](docs/MEHRSPRACHIGKEIT.md)
+
+### Changed
+- `assets/js/contact.js` liest alle Formular-, Fehler- und Diagnosemeldungen lokalisiert aus `<script id="contact-i18n" type="application/json">`
+- `assets/js/main.js` unterstützt lokalisierte ARIA-Labels für Theme- und Menü-Buttons sowie das Sprachumschalter-Dropdown
+- `site.webmanifest` nutzt root-relativen Icon-Pfad (`/assets/images/favicon.svg`); `.well-known/security.txt` verweist auf `https://ppc.at/de/impressum.html#datenschutz`
+- Einheitliche Versionsangabe `0.2.0.4` auf allen generierten Seiten beider Themes (`theweb/` und `theweb2/`)
 
 ---
 

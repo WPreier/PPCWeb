@@ -1,0 +1,358 @@
+{
+  "code": "et",
+  "og_locale": "et_EE",
+  "native_name": "Eesti",
+  "english_name": "Estonian",
+  "common": {
+    "skip_to_content": "Liigu sisu juurde",
+    "nav_aria": "Peamenüü",
+    "logo_aria": "Penguin Power Communication – Avaleht",
+    "nav_home": "Avaleht",
+    "nav_security": "Turvalisus",
+    "nav_administration": "Haldus",
+    "nav_references": "Viited",
+    "nav_partner": "Partnerid",
+    "nav_contact": "Kontakt",
+    "call_now_title": "Helista kohe",
+    "call_aria_prefix": "Helista:",
+    "theme_dark_aria": "Lülita tume režiim sisse",
+    "theme_light_aria": "Lülita hele režiim sisse",
+    "menu_open_aria": "Ava menüü",
+    "menu_close_aria": "Sulge menüü",
+    "lang_switcher_aria": "Vali keel",
+    "breadcrumb_aria": "Asukoharada",
+    "footer_tagline_short": "IT-teenused · Ida-Austria",
+    "footer_tagline_long": "Ing. Wolfgang Preier · personaalne IT-teenusepakkuja halduseks ja turvalisuseks Ida-Austrias.",
+    "footer_pages": "Lehed",
+    "footer_legal": "Õigusinfo",
+    "footer_imprint": "Ettevõtte andmed",
+    "footer_privacy": "Privaatsus",
+    "jsonld_description": "Personaalne IT-teenusepakkuja Ida-Austrias – Haldus ja turvalisus.",
+    "area_served": "Ida-Austria"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | Toimiv IT",
+    "title_warm": "Penguin Power Communication – IT-haldus ja turvalisus Ida-Austrias",
+    "meta_desc": "Personaalne IT-teenusepakkuja Ida-Austrias: IT-turvalisus ja haldus ilma keerulise žargoonita. Ing. Wolfgang Preier – usaldusväärne üle 20 aasta.",
+    "eyebrow": "IT-teenused · Ida-Austria",
+    "hero_h1_before": "IT, mis ",
+    "hero_h1_accent": "toimib",
+    "hero_h1_after": " – personaalse hoolega Ida-Austrias.",
+    "hero_lead": "Turvalisus ja haldus ilma keerulise tehnilise kõnepruugita. Usaldusväärne, ettenägelik ja kättesaadav – üle 20 aasta.",
+    "btn_call": "Helista",
+    "btn_callback": "Telli tagasihelistamine",
+    "btn_services": "Vaata teenuseid",
+    "trust_years": "aastat kogemust",
+    "trust_contact": "kindel kontaktisik",
+    "trust_costs": "varjatud kulusid",
+    "penguin_alt": "PPC pingviin – teie sõbralik IT-kaaslane",
+    "float1_title": "Kaitstud ja hoitud",
+    "float1_sub": "Läbimõeldud turvalisus",
+    "float2_title": "Üks kontaktisik",
+    "float2_sub": "Selged vastused",
+    "services_kicker": "Teenused",
+    "services_h2": "Mille teie eest enda kanda võtame",
+    "services_lead": "Kaks selget fookust – et teie IT töötaks sujuvalt ja saaksite keskenduda oma ettevõttele.",
+    "service_sec_title": "Turvalisus",
+    "service_sec_text": "Kaitse viiruste, volitamata ligipääsu ja katkestuste eest – selgelt lahti seletatud ja usaldusväärselt hallatud.",
+    "service_admin_title": "Haldus",
+    "service_admin_text": "Hooldus, uuendused, varukoopiad ja võrk – hoolitseme enne, kui midagi tõrkuma hakkab.",
+    "learn_more": "Loe lähemalt",
+    "compare_kicker": "Erinevus",
+    "compare_h2": "Erinevus, mida tunnete",
+    "compare_lead": "Vähem pettumust, rohkem selgust – nii peabki IT tunduma.",
+    "compare_bad_title": "Tihti kogetud",
+    "compare_bad_items": [
+      "Lubaduste edasilükkamine ühest korrast teise",
+      "Erialaterminid, millest keegi aru ei saa",
+      "Ootamatud lisakulud"
+    ],
+    "compare_good_title": "PPC-ga",
+    "compare_good_items": [
+      "Selged vastused ja üks kindel kontaktisik",
+      "Selgitused arusaadavas igapäevakeeles",
+      "Läbipaistvad hinnad – Ida-Austrias sõidutasuta"
+    ],
+    "steps_kicker": "Kolme sammuga",
+    "steps_h2": "Kuidas alustame koostööd",
+    "steps_lead": "Lihtsalt ja müügisurveta – otsustate rahulikult.",
+    "steps": [
+      {
+        "title": "Kõne või tagasihelistamine",
+        "text": "Võtate ühendust – või helistame teile tagasi sobival ajal."
+      },
+      {
+        "title": "Lühike vestlus",
+        "text": "Kuulame, selgitame vajadused ning näitame valikuid koos plusside ja miinustega."
+      },
+      {
+        "title": "Selge tugi",
+        "text": "Elluviimine ja järjepidev hooldus – partnerluses ja läbipaistvalt."
+      }
+    ],
+    "cta_h2": "Helistage julgelt – pingviin rõõmustab",
+    "cta_text": "Tasuta ja kohustusteta. Näitame võimalusi ja kulusid – teie otsustate.",
+    "cta_contact_btn": "Kontakt ja kättesaadavus"
+  },
+  "security": {
+    "title": "IT-turvalisus | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationi IT-turvalisus: tulemüürid, VPN, viirusetõrje, ligipääsukontroll ja koolitused Ida-Austrias.",
+    "kicker": "IT-turvalisus",
+    "h1": "IT-turvalisus",
+    "lead": "Sest digitaalne turvalisus on täna sama tähtis kui välisukse võti.",
+    "illu_alt": "Illustratsioon: uks kaitsekilbi ja lukuauguga",
+    "quote": "Hea lukk kaitseb ainult siis, kui see on lukus.",
+    "story_p1": "Digimaailmas pole see teisiti. Te ei jätaks ust pärani – miks teha järeleandmisi IT-turvalisuses?",
+    "story_p2": "Hoolitseme selle eest, et keegi ei hiiliks märkamatult läbi teie digitaalsete uste ja akende. Tulemüürid, viirusetõrje ja turvaline ligipääs: midagi ei jäeta juhuse hooleks. Kontrollime, jälgime ja kaitseme regulaarselt ning jälgitavalt.",
+    "story_strong": "Et teie ettevõte ei saaks ebameeldivaid üllatusi, vaid oleks kaitstud.",
+    "services_kicker": "Teenused",
+    "services_h2": "Meie IT-turvalisuse teenused",
+    "cards": [
+      {
+        "title": "Tulemüüride haldus ja seire",
+        "text": "Regulaarne kontroll rünnakute tuvastamiseks ja tõrjumiseks, et sissemurdmiskatsed varakult avastada."
+      },
+      {
+        "title": "VPN-ligipääsukontroll",
+        "text": "Turvaline kaugtöö ja jälgitav ligipääs – kes ja millal pääseb sisse?"
+      },
+      {
+        "title": "Viirusetõrje ja seadmekaitse",
+        "text": "Regulaarsed kontrollid kohapeal ja võrgus. Kõigi seadmete seire."
+      },
+      {
+        "title": "Kommutaatorid ja ligipääsukaitse",
+        "text": "Pordikaitse ja kaasaegne ligipääsukontroll (nt žetoon või kaart) – ligipääs ainult volitatutele."
+      },
+      {
+        "title": "Tulemüürid ja lüüsid",
+        "text": "Ruuterid, lüüsid ja tulemüürisüsteemid koos rämpspostifiltri ja lisakaitsega."
+      },
+      {
+        "title": "VPN, puhverserverid ja filtrid",
+        "text": "Turvalised ühendused, veebifiltrid ja eraldatud sirvimiskeskkonnad – selgelt dokumenteeritud."
+      },
+      {
+        "title": "Turvakoolitused",
+        "text": "Arusaadavad ja praktilised – sest inimene on sageli kõige nõrgem lüli."
+      },
+      {
+        "title": "Koormuse tasakaalustamine ja tõrkekindlus",
+        "text": "Mitmekordne internetiühendus kõrge käideldavuse tagamiseks ühe ühenduse katkemisel."
+      }
+    ],
+    "cta_h2": "Laske oma IT-turvalisust kontrollida",
+    "cta_text": "Kohustusteta. Konfidentsiaalselt. Arusaadavalt. Et saaksite rahulikult magada.",
+    "cta_call": "Helista",
+    "cta_contact": "Kontakt"
+  },
+  "administration": {
+    "title": "IT-haldus | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationi IT-haldus: süsteemide seire, hooldus, uuendused, varukoopiad, võrk ja litsentsid Ida-Austrias.",
+    "kicker": "IT-haldus",
+    "h1": "IT-haldus",
+    "lead": "Stabiilsus, turvalisus ja tõhusus – et saaksite keskenduda oma põhitegevusele.",
+    "illu_alt": "Illustratsioon: server hammasratta ja seirekõveraga",
+    "quote": "Olete keset olulist projekti – ja järsku lakkab süsteem töötamast.",
+    "story_p1": "Katkestus, mida keegi ei vaja. Tänapäeva äris on toimiv IT elutähtis. Meie haldus tagab, et süsteemid mitte ainult ei tööta, vaid neid hooldatakse ennetavalt.",
+    "story_strong": "Me ei loe moraali, vaid oleme teie kõrval. Tegutseme enne probleemide tekkimist.",
+    "services_kicker": "Teenused",
+    "services_h2": "Meie IT-haldusteenused",
+    "cards": [
+      {
+        "title": "Süsteemide seire",
+        "text": "Tõrgete ja rikete varajane tuvastamine – sageli reageerime enne, kui midagi märkate."
+      },
+      {
+        "title": "Hooldus ja uuendused",
+        "text": "Alati ajakohane nii turvalisuse kui jõudluse poolest."
+      },
+      {
+        "title": "Võrgu- ja ligipääsuhaldus",
+        "text": "Korrastatud kasutajahaldus ja tundlike andmete kaitse."
+      },
+      {
+        "title": "Ressursihaldus",
+        "text": "Optimaalne salvestusruum ja koormus – ilma liigsete pudelikaelteta."
+      },
+      {
+        "title": "Temperatuurikontroll",
+        "text": "Kaitse riistvarakahjustuste eest ülekuumenemise korral serveriruumides ja kappides."
+      },
+      {
+        "title": "Ribalaiuse seire",
+        "text": "Et internet ei pidurdaks tööd – ülekoormuse varajane avastamine."
+      },
+      {
+        "title": "Turvakontseptsioonid ja varukoopiad",
+        "text": "Kaitse andmekao, rünnakute ja seisakute eest – varukoopiad, mis päriselt toimivad."
+      },
+      {
+        "title": "Tarkvarahooldus ja litsentsid",
+        "text": "Kord ja selgus kasutatavates programmides ning litsentsides."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Ei ootamatuid katkestusi",
+        "text": "Ennetav hooldus pideva tulekahjude kustutamise asemel."
+      },
+      {
+        "title": "Ei varjatud kulusid",
+        "text": "Läbipaistev kokkulepe – teate alati, mille eest maksate."
+      },
+      {
+        "title": "Ei raisatud aega",
+        "text": "Üks kontaktisik, lühikesed teed, kiire ülevaade."
+      }
+    ],
+    "note": "Rätsepatööna IT-haldus – ilma jäikade pakettideta. Läbipaistev ja õiglane.",
+    "cta_h2": "Küsige kohustusteta nõu kohe",
+    "cta_text": "Ettevõtetele, kes ootavad enamat kui „kuidagimoodi töötavat IT-d“.",
+    "cta_call": "Helista",
+    "cta_contact": "Kontakt"
+  },
+  "references": {
+    "title": "Viited | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationi viited: pikaajalised kliendisuhted Austria ettevõtete ja organisatsioonidega.",
+    "kicker": "Viited",
+    "h1": "Viited",
+    "lead": "Pikaajalised kliendisuhted – usaldus tulemuste kaudu.",
+    "illu_alt": "Illustratsioon: ühendatud majad künklikul maastikul",
+    "note": "Palju teisi ettevõtteid ja erakliente piirkonnas – sageli juba aastakümneid.",
+    "cta_h2": "Soovite sellesse nimekirja kuuluda?",
+    "cta_text": "Helistage meile – arutame kohustusteta, kuidas saame toetada.",
+    "cta_contact": "Kontakt"
+  },
+  "partner": {
+    "title": "Partnerid | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationi partnerid: Malama IT – täiendavad IT-teenused selge koordineerimise ja ühe kontaktisikuga.",
+    "kicker": "Partnerid",
+    "h1": "Partnerid",
+    "lead": "Koostöö valitud tehnoloogia- ja teenuspartneritega – tugeva võrgustiku eelis.",
+    "illu_alt": "Illustratsioon: kaks ühendatud ketilüli",
+    "malama_kicker": "Partner",
+    "malama_text": "Meie partner täiendavateks IT-teenusteks. Koos katame igapäevasest kaugemale ulatuvad vajadused – selge koordineerimise ja ühe kontaktisikuga teile.",
+    "malama_cta": "Külasta malama.at",
+    "cta_h2": "Huvi partnerluse vastu?",
+    "cta_text": "Võtke julgelt ühendust telefoni või e-posti teel.",
+    "cta_call": "Helista",
+    "cta_contact": "Kontakt"
+  },
+  "contact": {
+    "title": "Kontakt | Penguin Power Communication",
+    "meta_desc": "Võtke ühendust Penguin Power Communicationiga – botikaitsega vorm, telefon või e-post. Ing. Wolfgang Preier, Ida-Austria.",
+    "kicker": "Kontakt",
+    "h1_classic": "Kontakt",
+    "h1_warm": "Räägime sellest.",
+    "lead": "Tellige tagasihelistamine vormi kaudu – või helistage või saatke e-kiri otse.",
+    "illu_alt": "Illustratsioon: kiri, telefon ja jutumull",
+    "form_h2": "Saada sõnum",
+    "form_intro": "Kirjutage lühidalt, milles asi – võtame teiega isiklikult ühendust.",
+    "label_name": "Nimi *",
+    "label_email": "E-post *",
+    "label_phone": "Telefon (valikuline)",
+    "label_topic": "Teema",
+    "topic_callback": "Tagasihelistamine",
+    "topic_security": "Turvalisus",
+    "topic_administration": "Haldus",
+    "topic_other": "Muu",
+    "label_message": "Sõnum *",
+    "privacy_before_link": "Olen tutvunud ",
+    "privacy_link_text": "privaatsusteatega",
+    "privacy_after_link": " ja nõustun oma andmete töötlemisega päringule vastamiseks. *",
+    "altcha_label": "Ma ei ole robot",
+    "altcha_verifying": "Kontrollimine…",
+    "altcha_verified": "Kinnitatud",
+    "altcha_error": "Kontroll ebaõnnestus – kontrolli API-t",
+    "submit_btn": "Saada sõnum",
+    "privacy_note": "Ise majutatud botikaitse (ALTCHA) – ilma jälgimisküpsisteta.",
+    "aside_aria": "Otsekontakt",
+    "card_phone": "Telefon",
+    "card_email": "E-post",
+    "card_location": "Asukoht",
+    "card_person": "Kontaktisik",
+    "js": {
+      "privacy_unchecked": "Palun nõustuge privaatsusteatega.",
+      "altcha_incomplete": "Viige botikontroll lõpule (märkige ruut ja oodake „Kinnitatud“).",
+      "sending": "Saatmine …",
+      "sent_ok": "Aitäh! Teie sõnum on kätte saadud. Võtame isiklikult ühendust.",
+      "network_error": "Võrguviga. Kontrollige ühendust või helistage meile.",
+      "send_failed_generic": "Saatmine ebaõnnestus. Proovige hiljem uuesti.",
+      "err_captcha_failed": "Botikontroll ebaõnnestus. Laadige leht uuesti ja proovige uuesti.",
+      "err_rate_limited": "Liiga palju katseid. Oodake hetk.",
+      "err_too_fast": "Palun saatke vorm veidi aeglasemalt.",
+      "err_form_expired": "Vorm on aegunud. Laadige leht uuesti.",
+      "err_privacy_required": "Andmetöötluse nõusolek on vajalik.",
+      "err_send_failed": "Saatmine on ajutiselt kättesaamatu. Helistage või saatke e-kiri.",
+      "err_invalid_email": "Sisestage kehtiv e-posti aadress.",
+      "err_invalid_message": "Sisestage sõnum.",
+      "err_invalid_name": "Sisestage oma nimi.",
+      "err_forbidden": "Päring sellest päritolust ei ole lubatud (allowed_origins).",
+      "help_http_prefix": "Botikontroll: API vastas koodiga HTTP ",
+      "help_http_suffix": ". Kontrollige ppc-contact ja /api/ suunamist.",
+      "help_not_json": "Botikontroll: /api/altcha/challenge ei tagasta JSON-i.",
+      "help_incomplete_json": "Botikontroll: puudulik väljakutse JSON.",
+      "help_unreachable": "Botikontroll: /api/altcha/challenge ei ole kättesaadav."
+    }
+  },
+  "imprint": {
+    "title": "Ettevõtte andmed ja Privaatsus | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationi (Ing. Wolfgang Preier, Pilgersdorf) ettevõtte andmed ja privaatsuspoliitika.",
+    "kicker": "Õigusinfo",
+    "h1": "Ettevõtte andmed ja Privaatsus",
+    "imprint_h2": "Ettevõtte andmed",
+    "owner_label": "Omanik:",
+    "country": "Austria",
+    "phone_label": "Telefon:",
+    "email_label": "E-post:",
+    "website_label": "Veebileht:",
+    "vat_line": "KMKR number (UID): ATU44653709",
+    "business_line": "Tegevusala: IT-teenuste osutamine ja arvutitarvikute müük",
+    "chamber_line": "Burgenlandi Majanduskoja liige (Wirtschaftskammer Burgenland)",
+    "authority_line": "Järelevalveasutus: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Kohaldatavad õigusaktid: Austria ettevõtlusseadus / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Vaidluste veebipõhine lahendamine: Euroopa Komisjon pakub ODR-platvormi: ",
+    "odr_after": ". Me ei ole kohustatud ega valmis osalema tarbijavaidluste lahendamise menetlustes.",
+    "privacy_h2": "Privaatsus",
+    "controller_intro": "Vastutav töötleja sellel veebilehel:",
+    "contact_data_p": "Isikuandmeid töödeldakse, kui võtate meiega ühendust telefoni, e-posti või kontaktivormi kaudu.",
+    "form_h3": "Kontaktivorm",
+    "form_p": "Vormi kaudu kogume nime, e-posti, valikulise telefoni, teema ja sõnumi ning tehnilised kaitseandmed (nt ajatempel, botikontroll). Kontroll kasutab ise majutatud ALTCHA-d (proof-of-work) ilma jälgimisküpsisteta ja kolmandatele osapooltele edastamata. Sõnum edastatakse meie postiliidese (M-Con) kaudu, kus seda võidakse lühiajaliselt säilitada kohaletoimetamise tagamiseks.",
+    "purpose_h3": "Eesmärgid ja õiguslikud alused",
+    "purpose_items": [
+      "Päringute käsitlemine ja lepingueelsed sammud (IKÜM art 6 lg 1 p b)",
+      "Nõusolek vormi andmete töötlemiseks (IKÜM art 6 lg 1 p a) – tagasivõetav",
+      "Veebilehe töö ja turvalisus (serverilogid, väärkasutuse tõkestamine) õigustatud huvi alusel (IKÜM art 6 lg 1 p f)"
+    ],
+    "hosting_h3": "Majutus ja logifailid",
+    "hosting_p": "Veebilehe külastamisel võidakse serverilogidesse salvestada tehniliselt vajalikud ühendusandmed (IP-aadress, aeg, vaadatud leht, brauser) stabiilsuse ja turvalisuse tagamiseks; need kustutatakse või anonüümitakse tavaliselt kiiresti.",
+    "fonts_h3": "Fondid",
+    "fonts_p": "Fondid laaditakse Bunny Fonts (bunny.net) kaudu, mis võib edastada teie IP-aadressi teenusepakkujale. Saate veebifondid brauseris välja lülitada, siis kasutatakse süsteemifonti.",
+    "cookies_h3": "Küpsised ja jälgimine",
+    "cookies_p_before": "Jälgimis- ega turundusküpsiseid ei kasutata. Teema- ja keele-eelistuse salvestamiseks kasutatakse ainult teie brauseri kohalikku salvestusruumi (",
+    "cookies_p_after": ") ilma andmeid meile edastamata.",
+    "retention_h3": "Säilitamisaeg",
+    "retention_p": "E-posti ja telefoni päringuid säilitame ainult nende lahendamiseks ja seadusest tulenevate säilitamiskohustuste täitmiseks.",
+    "rights_h3": "Teie õigused",
+    "rights_items": [
+      "Tutvumine, parandamine, kustutamine ja töötlemise piiramine",
+      "Andmete ülekantavus",
+      "Vastuväide õigustatud huvil põhinevale töötlemisele"
+    ],
+    "rights_dsb_before": "Kaebus Austria Andmekaitseametile (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Andmekaitse küsimustes võtke palun ühendust ülal toodud kontaktidel."
+  },
+  "notfound": {
+    "title": "Lehte ei leitud | Penguin Power Communication",
+    "meta_desc": "Seda lehte kahjuks ei eksisteeri.",
+    "kicker": "Viga 404",
+    "h1_classic": "404 – Lehte ei leitud",
+    "h1_warm": "Lehte ei leitud",
+    "text": "Pingviin otsis igalt poolt, kuid seda lehte siin pole. Minge tagasi avalehele või helistage meile.",
+    "btn_home": "Avalehele",
+    "btn_call": "Helista"
+  }
+}

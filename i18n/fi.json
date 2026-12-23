@@ -1,0 +1,358 @@
+{
+  "code": "fi",
+  "og_locale": "fi_FI",
+  "native_name": "Suomi",
+  "english_name": "Finnish",
+  "common": {
+    "skip_to_content": "Siirry sisältöön",
+    "nav_aria": "Päävalikko",
+    "logo_aria": "Penguin Power Communication – Etusivu",
+    "nav_home": "Etusivu",
+    "nav_security": "Tietoturva",
+    "nav_administration": "Ylläpito",
+    "nav_references": "Referenssit",
+    "nav_partner": "Kumppanit",
+    "nav_contact": "Yhteystiedot",
+    "call_now_title": "Soita nyt",
+    "call_aria_prefix": "Soita:",
+    "theme_dark_aria": "Ota tumma tila käyttöön",
+    "theme_light_aria": "Ota vaalea tila käyttöön",
+    "menu_open_aria": "Avaa valikko",
+    "menu_close_aria": "Sulje valikko",
+    "lang_switcher_aria": "Valitse kieli",
+    "breadcrumb_aria": "Murupolku",
+    "footer_tagline_short": "IT-palveluntarjoaja · Itä-Itävalta",
+    "footer_tagline_long": "Ing. Wolfgang Preier · henkilökohtainen IT-kumppani ylläpitoon ja tietoturvaan Itä-Itävallassa.",
+    "footer_pages": "Sivut",
+    "footer_legal": "Oikeudelliset tiedot",
+    "footer_imprint": "Yritystiedot",
+    "footer_privacy": "Tietosuoja",
+    "jsonld_description": "Henkilökohtainen IT-palveluntarjoaja Itä-Itävallassa – Ylläpito ja tietoturva.",
+    "area_served": "Itä-Itävalta"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | Toimiva IT",
+    "title_warm": "Penguin Power Communication – IT-ylläpito & tietoturva Itä-Itävallassa",
+    "meta_desc": "Henkilökohtainen IT-palveluntarjoaja Itä-Itävallassa: tietoturva ja ylläpito ilman ammattijargonia. Ing. Wolfgang Preier – luotettavasti yli 20 vuotta.",
+    "eyebrow": "IT-palvelut · Itä-Itävalta",
+    "hero_h1_before": "IT, joka ",
+    "hero_h1_accent": "toimii",
+    "hero_h1_after": " – henkilökohtaisella tuella Itä-Itävallassa.",
+    "hero_lead": "Tietoturvaa ja ylläpitoa ilman vaikeaselkoista jargonia. Luotettavasti, ennakoivasti ja helposti tavoitettavissa – yli 20 vuoden ajan.",
+    "btn_call": "Soita",
+    "btn_callback": "Pyydä takaisinsoittoa",
+    "btn_services": "Tutustu palveluihin",
+    "trust_years": "vuotta kokemusta",
+    "trust_contact": "oma yhteyshenkilö",
+    "trust_costs": "piilokuluja",
+    "penguin_alt": "PPC-pingviini – ystävällinen IT-kumppanisi",
+    "float1_title": "Suojattu & valvottu",
+    "float1_sub": "Suunnitelmallinen tietoturva",
+    "float2_title": "Yksi yhteyshenkilö",
+    "float2_sub": "Selkeät vastaukset",
+    "services_kicker": "Palvelut",
+    "services_h2": "Mistä huolehdimme puolestasi",
+    "services_lead": "Kaksi selkeää painopistettä – jotta IT toimii ja sinä voit keskittyä liiketoimintaasi.",
+    "service_sec_title": "Tietoturva",
+    "service_sec_text": "Suoja viruksia, luvatonta pääsyä ja käyttökatkoja vastaan – selkeästi selitettynä ja luotettavasti hoidettuna.",
+    "service_admin_title": "Ylläpito",
+    "service_admin_text": "Huolto, päivitykset, varmuuskopiot ja verkko – tartumme toimeen ennen kuin mikään tökkii.",
+    "learn_more": "Lue lisää",
+    "compare_kicker": "Ero",
+    "compare_h2": "Ero, jonka huomaat",
+    "compare_lead": "Vähemmän turhautumista, enemmän selkeyttä – siltä IT:n kuuluu tuntua.",
+    "compare_bad_title": "Usein koettua",
+    "compare_bad_items": [
+      "Lupausten lykkäämistä yrityksestä toiseen",
+      "Ammattikieltä, jota kukaan ei ymmärrä",
+      "Odottamattomia lisäkustannuksia"
+    ],
+    "compare_good_title": "PPC:llä",
+    "compare_good_items": [
+      "Selkeät vastaukset ja yksi oma yhteyshenkilö",
+      "Selitykset ymmärrettävällä arkikielellä",
+      "Läpinäkyvä hinnoittelu – ei matkakuluja Itä-Itävallassa"
+    ],
+    "steps_kicker": "Kolmessa vaiheessa",
+    "steps_h2": "Näin aloitamme yhdessä",
+    "steps_lead": "Vaivattomasti ja ilman myyntipainetta – päätät omassa tahdissasi.",
+    "steps": [
+      {
+        "title": "Soitto tai takaisinsoitto",
+        "text": "Otat yhteyttä – tai soitamme sinulle takaisin sinulle sopivana aikana."
+      },
+      {
+        "title": "Lyhyt keskustelu",
+        "text": "Kuuntelemme, kartoitamme tarpeet ja esittelemme vaihtoehdot etuineen ja haittoineen."
+      },
+      {
+        "title": "Selkeä ylläpito",
+        "text": "Toteutus ja jatkuva huolenpito – kumppanuutena ja läpinäkyvästi."
+      }
+    ],
+    "cta_h2": "Soita rohkeasti – pingviini auttaa mielellään",
+    "cta_text": "Maksuton ja sitoumukseton. Kerromme vaihtoehdot ja kulut – sinä päätät.",
+    "cta_contact_btn": "Yhteystiedot ja tavoitettavuus"
+  },
+  "security": {
+    "title": "Tietoturva | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationin tietoturva: palomuurit, VPN, virustorjunta, pääsynhallinta ja koulutukset Itä-Itävallassa.",
+    "kicker": "IT-tietoturva",
+    "h1": "IT-tietoturva",
+    "lead": "Koska digitaalinen turvallisuus on tänään yhtä tärkeää kuin ulko-oven avain.",
+    "illu_alt": "Kuvitus: ovi, jossa on suojakilpi ja avaimenreikä",
+    "quote": "Hyvä lukko suojaa vain silloin, kun se on lukittu.",
+    "story_p1": "Digimaailmassa tilanne on sama. Et jättäisi ulko-ovea auki – miksi siis tinkiä IT-tietoturvasta?",
+    "story_p2": "Huolehdimme, ettei kukaan livahda huomaamatta digitaalisista ovistasi ja ikkunoistasi. Palomuurit, virustorjunta ja turvallinen pääsy: mitään ei jätetä sattuman varaan. Tarkistamme, valvomme ja suojaamme säännöllisesti ja jäljitettävästi.",
+    "story_strong": "Jotta yrityksesi ei ylläty, vaan on turvassa.",
+    "services_kicker": "Palvelut",
+    "services_h2": "Tietoturvapalvelumme",
+    "cards": [
+      {
+        "title": "Palomuurien hallinta & valvonta",
+        "text": "Säännölliset tarkistukset hyökkäysten havaitsemiseen ja torjuntaan ajoissa."
+      },
+      {
+        "title": "VPN-pääsynhallinta",
+        "text": "Turvallinen etätyö ja jäljitettävä pääsy – kuka pääsee sisään ja milloin?"
+      },
+      {
+        "title": "Virustorjunta & laitesuojaus",
+        "text": "Säännölliset tarkistukset paikallisesti ja verkossa. Kaikkien laitteiden valvonta."
+      },
+      {
+        "title": "Kytkimet & pääsynsuojaus",
+        "text": "Porttisuojaus ja nykyaikainen kulunvalvonta (esim. tunniste tai kortti) – vain valtuutetuille."
+      },
+      {
+        "title": "Palomuurit & yhdyskäytävät",
+        "text": "Reitittimet, yhdyskäytävät ja palomuurijärjestelmät roskapostisuodattimineen."
+      },
+      {
+        "title": "VPN, välityspalvelimet & suodattimet",
+        "text": "Turvalliset yhteydet, verkkosuodattimet ja eriytetyt selainympäristöt – selkeästi dokumentoitu."
+      },
+      {
+        "title": "Tietoturvakoulutukset",
+        "text": "Selkeitä ja käytännönläheisiä – koska ihminen on usein suurin riskikohta."
+      },
+      {
+        "title": "Kuormantasaus & vikasietoisuus",
+        "text": "Rinnakkaiset internetyhteydet korkeaan käytettävyyteen, jos yksi yhteys katkeaa."
+      }
+    ],
+    "cta_h2": "Tarkistuta tietoturvasi nyt",
+    "cta_text": "Sitoumuksetta. Luottamuksellisesti. Ymmärrettävästi. Jotta voit nukkua rauhassa.",
+    "cta_call": "Soita",
+    "cta_contact": "Yhteystiedot"
+  },
+  "administration": {
+    "title": "IT-ylläpito | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationin IT-ylläpito: järjestelmävalvonta, huolto, päivitykset, varmuuskopiot, verkko ja lisenssit Itä-Itävallassa.",
+    "kicker": "IT-ylläpito",
+    "h1": "IT-ylläpito",
+    "lead": "Vakaus, turvallisuus ja tehokkuus – jotta voit keskittyä ydinliiketoimintaasi.",
+    "illu_alt": "Kuvitus: palvelin, hammasratas ja valvontakäyrä",
+    "quote": "Olet keskellä tärkeää projektia – ja yhtäkkiä järjestelmä lakkaa toimimasta.",
+    "story_p1": "Katkos, jota kukaan ei kaipaa. Nykyisessä yritysmaailmassa toimiva IT on kriittinen. Ylläpitomme varmistaa, että järjestelmät eivät vain pysy käynnissä, vaan niitä hoidetaan ennakoivasti.",
+    "story_strong": "Emme saarnaa, vaan kuljemme rinnallasi. Huolehdimme asioista ennen ongelmien syntymistä.",
+    "services_kicker": "Palvelut",
+    "services_h2": "IT-ylläpitopalvelumme",
+    "cards": [
+      {
+        "title": "Järjestelmävalvonta",
+        "text": "Ongelmat ja katkokset havaitaan varhain – olemme usein korjaamassa ennen kuin huomaat mitään."
+      },
+      {
+        "title": "Huolto & päivitykset",
+        "text": "Aina ajan tasalla tietoturvan ja suorituskyvyn osalta."
+      },
+      {
+        "title": "Verkon & käyttöoikeuksien hallinta",
+        "text": "Selkeä käyttäjähallinta ja arkaluonteisten tietojen suojaaminen."
+      },
+      {
+        "title": "Resurssien hallinta",
+        "text": "Optimaalinen tallennustila ja kuormitus – ilman turhia pullonkauloja."
+      },
+      {
+        "title": "Lämpötilavalvonta",
+        "text": "Suoja ylikuumenemisen aiheuttamilta laitevaurioilta palvelinhuoneissa ja laitekaapeissa."
+      },
+      {
+        "title": "Kaistanleveyden seuranta",
+        "text": "Jottei internet hidasta työtä – ruuhkat havaitaan ajoissa."
+      },
+      {
+        "title": "Turvakonseptit & varmuuskopiot",
+        "text": "Suoja tietojen menetykseltä, hyökkäyksiltä ja seisokeilta – oikeasti toimivat varmuuskopiot."
+      },
+      {
+        "title": "Ohjelmistot & lisenssit",
+        "text": "Järjestys ja selkeys käytetyissä ohjelmissa ja lisensseissä."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Ei odottamattomia katkoksia",
+        "text": "Ennakoiva huolto jatkuvan tulipalojen sammuttelun sijaan."
+      },
+      {
+        "title": "Ei piilokuluja",
+        "text": "Läpinäkyvä sopiminen – tiedät aina, mistä maksat."
+      },
+      {
+        "title": "Ei hukattua aikaa",
+        "text": "Yksi yhteyshenkilö, suorat linjat, nopea tilannekuva."
+      }
+    ],
+    "note": "Räätälöity IT-ylläpito – ilman jäykkiä pakettisopimuksia. Läpinäkyvää ja reilua.",
+    "cta_h2": "Pyydä sitoumukseton neuvonta nyt",
+    "cta_text": "Yrityksille, jotka odottavat enemmän kuin ”jotenkuten toimivaa IT:tä”.",
+    "cta_call": "Soita",
+    "cta_contact": "Yhteystiedot"
+  },
+  "references": {
+    "title": "Referenssit | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationin referenssit: pitkäaikaisia asiakassuhteita itävaltalaisten yritysten ja järjestöjen kanssa.",
+    "kicker": "Referenssit",
+    "h1": "Referenssit",
+    "lead": "Pitkäaikaiset asiakassuhteet – luottamus syntyy tuloksista.",
+    "illu_alt": "Kuvitus: kumpuilevaan maisemaan kytkettyjä taloja",
+    "note": "Monia muita alueen yrityksiä ja yksityisasiakkaita – usein jo vuosikymmenten ajan.",
+    "cta_h2": "Haluatko mukaan tälle listalle?",
+    "cta_text": "Soita meille – katsotaan sitoumuksetta, miten voimme tukea teitä.",
+    "cta_contact": "Yhteystiedot"
+  },
+  "partner": {
+    "title": "Kumppanit | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationin kumppanit: Malama IT – täydentävät IT-palvelut selkeällä koordinoinnilla ja yhdellä yhteyshenkilöllä.",
+    "kicker": "Kumppanit",
+    "h1": "Kumppanit",
+    "lead": "Yhteistyö valikoitujen teknologia- ja palvelukumppaneiden kanssa – hyödyt vahvasta verkostosta.",
+    "illu_alt": "Kuvitus: kaksi yhteen liitettyä ketjulenkkiä",
+    "malama_kicker": "Kumppani",
+    "malama_text": "Kumppanimme täydentäviin IT-palveluihin. Yhdessä katamme arjen ylittävät tarpeet – selkeällä koordinoinnilla ja yhdellä yhteyshenkilöllä sinulle.",
+    "malama_cta": "Siirry malama.at-sivustolle",
+    "cta_h2": "Kiinnostaako kumppanuus?",
+    "cta_text": "Ota rohkeasti yhteyttä puhelimitse tai sähköpostitse.",
+    "cta_call": "Soita",
+    "cta_contact": "Yhteystiedot"
+  },
+  "contact": {
+    "title": "Yhteystiedot | Penguin Power Communication",
+    "meta_desc": "Ota yhteyttä Penguin Power Communicationiin – bottisuojattu lomake, puhelin tai sähköposti. Ing. Wolfgang Preier, Itä-Itävalta.",
+    "kicker": "Yhteystiedot",
+    "h1_classic": "Yhteystiedot",
+    "h1_warm": "Jutellaan asiasta.",
+    "lead": "Pyydä takaisinsoittoa lomakkeella – tai soita tai lähetä sähköpostia suoraan.",
+    "illu_alt": "Kuvitus: kirje, puhelin ja puhekupla",
+    "form_h2": "Lähetä viesti",
+    "form_intro": "Kerro lyhyesti, mistä on kyse – palaamme asiaan henkilökohtaisesti.",
+    "label_name": "Nimi *",
+    "label_email": "Sähköposti *",
+    "label_phone": "Puhelin (valinnainen)",
+    "label_topic": "Aihe",
+    "topic_callback": "Takaisinsoitto",
+    "topic_security": "Tietoturva",
+    "topic_administration": "Ylläpito",
+    "topic_other": "Muu",
+    "label_message": "Viesti *",
+    "privacy_before_link": "Olen lukenut ",
+    "privacy_link_text": "tietosuojaselosteen",
+    "privacy_after_link": " ja suostun tietojeni käsittelyyn yhteydenottoni käsittelemiseksi. *",
+    "altcha_label": "En ole robotti",
+    "altcha_verifying": "Tarkistetaan…",
+    "altcha_verified": "Vahvistettu",
+    "altcha_error": "Tarkistus epäonnistui – tarkista API",
+    "submit_btn": "Lähetä viesti",
+    "privacy_note": "Itse isännöity bottisuoja (ALTCHA) – ei seurantaevästeitä.",
+    "aside_aria": "Suora yhteys",
+    "card_phone": "Puhelin",
+    "card_email": "Sähköposti",
+    "card_location": "Sijainti",
+    "card_person": "Yhteyshenkilö",
+    "js": {
+      "privacy_unchecked": "Hyväksy tietosuojaseloste jatkaaksesi.",
+      "altcha_incomplete": "Suorita bottitarkistus loppuun (rastita ruutu ja odota ”Vahvistettu”).",
+      "sending": "Lähetetään …",
+      "sent_ok": "Kiitos! Viestisi on vastaanotettu. Otamme yhteyttä henkilökohtaisesti.",
+      "network_error": "Verkkovirhe. Tarkista yhteys tai soita meille.",
+      "send_failed_generic": "Lähetys epäonnistui. Yritä myöhemmin uudelleen.",
+      "err_captcha_failed": "Bottitarkistus epäonnistui. Lataa sivu uudelleen ja yritä uudelleen.",
+      "err_rate_limited": "Liian monta yritystä. Odota hetki.",
+      "err_too_fast": "Lähetä lomake hieman hitaammin.",
+      "err_form_expired": "Lomake on vanhentunut. Lataa sivu uudelleen.",
+      "err_privacy_required": "Tietosuojasuostumus vaaditaan.",
+      "err_send_failed": "Lähetys tilapäisesti pois käytöstä. Soita tai lähetä sähköpostia.",
+      "err_invalid_email": "Anna kelvollinen sähköpostiosoite.",
+      "err_invalid_message": "Kirjoita viesti.",
+      "err_invalid_name": "Anna nimesi.",
+      "err_forbidden": "Pyyntö tästä lähteestä ei ole sallittu (allowed_origins).",
+      "help_http_prefix": "Bottitarkistus: API vastasi koodilla HTTP ",
+      "help_http_suffix": ". Tarkista ppc-contact ja /api/-reititys.",
+      "help_not_json": "Bottitarkistus: /api/altcha/challenge ei palauta JSON-muotoa.",
+      "help_incomplete_json": "Bottitarkistus: puutteellinen challenge-JSON.",
+      "help_unreachable": "Bottitarkistus: /api/altcha/challenge ei ole tavoitettavissa."
+    }
+  },
+  "imprint": {
+    "title": "Yritystiedot & Tietosuoja | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communicationin (Ing. Wolfgang Preier, Pilgersdorf) yritystiedot ja tietosuojaseloste.",
+    "kicker": "Oikeudelliset tiedot",
+    "h1": "Yritystiedot & Tietosuoja",
+    "imprint_h2": "Yritystiedot",
+    "owner_label": "Omistaja:",
+    "country": "Itävalta",
+    "phone_label": "Puhelin:",
+    "email_label": "Sähköposti:",
+    "website_label": "Verkkosivusto:",
+    "vat_line": "ALV-tunnus (UID): ATU44653709",
+    "business_line": "Toimiala: IT-palveluiden tarjoaminen sekä ATK-tarvikkeiden kauppa",
+    "chamber_line": "Burgenlandin kauppakamarin jäsen (Wirtschaftskammer Burgenland)",
+    "authority_line": "Viranomainen: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Sovellettavat säädökset: Itävallan elinkeinolaki / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Verkkovälitteinen riidanratkaisu: Euroopan komissio tarjoaa ODR-alustan: ",
+    "odr_after": ". Emme ole velvollisia emmekä halukkaita osallistumaan kuluttajariitalautakunnan menettelyihin.",
+    "privacy_h2": "Tietosuoja",
+    "controller_intro": "Tämän verkkosivuston rekisterinpitäjä:",
+    "contact_data_p": "Henkilötietoja käsitellään, kun otat meihin yhteyttä puhelimitse, sähköpostitse tai yhteydenottolomakkeella.",
+    "form_h3": "Yhteydenottolomake",
+    "form_p": "Lomakkeella keräämme nimen, sähköpostin, valinnaisen puhelinnumeron, aiheen ja viestin sekä teknisiä suojatietoja (esim. aikaleima, bottitarkistus). Tarkistus käyttää itse isännöityä ALTCHAa (proof-of-work) ilman seurantaevästeitä tai tietojen siirtoa kolmansille osapuolille. Viesti toimitetaan sähköpostiliittimemme (M-Con) kautta, jossa sitä voidaan säilyttää lyhyesti toimituksen varmistamiseksi.",
+    "purpose_h3": "Tarkoitukset ja oikeusperusteet",
+    "purpose_items": [
+      "Yhteydenottojen käsittely ja sopimusta edeltävät toimet (GDPR 6 art. 1 b)",
+      "Suostumus lomaketietojen käsittelyyn (GDPR 6 art. 1 a) – peruutettavissa",
+      "Sivuston toiminta ja turvallisuus (palvelinlokit, väärinkäytön esto) oikeutetun edun perusteella (GDPR 6 art. 1 f)"
+    ],
+    "hosting_h3": "Ylläpito ja lokitiedostot",
+    "hosting_p": "Sivustolla vierailtaessa teknisesti välttämättömiä yhteystietoja (IP-osoite, ajankohta, pyydetty sivu, selain) voidaan tallentaa palvelinlokeihin vakauden ja turvallisuuden vuoksi; tiedot poistetaan tai anonymisoidaan yleensä nopeasti.",
+    "fonts_h3": "Fontit",
+    "fonts_p": "Fontit ladataan Bunny Fonts -palvelusta (bunny.net), jolloin IP-osoitteesi voi välittyä palveluntarjoajalle. Voit poistaa verkkofontit käytöstä selaimessasi, jolloin käytetään järjestelmäfonttia.",
+    "cookies_h3": "Evästeet ja seuranta",
+    "cookies_p_before": "Seuranta- tai markkinointievästeitä ei käytetä. Teema- ja kieliasetuksen tallentamiseen käytetään vain selaimen paikallista tallennustilaa (",
+    "cookies_p_after": ") – tietoja ei lähetetä meille.",
+    "retention_h3": "Säilytysaika",
+    "retention_p": "Säilytämme sähköposti- ja puhelinyhteydenottoja vain käsittelyn ja lakisääteisten säilytysvelvoitteiden edellyttämän ajan.",
+    "rights_h3": "Oikeutesi",
+    "rights_items": [
+      "Tarkastus, oikaisu, poisto ja käsittelyn rajoittaminen",
+      "Tietojen siirrettävyys",
+      "Oikeutettuun etuun perustuvan käsittelyn vastustaminen"
+    ],
+    "rights_dsb_before": "Valitus Itävallan tietosuojaviranomaiselle (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Tietosuojaan liittyvissä kysymyksissä voit ottaa yhteyttä yllä mainituilla tiedoilla."
+  },
+  "notfound": {
+    "title": "Sivua ei löytynyt | Penguin Power Communication",
+    "meta_desc": "Tätä sivua ei valitettavasti ole olemassa.",
+    "kicker": "Virhe 404",
+    "h1_classic": "404 – Sivua ei löytynyt",
+    "h1_warm": "Sivua ei löytynyt",
+    "text": "Pingviini etsi kaikkialta, mutta tätä sivua ei löydy täältä. Palaa etusivulle tai soita meille.",
+    "btn_home": "Etusivulle",
+    "btn_call": "Soita"
+  }
+}

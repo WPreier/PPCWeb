@@ -1,0 +1,358 @@
+{
+  "code": "en",
+  "og_locale": "en_US",
+  "native_name": "English",
+  "english_name": "English",
+  "common": {
+    "skip_to_content": "Skip to content",
+    "nav_aria": "Main navigation",
+    "logo_aria": "Penguin Power Communication – Home",
+    "nav_home": "Home",
+    "nav_security": "Security",
+    "nav_administration": "Administration",
+    "nav_references": "References",
+    "nav_partner": "Partners",
+    "nav_contact": "Contact",
+    "call_now_title": "Call now",
+    "call_aria_prefix": "Call:",
+    "theme_dark_aria": "Enable dark mode",
+    "theme_light_aria": "Enable light mode",
+    "menu_open_aria": "Open menu",
+    "menu_close_aria": "Close menu",
+    "lang_switcher_aria": "Select language",
+    "breadcrumb_aria": "Breadcrumb",
+    "footer_tagline_short": "IT service provider · Eastern Austria",
+    "footer_tagline_long": "Ing. Wolfgang Preier · personal IT service provider for administration and security in Eastern Austria.",
+    "footer_pages": "Pages",
+    "footer_legal": "Legal",
+    "footer_imprint": "Legal Notice",
+    "footer_privacy": "Privacy Policy",
+    "jsonld_description": "Personal IT service provider in Eastern Austria – Administration and Security.",
+    "area_served": "Eastern Austria"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT that simply works",
+    "title_warm": "Penguin Power Communication – IT Administration & Security in Eastern Austria",
+    "meta_desc": "Personal IT service provider in Eastern Austria: IT security and administration without jargon. Ing. Wolfgang Preier – reliable for over 20 years.",
+    "eyebrow": "IT Service Provider · Eastern Austria",
+    "hero_h1_before": "IT that ",
+    "hero_h1_accent": "works",
+    "hero_h1_after": " – personally managed in Eastern Austria.",
+    "hero_lead": "Security and administration without technical jargon. Reliable, proactive and approachable – for over 20 years.",
+    "btn_call": "Call now",
+    "btn_callback": "Request callback",
+    "btn_services": "View services",
+    "trust_years": "years of experience",
+    "trust_contact": "dedicated contact",
+    "trust_costs": "hidden costs",
+    "penguin_alt": "The PPC Penguin – your friendly IT companion",
+    "float1_title": "Protected & cared for",
+    "float1_sub": "Planned security",
+    "float2_title": "One point of contact",
+    "float2_sub": "Clear answers",
+    "services_kicker": "Services",
+    "services_h2": "What we take care of for you",
+    "services_lead": "Two clear areas of focus – so your IT runs smoothly and you can concentrate on your business.",
+    "service_sec_title": "Security",
+    "service_sec_text": "Protection against malware, unauthorized access and outages – explained clearly and managed reliably.",
+    "service_admin_title": "Administration",
+    "service_admin_text": "Maintenance, updates, backups and networking – we step in before anything slows you down.",
+    "learn_more": "Learn more",
+    "compare_kicker": "The difference",
+    "compare_h2": "The difference you feel",
+    "compare_lead": "Less frustration, more clarity – how IT ought to feel.",
+    "compare_bad_title": "All too common",
+    "compare_bad_items": [
+      "Endless excuses from one attempt to the next",
+      "Technical jargon nobody understands",
+      "Unexpected extra charges"
+    ],
+    "compare_good_title": "With PPC",
+    "compare_good_items": [
+      "Straight answers and one dedicated contact person",
+      "Explanations in plain everyday language",
+      "Transparent pricing – no travel charges in Eastern Austria"
+    ],
+    "steps_kicker": "In three steps",
+    "steps_h2": "How we get started together",
+    "steps_lead": "Straightforward, with no sales pressure – you decide at your own pace.",
+    "steps": [
+      {
+        "title": "Call or callback",
+        "text": "Reach out to us – or we call you back at a time that suits you."
+      },
+      {
+        "title": "Short conversation",
+        "text": "We listen, clarify your needs and show options with pros and cons."
+      },
+      {
+        "title": "Clear ongoing care",
+        "text": "Implementation and continuous maintenance – collaborative and transparent."
+      }
+    ],
+    "cta_h2": "Just give us a call – the penguin is happy to help",
+    "cta_text": "Free and non-binding. We outline options and costs – you decide.",
+    "cta_contact_btn": "Contact & availability"
+  },
+  "security": {
+    "title": "IT Security | Penguin Power Communication",
+    "meta_desc": "IT security by Penguin Power Communication: firewalls, VPN, antivirus, access protection and security training – clear and reliable in Eastern Austria.",
+    "kicker": "IT Security",
+    "h1": "IT Security",
+    "lead": "Because digital security today is just as essential as the key to your front door.",
+    "illu_alt": "Illustration: door with protective shield and keyhole",
+    "quote": "A good lock only protects when it is actually locked.",
+    "story_p1": "The digital world is no different. You would never leave a door wide open – so why compromise when it comes to IT security?",
+    "story_p2": "We make sure nobody slips unnoticed through your digital doors and windows. Firewalls, antivirus protection and secure access: nothing is left to chance. We check, monitor and secure – regularly and transparently.",
+    "story_strong": "So your business is protected rather than caught off guard.",
+    "services_kicker": "Services",
+    "services_h2": "Our IT security services",
+    "cards": [
+      {
+        "title": "Firewall Management & Monitoring",
+        "text": "Regular checks for intrusion detection and defense – spotting break-in attempts early."
+      },
+      {
+        "title": "VPN Access Control",
+        "text": "Secure remote workplaces and auditable access – who gets in, and when?"
+      },
+      {
+        "title": "Antivirus & Endpoint Protection",
+        "text": "Regular checks locally and across the network. Monitoring of all devices."
+      },
+      {
+        "title": "Switches & Access Protection",
+        "text": "Port security and modern access control (e.g., token or badge) – only authorized people get access."
+      },
+      {
+        "title": "Firewalls & Gateways",
+        "text": "Routers, gateways and firewall systems including spam filters and further protection layers."
+      },
+      {
+        "title": "VPN, Proxies & Filters",
+        "text": "Secure connections, web filters and isolated browsing environments – clearly documented."
+      },
+      {
+        "title": "Security Awareness Training",
+        "text": "Clear and practical – because people are often the easiest way in."
+      },
+      {
+        "title": "Load Balancing & Failover",
+        "text": "Redundant internet connections for high availability if one line fails."
+      }
+    ],
+    "cta_h2": "Have your IT security reviewed now",
+    "cta_text": "Non-binding. Confidential. Easy to understand. So you can sleep soundly.",
+    "cta_call": "Call now",
+    "cta_contact": "Contact"
+  },
+  "administration": {
+    "title": "IT Administration | Penguin Power Communication",
+    "meta_desc": "IT administration by Penguin Power Communication: system monitoring, maintenance, updates, backups, networking and licenses – proactively managed in Eastern Austria.",
+    "kicker": "IT Administration",
+    "h1": "IT Administration",
+    "lead": "Stability, security and efficiency – so you can focus on your core business.",
+    "illu_alt": "Illustration: server with gear and monitoring curve",
+    "quote": "You are right in the middle of an important project – and suddenly the system stops working.",
+    "story_p1": "An outage nobody needs. In today's business world, working IT is mission-critical. Our administration ensures your systems do not merely run, but are looked after proactively.",
+    "story_strong": "We don't lecture – we accompany you. We take care of things before problems arise.",
+    "services_kicker": "Services",
+    "services_h2": "Our IT administration services",
+    "cards": [
+      {
+        "title": "System Monitoring",
+        "text": "Early detection of issues and outages – we are often on it before you notice anything."
+      },
+      {
+        "title": "Maintenance & Updates",
+        "text": "Always up to date in terms of security and performance."
+      },
+      {
+        "title": "Network & Access Management",
+        "text": "Structured user management and protection of sensitive data."
+      },
+      {
+        "title": "Resource Management",
+        "text": "Optimal storage and utilization – without unnecessary bottlenecks."
+      },
+      {
+        "title": "Temperature Monitoring",
+        "text": "Protection against hardware damage caused by overheating in server rooms and racks."
+      },
+      {
+        "title": "Bandwidth Monitoring",
+        "text": "So your internet never becomes a bottleneck – detect congestion early."
+      },
+      {
+        "title": "Security Concepts & Backups",
+        "text": "Protection against data loss, attacks and downtime – backups that truly work."
+      },
+      {
+        "title": "Software Care & Licensing",
+        "text": "Order and clarity across all deployed applications and licenses."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "No unexpected outages",
+        "text": "Proactive maintenance instead of constant firefighting."
+      },
+      {
+        "title": "No hidden costs",
+        "text": "Transparent coordination – you always know what you pay for."
+      },
+      {
+        "title": "No wasted time",
+        "text": "One contact person, short paths, quick orientation."
+      }
+    ],
+    "note": "Tailored IT administration – without rigid flat-rate packages. Transparent and fair.",
+    "cta_h2": "Get non-binding advice now",
+    "cta_text": "For businesses that expect more than just \"IT that somehow runs\".",
+    "cta_call": "Call now",
+    "cta_contact": "Contact"
+  },
+  "references": {
+    "title": "References | Penguin Power Communication",
+    "meta_desc": "References of Penguin Power Communication: long-standing client relationships with companies and organizations in Austria.",
+    "kicker": "References",
+    "h1": "References",
+    "lead": "Long-standing customer relationships – trust earned through results.",
+    "illu_alt": "Illustration: connected houses in a hilly landscape",
+    "note": "Many more businesses and private clients across the region – often for decades.",
+    "cta_h2": "Would you like to join this list?",
+    "cta_text": "Give us a call – we will discuss without obligation how we can support you.",
+    "cta_contact": "Contact"
+  },
+  "partner": {
+    "title": "Partners | Penguin Power Communication",
+    "meta_desc": "Partners of Penguin Power Communication: Malama IT – complementary IT services with clear coordination and one point of contact.",
+    "kicker": "Partners",
+    "h1": "Partners",
+    "lead": "Cooperation with selected technology and service partners – so you benefit from strong networks.",
+    "illu_alt": "Illustration: two linked chain rings",
+    "malama_kicker": "Partner",
+    "malama_text": "Our partner for complementary IT services. Together we cover requirements that go beyond day-to-day operations – with clear coordination and a single contact person for you.",
+    "malama_cta": "Visit malama.at",
+    "cta_h2": "Interested in a partnership?",
+    "cta_text": "Feel free to contact us by phone or e-mail.",
+    "cta_call": "Call now",
+    "cta_contact": "Contact"
+  },
+  "contact": {
+    "title": "Contact | Penguin Power Communication",
+    "meta_desc": "Contact Penguin Power Communication – form with bot protection, phone or e-mail. Ing. Wolfgang Preier, Eastern Austria.",
+    "kicker": "Contact",
+    "h1_classic": "Contact",
+    "h1_warm": "Let's talk about it.",
+    "lead": "Request a callback via the form – or call or email us directly.",
+    "illu_alt": "Illustration: letter, phone and speech bubble",
+    "form_h2": "Send a message",
+    "form_intro": "Tell us briefly what it's about – we will get back to you personally.",
+    "label_name": "Name *",
+    "label_email": "E-mail *",
+    "label_phone": "Phone (optional)",
+    "label_topic": "Topic",
+    "topic_callback": "Callback",
+    "topic_security": "Security",
+    "topic_administration": "Administration",
+    "topic_other": "Other",
+    "label_message": "Message *",
+    "privacy_before_link": "I have read the ",
+    "privacy_link_text": "privacy notice",
+    "privacy_after_link": " and consent to the processing of my data to handle my inquiry. *",
+    "altcha_label": "I am not a bot",
+    "altcha_verifying": "Verifying…",
+    "altcha_verified": "Verified",
+    "altcha_error": "Verification failed – check API",
+    "submit_btn": "Send message",
+    "privacy_note": "Self-hosted bot protection (ALTCHA) – no tracking cookies.",
+    "aside_aria": "Direct contact",
+    "card_phone": "Phone",
+    "card_email": "E-mail",
+    "card_location": "Location",
+    "card_person": "Contact person",
+    "js": {
+      "privacy_unchecked": "Please accept the privacy notice.",
+      "altcha_incomplete": "Please complete the bot check (tick the box and wait for \"Verified\").",
+      "sending": "Sending …",
+      "sent_ok": "Thank you! Your message has been received. We will contact you personally.",
+      "network_error": "Network error. Please check your connection or call us.",
+      "send_failed_generic": "Sending failed. Please try again later.",
+      "err_captcha_failed": "Bot check failed. Please reload the page and try again.",
+      "err_rate_limited": "Too many attempts. Please wait a moment.",
+      "err_too_fast": "Please submit a little more slowly.",
+      "err_form_expired": "The form has expired. Please reload the page.",
+      "err_privacy_required": "Privacy consent is required.",
+      "err_send_failed": "Delivery is temporarily unavailable. Please call or send an e-mail.",
+      "err_invalid_email": "Please enter a valid e-mail address.",
+      "err_invalid_message": "Please enter a message.",
+      "err_invalid_name": "Please enter your name.",
+      "err_forbidden": "Request from this origin is not permitted (allowed_origins).",
+      "help_http_prefix": "Bot check: challenge API returned HTTP ",
+      "help_http_suffix": ". Please check ppc-contact and /api/ proxy routing.",
+      "help_not_json": "Bot check: /api/altcha/challenge did not return JSON. Check proxy /api/ routing.",
+      "help_incomplete_json": "Bot check: challenge JSON is incomplete. Check ppc-contact/ALTCHA configuration.",
+      "help_unreachable": "Bot check: /api/altcha/challenge is unreachable (network)."
+    }
+  },
+  "imprint": {
+    "title": "Legal Notice & Privacy | Penguin Power Communication",
+    "meta_desc": "Legal notice and privacy policy of Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf, Austria.",
+    "kicker": "Legal",
+    "h1": "Legal Notice & Privacy",
+    "imprint_h2": "Legal Notice",
+    "owner_label": "Owner:",
+    "country": "Austria",
+    "phone_label": "Phone:",
+    "email_label": "E-mail:",
+    "website_label": "Website:",
+    "vat_line": "VAT ID: ATU44653709",
+    "business_line": "Business purpose: Provision of IT services and trade in IT accessories",
+    "chamber_line": "Member of the Burgenland Economic Chamber (Wirtschaftskammer Burgenland)",
+    "authority_line": "Trade authority: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Applicable trade regulations: Austrian Trade Regulation Act / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Online dispute resolution: The European Commission provides a platform for online dispute resolution (ODR): ",
+    "odr_after": ". We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board.",
+    "privacy_h2": "Privacy Policy",
+    "controller_intro": "Controller responsible for data processing on this website:",
+    "contact_data_p": "Personal data is processed when you contact us by phone, e-mail or via the contact form.",
+    "form_h3": "Contact form",
+    "form_p": "Through the form we collect your name, e-mail, optional phone number, topic and message as well as technical protection data (e.g., timestamp, bot verification). Bot verification uses self-hosted ALTCHA (proof-of-work) without tracking cookies and without sharing data with third-party captcha providers. Your message is delivered via our mail connector (M-Con) and may be stored briefly for delivery and traceability.",
+    "purpose_h3": "Purposes and legal bases",
+    "purpose_items": [
+      "Handling your inquiries and pre-contractual communication (Art. 6(1)(b) GDPR)",
+      "Consent to contact form processing (Art. 6(1)(a) GDPR) – revocable at any time",
+      "Website operation and security (server log files, abuse prevention) based on legitimate interests (Art. 6(1)(f) GDPR)"
+    ],
+    "hosting_h3": "Hosting and log files",
+    "hosting_p": "When you access the website, technically necessary connection data (e.g., IP address, timestamp, requested page, browser type) may be stored in server log files. This data serves stability and security and is generally deleted or anonymized after a short time.",
+    "fonts_h3": "Fonts",
+    "fonts_p": "Fonts are loaded via Bunny Fonts (bunny.net). Your IP address may be transmitted to the provider in the process. Alternatively, you can disable web fonts in your browser settings so a system font is used.",
+    "cookies_h3": "Cookies & Tracking",
+    "cookies_p_before": "No tracking or marketing cookies are set. Only your browser's local storage (",
+    "cookies_p_after": ") is used to save your theme and language preferences – without transmitting anything to us.",
+    "retention_h3": "Retention period",
+    "retention_p": "We retain e-mail and telephone inquiries for as long as necessary to process them and comply with statutory retention obligations.",
+    "rights_h3": "Your rights",
+    "rights_items": [
+      "Access, rectification, erasure and restriction of processing",
+      "Data portability",
+      "Objection to processing based on legitimate interests"
+    ],
+    "rights_dsb_before": "Complaint to the Austrian Data Protection Authority (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "If you have any questions about data protection, please reach out using the contact details above."
+  },
+  "notfound": {
+    "title": "Page not found | Penguin Power Communication",
+    "meta_desc": "Unfortunately, this page does not exist.",
+    "kicker": "Error 404",
+    "h1_classic": "404 – Page not found",
+    "h1_warm": "Page not found",
+    "text": "The penguin looked everywhere, but this page doesn't exist here. Go back to the home page or simply give us a call.",
+    "btn_home": "Back to home",
+    "btn_call": "Call now"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "code": "nl",
+  "og_locale": "nl_NL",
+  "native_name": "Nederlands",
+  "english_name": "Dutch",
+  "common": {
+    "skip_to_content": "Naar de inhoud",
+    "nav_aria": "Hoofdnavigatie",
+    "logo_aria": "Penguin Power Communication – Startpagina",
+    "nav_home": "Start",
+    "nav_security": "Beveiliging",
+    "nav_administration": "Beheer",
+    "nav_references": "Referenties",
+    "nav_partner": "Partners",
+    "nav_contact": "Contact",
+    "call_now_title": "Nu bellen",
+    "call_aria_prefix": "Bellen:",
+    "theme_dark_aria": "Donkere modus inschakelen",
+    "theme_light_aria": "Lichte modus inschakelen",
+    "menu_open_aria": "Menu openen",
+    "menu_close_aria": "Menu sluiten",
+    "lang_switcher_aria": "Taal kiezen",
+    "breadcrumb_aria": "Kruimelpad",
+    "footer_tagline_short": "IT-dienstverlener · Oost-Oostenrijk",
+    "footer_tagline_long": "Ing. Wolfgang Preier · persoonlijke IT-dienstverlener voor beheer en beveiliging in Oost-Oostenrijk.",
+    "footer_pages": "Pagina's",
+    "footer_legal": "Juridisch",
+    "footer_imprint": "Colofon",
+    "footer_privacy": "Privacy",
+    "jsonld_description": "Persoonlijke IT-dienstverlener in Oost-Oostenrijk – Beheer en Beveiliging.",
+    "area_served": "Oost-Oostenrijk"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT die werkt",
+    "title_warm": "Penguin Power Communication – IT-beheer & Beveiliging in Oost-Oostenrijk",
+    "meta_desc": "Persoonlijke IT-dienstverlener in Oost-Oostenrijk: IT-beveiliging en beheer zonder vakjargon. Ing. Wolfgang Preier – al meer dan 20 jaar betrouwbaar.",
+    "eyebrow": "IT-dienstverlener · Oost-Oostenrijk",
+    "hero_h1_before": "IT die ",
+    "hero_h1_accent": "werkt",
+    "hero_h1_after": " – persoonlijk begeleid in Oost-Oostenrijk.",
+    "hero_lead": "Beveiliging en beheer zonder vakjargon. Betrouwbaar, meedenkend en bereikbaar – al meer dan 20 jaar.",
+    "btn_call": "Bellen",
+    "btn_callback": "Terugbelverzoek",
+    "btn_services": "Diensten bekijken",
+    "trust_years": "jaar ervaring",
+    "trust_contact": "vast aanspreekpunt",
+    "trust_costs": "verborgen kosten",
+    "penguin_alt": "De PPC-pinguïn – uw vriendelijke IT-metgezel",
+    "float1_title": "Beschermd & begeleid",
+    "float1_sub": "Beveiliging met plan",
+    "float2_title": "Eén aanspreekpunt",
+    "float2_sub": "Duidelijke afspraken",
+    "services_kicker": "Diensten",
+    "services_h2": "Wat wij voor u uit handen nemen",
+    "services_lead": "Twee heldere speerpunten – zodat uw IT draait en u zich op uw onderneming kunt richten.",
+    "service_sec_title": "Beveiliging",
+    "service_sec_text": "Bescherming tegen virussen, ongewenste toegang en storingen – begrijpelijk uitgelegd en betrouwbaar beheerd.",
+    "service_admin_title": "Beheer",
+    "service_admin_text": "Onderhoud, updates, back-ups en netwerk – wij grijpen in voordat iets hapert.",
+    "learn_more": "Meer lezen",
+    "compare_kicker": "Het verschil",
+    "compare_h2": "Het verschil dat u merkt",
+    "compare_lead": "Minder frustratie, meer duidelijkheid – zo hoort IT te voelen.",
+    "compare_bad_title": "Vaak meegemaakt",
+    "compare_bad_items": [
+      "Uitstel van de ene poging naar de andere",
+      "Vakjargon dat niemand begrijpt",
+      "Onverwachte extra kosten"
+    ],
+    "compare_good_title": "Bij PPC",
+    "compare_good_items": [
+      "Duidelijke taal en één vast aanspreekpunt",
+      "Uitleg in gewone mensentaal",
+      "Transparante tarieven – geen reistijd in Oost-Oostenrijk"
+    ],
+    "steps_kicker": "In drie stappen",
+    "steps_h2": "Zo gaan we samen van start",
+    "steps_lead": "Eenvoudig en zonder verkoopdruk – u beslist in alle rust.",
+    "steps": [
+      {
+        "title": "Bellen of terugbellen",
+        "text": "U neemt contact op – of wij bellen u terug op een moment dat u schikt."
+      },
+      {
+        "title": "Kort gesprek",
+        "text": "We luisteren, brengen uw wensen in kaart en tonen opties met voor- en nadelen."
+      },
+      {
+        "title": "Heldere begeleiding",
+        "text": "Uitvoering en doorlopend onderhoud – betrokken en transparant."
+      }
+    ],
+    "cta_h2": "Bel gerust – de pinguïn helpt graag",
+    "cta_text": "Kosteloos en vrijblijvend. Wij tonen opties en kosten – u beslist.",
+    "cta_contact_btn": "Contact & bereikbaarheid"
+  },
+  "security": {
+    "title": "IT-beveiliging | Penguin Power Communication",
+    "meta_desc": "IT-beveiliging door Penguin Power Communication: firewalls, VPN, antivirus, toegangsbeveiliging en trainingen in Oost-Oostenrijk.",
+    "kicker": "IT-beveiliging",
+    "h1": "IT-beveiliging",
+    "lead": "Omdat digitale veiligheid vandaag net zo belangrijk is als de sleutel van uw voordeur.",
+    "illu_alt": "Illustratie: deur met schild en sleutelgat",
+    "quote": "Een goed slot beschermt pas als het ook echt op slot zit.",
+    "story_p1": "In de digitale wereld is dat niet anders. U laat geen deur wagenwijd openstaan – waarom dan wel concessies doen aan IT-beveiliging?",
+    "story_p2": "Wij zorgen ervoor dat niemand ongemerkt door uw digitale deuren en ramen naar binnen glipt. Firewalls, antivirus en veilige toegang: niets wordt aan het toeval overgelaten. Wij controleren, bewaken en beveiligen regelmatig en inzichtelijk.",
+    "story_strong": "Zodat uw bedrijf niet verrast wordt, maar beschermd is.",
+    "services_kicker": "Diensten",
+    "services_h2": "Onze diensten voor IT-beveiliging",
+    "cards": [
+      {
+        "title": "Firewallbeheer & bewaking",
+        "text": "Regelmatige controles voor aanvalsdetectie en afweer – zodat inbraakpogingen vroeg opvallen."
+      },
+      {
+        "title": "VPN-toegangscontrole",
+        "text": "Veilige thuiswerkplekken en inzichtelijke toegang – wie mag naar binnen, en wanneer?"
+      },
+      {
+        "title": "Virus- & apparaatbeveiliging",
+        "text": "Regelmatige controles lokaal en in het netwerk. Monitoring van alle apparaten."
+      },
+      {
+        "title": "Switches & toegangsbeveiliging",
+        "text": "Poortbeveiliging en moderne toegangscontrole (bijv. token of badge) – alleen bevoegden krijgen toegang."
+      },
+      {
+        "title": "Firewalls & gateways",
+        "text": "Routers, gateways en firewallsystemen inclusief spamfilter en aanvullende beveiliging."
+      },
+      {
+        "title": "VPN, proxy's & filters",
+        "text": "Veilige verbindingen, webfilters en gescheiden surfomgevingen – helder gedocumenteerd."
+      },
+      {
+        "title": "Beveiligingstrainingen",
+        "text": "Begrijpelijk en praktijkgericht – omdat de mens vaak de grootste ingang is."
+      },
+      {
+        "title": "Loadbalancing & uitvalzekerheid",
+        "text": "Meervoudige internetverbindingen voor hoge beschikbaarheid als één lijn uitvalt."
+      }
+    ],
+    "cta_h2": "Laat nu uw IT-beveiliging controleren",
+    "cta_text": "Vrijblijvend. Vertrouwelijk. Begrijpelijk. Zodat u rustig kunt slapen.",
+    "cta_call": "Bellen",
+    "cta_contact": "Contact"
+  },
+  "administration": {
+    "title": "IT-beheer | Penguin Power Communication",
+    "meta_desc": "IT-beheer door Penguin Power Communication: systeembewaking, onderhoud, updates, back-ups, netwerk en licenties in Oost-Oostenrijk.",
+    "kicker": "IT-beheer",
+    "h1": "IT-beheer",
+    "lead": "Stabiliteit, veiligheid en efficiëntie – zodat u zich op uw kernactiviteiten kunt concentreren.",
+    "illu_alt": "Illustratie: server met tandwiel en monitoringcurve",
+    "quote": "U zit midden in een belangrijk project – en ineens laat het systeem het afweten.",
+    "story_p1": "Een storing waar niemand op zit te wachten. In de huidige bedrijfsvoering is werkende IT cruciaal. Ons beheer zorgt ervoor dat uw systemen niet alleen draaien, maar proactief worden verzorgd.",
+    "story_strong": "Wij wijzen niet met de vinger, maar begeleiden u. Wij grijpen in voordat problemen ontstaan.",
+    "services_kicker": "Diensten",
+    "services_h2": "Onze diensten voor IT-beheer",
+    "cards": [
+      {
+        "title": "Systeembewaking",
+        "text": "Vroege herkenning van problemen en storingen – vaak zijn we er al bij voordat u iets merkt."
+      },
+      {
+        "title": "Onderhoud & updates",
+        "text": "Altijd up-to-date op het gebied van beveiliging en prestaties."
+      },
+      {
+        "title": "Netwerk- & toegangsbeheer",
+        "text": "Gestructureerd gebruikersbeheer en bescherming van gevoelige gegevens."
+      },
+      {
+        "title": "Capaciteitsbeheer",
+        "text": "Opslagruimte en belasting optimaal – zonder onnodige knelpunten."
+      },
+      {
+        "title": "Temperatuurcontrole",
+        "text": "Bescherming tegen hardwareschade door oververhitting in serverruimtes en kasten."
+      },
+      {
+        "title": "Bandbreedtemonitoring",
+        "text": "Zodat uw internet geen rem wordt – knelpunten vroegtijdig herkennen."
+      },
+      {
+        "title": "Beveiligingsconcepten & back-ups",
+        "text": "Bescherming tegen gegevensverlies, aanvallen en stilstand – back-ups die echt werken."
+      },
+      {
+        "title": "Softwarebeheer & licenties",
+        "text": "Overzicht en duidelijkheid bij gebruikte programma's en licenties."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Geen onverwachte uitval",
+        "text": "Preventief onderhoud in plaats van continu brandjes blussen."
+      },
+      {
+        "title": "Geen verborgen kosten",
+        "text": "Transparante afstemming – u weet waarvoor u betaalt."
+      },
+      {
+        "title": "Geen verspilde tijd",
+        "text": "Eén aanspreekpunt, korte lijnen, snel overzicht."
+      }
+    ],
+    "note": "IT-beheer op maat – zonder starre pakketten. Transparant en eerlijk.",
+    "cta_h2": "Vraag nu vrijblijvend advies",
+    "cta_text": "Voor bedrijven die meer verwachten dan alleen 'IT die het een beetje doet'.",
+    "cta_call": "Bellen",
+    "cta_contact": "Contact"
+  },
+  "references": {
+    "title": "Referenties | Penguin Power Communication",
+    "meta_desc": "Referenties van Penguin Power Communication: langdurige klantrelaties met bedrijven en organisaties in Oostenrijk.",
+    "kicker": "Referenties",
+    "h1": "Referenties",
+    "lead": "Langdurige klantrelaties – vertrouwen door resultaten.",
+    "illu_alt": "Illustratie: verbonden huizen in een heuvelachtig landschap",
+    "note": "Vele andere bedrijven en particuliere klanten in de regio – vaak al tientallen jaren.",
+    "cta_h2": "Wilt u deel uitmaken van deze lijst?",
+    "cta_text": "Bel ons – we bespreken vrijblijvend hoe wij kunnen ondersteunen.",
+    "cta_contact": "Contact"
+  },
+  "partner": {
+    "title": "Partners | Penguin Power Communication",
+    "meta_desc": "Partners van Penguin Power Communication: Malama IT – aanvullende IT-diensten met heldere afstemming en één aanspreekpunt.",
+    "kicker": "Partners",
+    "h1": "Partners",
+    "lead": "Samenwerking met geselecteerde technologie- en servicepartners – zodat u profiteert van sterke netwerken.",
+    "illu_alt": "Illustratie: twee verbonden kettingschakels",
+    "malama_kicker": "Partner",
+    "malama_text": "Onze partner voor aanvullende IT-diensten. Samen dekken wij behoeften af die verder gaan dan de dagelijkse praktijk – met heldere afstemming en één aanspreekpunt voor u.",
+    "malama_cta": "Bezoek malama.at",
+    "cta_h2": "Interesse in een samenwerking?",
+    "cta_text": "Neem gerust telefonisch of per e-mail contact op.",
+    "cta_call": "Bellen",
+    "cta_contact": "Contact"
+  },
+  "contact": {
+    "title": "Contact | Penguin Power Communication",
+    "meta_desc": "Contact met Penguin Power Communication – formulier met botbescherming, telefoon of e-mail. Ing. Wolfgang Preier, Oost-Oostenrijk.",
+    "kicker": "Contact",
+    "h1_classic": "Contact",
+    "h1_warm": "Laten we erover praten.",
+    "lead": "Vraag via het formulier een terugbelverzoek aan – of bel of mail ons direct.",
+    "illu_alt": "Illustratie: brief, telefoon en tekstballon",
+    "form_h2": "Bericht sturen",
+    "form_intro": "Vertel ons kort waar het om gaat – wij nemen persoonlijk contact op.",
+    "label_name": "Naam *",
+    "label_email": "E-mail *",
+    "label_phone": "Telefoon (optioneel)",
+    "label_topic": "Onderwerp",
+    "topic_callback": "Terugbellen",
+    "topic_security": "Beveiliging",
+    "topic_administration": "Beheer",
+    "topic_other": "Overig",
+    "label_message": "Bericht *",
+    "privacy_before_link": "Ik heb de ",
+    "privacy_link_text": "privacyverklaring",
+    "privacy_after_link": " gelezen en stem in met de verwerking van mijn gegevens om mijn aanvraag te behandelen. *",
+    "altcha_label": "Ik ben geen bot",
+    "altcha_verifying": "Controleren…",
+    "altcha_verified": "Gecontroleerd",
+    "altcha_error": "Controle mislukt – controleer API",
+    "submit_btn": "Bericht verzenden",
+    "privacy_note": "Zelfgehoste botbescherming (ALTCHA) – zonder trackingcookies.",
+    "aside_aria": "Direct contact",
+    "card_phone": "Telefoon",
+    "card_email": "E-mail",
+    "card_location": "Locatie",
+    "card_person": "Contactpersoon",
+    "js": {
+      "privacy_unchecked": "Ga akkoord met de privacyverklaring.",
+      "altcha_incomplete": "Voltooi eerst de botcontrole (vinkje zetten en wachten op 'Gecontroleerd').",
+      "sending": "Wordt verzonden …",
+      "sent_ok": "Bedankt! Uw bericht is ontvangen. Wij nemen persoonlijk contact op.",
+      "network_error": "Netwerkfout. Controleer uw verbinding of bel ons.",
+      "send_failed_generic": "Verzenden mislukt. Probeer het later opnieuw.",
+      "err_captcha_failed": "Botcontrole mislukt. Laad de pagina opnieuw en probeer het nog eens.",
+      "err_rate_limited": "Te veel pogingen. Wacht even.",
+      "err_too_fast": "Verzend het formulier iets rustiger.",
+      "err_form_expired": "Het formulier is verlopen. Laad de pagina opnieuw.",
+      "err_privacy_required": "Privacytoestemming is vereist.",
+      "err_send_failed": "Verzenden tijdelijk niet mogelijk. Bel of stuur een e-mail.",
+      "err_invalid_email": "Vul een geldig e-mailadres in.",
+      "err_invalid_message": "Vul een bericht in.",
+      "err_invalid_name": "Vul uw naam in.",
+      "err_forbidden": "Aanvraag vanaf deze origin niet toegestaan (allowed_origins).",
+      "help_http_prefix": "Botcontrole: challenge-API reageerde met HTTP ",
+      "help_http_suffix": ". Controleer ppc-contact en /api/-routing.",
+      "help_not_json": "Botcontrole: /api/altcha/challenge levert geen JSON.",
+      "help_incomplete_json": "Botcontrole: challenge-JSON onvolledig.",
+      "help_unreachable": "Botcontrole: /api/altcha/challenge niet bereikbaar."
+    }
+  },
+  "imprint": {
+    "title": "Colofon & Privacy | Penguin Power Communication",
+    "meta_desc": "Colofon en privacyverklaring van Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Juridisch",
+    "h1": "Colofon & Privacy",
+    "imprint_h2": "Colofon",
+    "owner_label": "Eigenaar:",
+    "country": "Oostenrijk",
+    "phone_label": "Telefoon:",
+    "email_label": "E-mail:",
+    "website_label": "Website:",
+    "vat_line": "BTW-nummer: ATU44653709",
+    "business_line": "Bedrijfsdoel: Verlening van IT-diensten en handel in IT-accessoires",
+    "chamber_line": "Lid van de Economische Kamer van Burgenland (Wirtschaftskammer Burgenland)",
+    "authority_line": "Bevoegde autoriteit: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Toepasselijke regelgeving: Oostenrijkse bedrijfswet / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Online geschillenbeslechting: De Europese Commissie biedt een platform voor online geschillenbeslechting (ODR): ",
+    "odr_after": ". Wij zijn niet verplicht en niet bereid deel te nemen aan geschillenbeslechting voor een consumentengeschillencommissie.",
+    "privacy_h2": "Privacyverklaring",
+    "controller_intro": "Verwerkingsverantwoordelijke voor deze website:",
+    "contact_data_p": "Persoonsgegevens worden verwerkt wanneer u telefonisch, per e-mail of via het contactformulier contact met ons opneemt.",
+    "form_h3": "Contactformulier",
+    "form_p": "Via het formulier verzamelen wij naam, e-mail, optioneel telefoonnummer, onderwerp en bericht, evenals technische beveiligingsgegevens (zoals tijdstip en botcontrole). De botcontrole werkt met zelfgehoste ALTCHA (proof-of-work) zonder trackingcookies en zonder doorgifte aan derden. Uw bericht wordt bezorgd via onze mailconnector (M-Con) en kan daar kort worden bewaard voor bezorging en traceerbaarheid.",
+    "purpose_h3": "Doeleinden en rechtsgronden",
+    "purpose_items": [
+      "Behandeling van uw aanvragen en precontractuele communicatie (art. 6 lid 1 onder b AVG)",
+      "Toestemming voor formulierverwerking (art. 6 lid 1 onder a AVG) – intrekbaar",
+      "Werking en beveiliging van de website (serverlogbestanden, misbruikpreventie) op basis van gerechtvaardigd belang (art. 6 lid 1 onder f AVG)"
+    ],
+    "hosting_h3": "Hosting en logbestanden",
+    "hosting_p": "Bij het bezoeken van de website kunnen technisch noodzakelijke verbindingsgegevens (IP-adres, tijdstip, opgevraagde pagina, browser) in serverlogbestanden worden opgeslagen voor stabiliteit en veiligheid; deze worden doorgaans na korte tijd verwijderd of geanonimiseerd.",
+    "fonts_h3": "Lettertypen",
+    "fonts_p": "Lettertypen worden geladen via Bunny Fonts (bunny.net), waarbij uw IP-adres aan de aanbieder kan worden doorgegeven. U kunt weblettertypen in uw browser uitschakelen zodat een systeemlettertype wordt gebruikt.",
+    "cookies_h3": "Cookies & tracking",
+    "cookies_p_before": "Er worden geen tracking- of marketingcookies geplaatst. Alleen de lokale opslag van uw browser (",
+    "cookies_p_after": ") wordt gebruikt om uw thema- en taalvoorkeur te bewaren – zonder gegevens naar ons te verzenden.",
+    "retention_h3": "Bewaartermijn",
+    "retention_p": "E-mail- en telefoonaanvragen bewaren wij zolang nodig is voor afhandeling en wettelijke bewaarplichten.",
+    "rights_h3": "Uw rechten",
+    "rights_items": [
+      "Inzage, rectificatie, wissing en beperking van verwerking",
+      "Gegevensoverdraagbaarheid",
+      "Bezwaar tegen verwerking op basis van gerechtvaardigd belang"
+    ],
+    "rights_dsb_before": "Klacht bij de Oostenrijkse gegevensbeschermingsautoriteit (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Voor vragen over gegevensbescherming kunt u contact opnemen via bovenstaande gegevens."
+  },
+  "notfound": {
+    "title": "Pagina niet gevonden | Penguin Power Communication",
+    "meta_desc": "Deze pagina bestaat helaas niet.",
+    "kicker": "Fout 404",
+    "h1_classic": "404 – Pagina niet gevonden",
+    "h1_warm": "Pagina niet gevonden",
+    "text": "De pinguïn heeft gezocht, maar deze pagina bestaat hier niet. Ga terug naar de startpagina of bel ons gewoon even.",
+    "btn_home": "Naar startpagina",
+    "btn_call": "Bellen"
+  }
+}
