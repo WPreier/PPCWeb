@@ -1,0 +1,358 @@
+{
+  "code": "hr",
+  "og_locale": "hr_HR",
+  "native_name": "Hrvatski",
+  "english_name": "Croatian",
+  "common": {
+    "skip_to_content": "Preskoči na sadržaj",
+    "nav_aria": "Glavna navigacija",
+    "logo_aria": "Penguin Power Communication – Početna",
+    "nav_home": "Početna",
+    "nav_security": "Sigurnost",
+    "nav_administration": "Administracija",
+    "nav_references": "Reference",
+    "nav_partner": "Partneri",
+    "nav_contact": "Kontakt",
+    "call_now_title": "Nazovite odmah",
+    "call_aria_prefix": "Nazovite:",
+    "theme_dark_aria": "Uključi tamni način",
+    "theme_light_aria": "Uključi svijetli način",
+    "menu_open_aria": "Otvori izbornik",
+    "menu_close_aria": "Zatvori izbornik",
+    "lang_switcher_aria": "Odaberi jezik",
+    "breadcrumb_aria": "Putanja",
+    "footer_tagline_short": "IT usluge · Istočna Austrija",
+    "footer_tagline_long": "Ing. Wolfgang Preier · osobni pružatelj IT usluga za administraciju i sigurnost u istočnoj Austriji.",
+    "footer_pages": "Stranice",
+    "footer_legal": "Pravne informacije",
+    "footer_imprint": "Impresum",
+    "footer_privacy": "Privatnost",
+    "jsonld_description": "Osobni pružatelj IT usluga u istočnoj Austriji – Administracija i sigurnost.",
+    "area_served": "Istočna Austrija"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT koji funkcionira",
+    "title_warm": "Penguin Power Communication – IT administracija i sigurnost u istočnoj Austriji",
+    "meta_desc": "Osobni pružatelj IT usluga u istočnoj Austriji: IT sigurnost i administracija bez žargona. Ing. Wolfgang Preier – pouzdano više od 20 godina.",
+    "eyebrow": "IT usluge · Istočna Austrija",
+    "hero_h1_before": "IT koji ",
+    "hero_h1_accent": "funkcionira",
+    "hero_h1_after": " – uz osobnu brigu u istočnoj Austriji.",
+    "hero_lead": "Sigurnost i administracija bez nerazumljivog žargona. Pouzdano, proaktivno i dostupno – više od 20 godina.",
+    "btn_call": "Nazovi",
+    "btn_callback": "Zatraži povratni poziv",
+    "btn_services": "Pogledaj usluge",
+    "trust_years": "godina iskustva",
+    "trust_contact": "stalna kontakt osoba",
+    "trust_costs": "skrivenih troškova",
+    "penguin_alt": "PPC pingvin – vaš prijateljski IT pratitelj",
+    "float1_title": "Zaštićeno i nadzirano",
+    "float1_sub": "Sigurnost s planom",
+    "float2_title": "Jedna kontakt osoba",
+    "float2_sub": "Jasni odgovori",
+    "services_kicker": "Usluge",
+    "services_h2": "Što preuzimamo za vas",
+    "services_lead": "Dva jasna područja – da vaš IT radi glatko, a vi se posvetite svojem poslovanju.",
+    "service_sec_title": "Sigurnost",
+    "service_sec_text": "Zaštita od virusa, neovlaštenog pristupa i zastoja – jasno objašnjena i pouzdano vođena.",
+    "service_admin_title": "Administracija",
+    "service_admin_text": "Održavanje, ažuriranja, sigurnosne kopije i mreža – brinemo prije nego išta zapne.",
+    "learn_more": "Saznaj više",
+    "compare_kicker": "Razlika",
+    "compare_h2": "Razlika koju osjećate",
+    "compare_lead": "Manje frustracije, više jasnoće – tako bi IT trebao funkcionirati.",
+    "compare_bad_title": "Često doživljeno",
+    "compare_bad_items": [
+      "Odugovlačenje od jednog pokušaja do drugog",
+      "Stručni pojmovi koje nitko ne razumije",
+      "Neočekivani dodatni troškovi"
+    ],
+    "compare_good_title": "Kod PPC-a",
+    "compare_good_items": [
+      "Jasni dogovori i jedna stalna kontakt osoba",
+      "Objašnjenja na razumljivom svakodnevnom jeziku",
+      "Transparentne cijene – bez naknade za dolazak u istočnoj Austriji"
+    ],
+    "steps_kicker": "U tri koraka",
+    "steps_h2": "Kako započinjemo suradnju",
+    "steps_lead": "Jednostavno i bez prodajnog pritiska – odlučujete u miru.",
+    "steps": [
+      {
+        "title": "Poziv ili povratni poziv",
+        "text": "Javite se – ili ćemo vas nazvati u vrijeme koje vam odgovara."
+      },
+      {
+        "title": "Kratki razgovor",
+        "text": "Slušamo, utvrđujemo potrebe i prikazujemo opcije s prednostima i nedostacima."
+      },
+      {
+        "title": "Jasna podrška",
+        "text": "Provedba i stalno održavanje – partnerski i potpuno pregledno."
+      }
+    ],
+    "cta_h2": "Slobodno nazovite – pingvin se veseli",
+    "cta_text": "Besplatno i bez obveze. Pokazujemo mogućnosti i troškove – vi odlučujete.",
+    "cta_contact_btn": "Kontakt i dostupnost"
+  },
+  "security": {
+    "title": "IT sigurnost | Penguin Power Communication",
+    "meta_desc": "IT sigurnost tvrtke Penguin Power Communication: vatrozid, VPN, antivirus, kontrola pristupa i edukacije u istočnoj Austriji.",
+    "kicker": "IT sigurnost",
+    "h1": "IT sigurnost",
+    "lead": "Jer je digitalna sigurnost danas jednako važna kao i ključ ulaznih vrata.",
+    "illu_alt": "Ilustracija: vrata sa zaštitnim štitom i ključanicom",
+    "quote": "Dobra brava štiti samo kada je zaključana.",
+    "story_p1": "U digitalnom svijetu nije ništa drukčije. Ne biste ostavili vrata širom otvorena – zašto onda pristajati na kompromise u IT sigurnosti?",
+    "story_p2": "Brinemo da se nitko neprimjetno ne provuče kroz vaša digitalna vrata i prozore. Vatrozidi, antivirusna zaštita i sigurni pristupi: ništa ne prepuštamo slučaju. Redovito i sljedivo provjeravamo, nadziremo i štitimo.",
+    "story_strong": "Kako vaša tvrtka ne bi bila iznenađena, nego zaštićena.",
+    "services_kicker": "Usluge",
+    "services_h2": "Naše usluge u području IT sigurnosti",
+    "cards": [
+      {
+        "title": "Upravljanje i nadzor vatrozida",
+        "text": "Redovite provjere za otkrivanje i obranu od napada kako bi pokušaji provale bili rano uočeni."
+      },
+      {
+        "title": "Kontrola VPN pristupa",
+        "text": "Siguran rad na daljinu i sljedivi pristupi – tko smije ući i kada?"
+      },
+      {
+        "title": "Antivirus i zaštita uređaja",
+        "text": "Redovite provjere lokalno i u mreži. Nadzor svih uređaja."
+      },
+      {
+        "title": "Preklopnici i zaštita pristupa",
+        "text": "Sigurnost portova i moderna kontrola pristupa (npr. token ili kartica) – pristup samo ovlaštenima."
+      },
+      {
+        "title": "Vatrozidi i pristupnici",
+        "text": "Usmjerivači, gatewayi i vatrozidni sustavi uključujući antispam filtar i dodatne zaštite."
+      },
+      {
+        "title": "VPN, proxyji i filtri",
+        "text": "Sigurne veze, web filtri i odvojena okruženja za surfanje – jasno dokumentirano."
+      },
+      {
+        "title": "Sigurnosne edukacije",
+        "text": "Razumljive i praktične – jer je ljudski faktor često najveća ulazna točka."
+      },
+      {
+        "title": "Raspodjela opterećenja i redundancija",
+        "text": "Višestruke internetske veze za visoku dostupnost ako jedna linija zakaže."
+      }
+    ],
+    "cta_h2": "Provjerite svoju IT sigurnost već sada",
+    "cta_text": "Neobvezujuće. Povjerljivo. Razumljivo. Da možete mirno spavati.",
+    "cta_call": "Nazovi",
+    "cta_contact": "Kontakt"
+  },
+  "administration": {
+    "title": "IT administracija | Penguin Power Communication",
+    "meta_desc": "IT administracija tvrtke Penguin Power Communication: nadzor sustava, održavanje, ažuriranja, sigurnosne kopije, mreža i licence u istočnoj Austriji.",
+    "kicker": "IT administracija",
+    "h1": "IT administracija",
+    "lead": "Stabilnost, sigurnost i učinkovitost – kako biste se posvetili svojoj osnovnoj djelatnosti.",
+    "illu_alt": "Ilustracija: poslužitelj sa zupčanikom i krivuljom nadzora",
+    "quote": "Usred ste važnog projekta – i odjednom sustav prestane raditi.",
+    "story_p1": "Zastoj koji nikome ne treba. U suvremenom poslovanju funkcionalan IT je presudan. Naša administracija osigurava da sustavi ne rade samo usputno, nego da se o njima brine preventivno.",
+    "story_strong": "Ne pametujemo, nego vas pratimo. Brinemo prije nego što nastanu problemi.",
+    "services_kicker": "Usluge",
+    "services_h2": "Naše usluge IT administracije",
+    "cards": [
+      {
+        "title": "Nadzor sustava",
+        "text": "Rano otkrivanje poteškoća i kvarova – često reagiramo prije nego išta primijetite."
+      },
+      {
+        "title": "Održavanje i ažuriranja",
+        "text": "Uvijek ažurno po pitanju sigurnosti i performansi."
+      },
+      {
+        "title": "Upravljanje mrežom i pristupima",
+        "text": "Uređeno upravljanje korisnicima i zaštita osjetljivih podataka."
+      },
+      {
+        "title": "Upravljanje resursima",
+        "text": "Optimalan prostor za pohranu i opterećenje – bez nepotrebnih uskih grla."
+      },
+      {
+        "title": "Kontrola temperature",
+        "text": "Zaštita od oštećenja hardvera zbog pregrijavanja u poslužiteljskim sobama i ormarima."
+      },
+      {
+        "title": "Nadzor propusnosti",
+        "text": "Da internet ne postane kočnica – rano prepoznavanje zagušenja."
+      },
+      {
+        "title": "Sigurnosni koncepti i sigurnosne kopije",
+        "text": "Zaštita od gubitka podataka, napada i zastoja – backupovi koji zaista rade."
+      },
+      {
+        "title": "Održavanje softvera i licence",
+        "text": "Red i preglednost nad instaliranim programima i licencama."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Bez neočekivanih zastoja",
+        "text": "Preventivno održavanje umjesto stalnog gašenja požara."
+      },
+      {
+        "title": "Bez skrivenih troškova",
+        "text": "Transparentan dogovor – uvijek znate što plaćate."
+      },
+      {
+        "title": "Bez izgubljenog vremena",
+        "text": "Jedna kontakt osoba, kratki putevi, brza orijentacija."
+      }
+    ],
+    "note": "IT administracija po mjeri – bez krutih paušala. Transparentno i pošteno.",
+    "cta_h2": "Zatražite neobvezujuće savjetovanje",
+    "cta_text": "Za tvrtke koje očekuju više od „IT-a koji nekako radi“.",
+    "cta_call": "Nazovi",
+    "cta_contact": "Kontakt"
+  },
+  "references": {
+    "title": "Reference | Penguin Power Communication",
+    "meta_desc": "Reference tvrtke Penguin Power Communication: dugogodišnji odnosi s tvrtkama i organizacijama u Austriji.",
+    "kicker": "Reference",
+    "h1": "Reference",
+    "lead": "Dugogodišnji odnosi s klijentima – povjerenje izgrađeno rezultatima.",
+    "illu_alt": "Ilustracija: povezane kuće u brežuljkastom krajoliku",
+    "note": "Mnogo drugih tvrtki i privatnih klijenata u regiji – često već desetljećima.",
+    "cta_h2": "Želite postati dio ovog popisa?",
+    "cta_text": "Nazovite nas – neobvezujuće ćemo razgovarati kako vam možemo pomoći.",
+    "cta_contact": "Kontakt"
+  },
+  "partner": {
+    "title": "Partneri | Penguin Power Communication",
+    "meta_desc": "Partneri tvrtke Penguin Power Communication: Malama IT – dopunske IT usluge uz jasnu koordinaciju i jednu kontakt osobu.",
+    "kicker": "Partneri",
+    "h1": "Partneri",
+    "lead": "Suradnja s odabranim tehnološkim i uslužnim partnerima – kako biste imali koristi od jake mreže.",
+    "illu_alt": "Ilustracija: dvije povezane karike lanca",
+    "malama_kicker": "Partner",
+    "malama_text": "Naš partner za dopunske IT usluge. Zajedno pokrivamo potrebe koje nadilaze svakodnevicu – uz jasnu koordinaciju i jednu kontakt osobu za vas.",
+    "malama_cta": "Posjeti malama.at",
+    "cta_h2": "Zainteresirani za partnerstvo?",
+    "cta_text": "Slobodno nam se javite telefonom ili e-poštom.",
+    "cta_call": "Nazovi",
+    "cta_contact": "Kontakt"
+  },
+  "contact": {
+    "title": "Kontakt | Penguin Power Communication",
+    "meta_desc": "Kontaktirajte Penguin Power Communication – obrazac sa zaštitom od botova, telefon ili e-pošta. Ing. Wolfgang Preier, istočna Austrija.",
+    "kicker": "Kontakt",
+    "h1_classic": "Kontakt",
+    "h1_warm": "Razgovarajmo o tome.",
+    "lead": "Zatražite povratni poziv putem obrasca – ili nas izravno nazovite odnosno pošaljite e-poštu.",
+    "illu_alt": "Ilustracija: pismo, telefon i oblačić za razgovor",
+    "form_h2": "Pošalji poruku",
+    "form_intro": "Ukratko napišite o čemu se radi – javit ćemo vam se osobno.",
+    "label_name": "Ime i prezime *",
+    "label_email": "E-pošta *",
+    "label_phone": "Telefon (neobavezno)",
+    "label_topic": "Tema",
+    "topic_callback": "Povratni poziv",
+    "topic_security": "Sigurnost",
+    "topic_administration": "Administracija",
+    "topic_other": "Ostalo",
+    "label_message": "Poruka *",
+    "privacy_before_link": "Pročitao/la sam ",
+    "privacy_link_text": "obavijest o privatnosti",
+    "privacy_after_link": " i pristajem na obradu podataka radi rješavanja mog upita. *",
+    "altcha_label": "Nisam robot",
+    "altcha_verifying": "Provjera…",
+    "altcha_verified": "Provjereno",
+    "altcha_error": "Provjera nije uspjela – provjerite API",
+    "submit_btn": "Pošalji poruku",
+    "privacy_note": "Vlastita zaštita od botova (ALTCHA) – bez kolačića za praćenje.",
+    "aside_aria": "Izravni kontakt",
+    "card_phone": "Telefon",
+    "card_email": "E-pošta",
+    "card_location": "Lokacija",
+    "card_person": "Kontakt osoba",
+    "js": {
+      "privacy_unchecked": "Molimo prihvatite obavijest o privatnosti.",
+      "altcha_incomplete": "Dovršite provjeru protiv botova (označite polje i pričekajte „Provjereno“).",
+      "sending": "Slanje …",
+      "sent_ok": "Hvala! Vaša poruka je zaprimljena. Javit ćemo vam se osobno.",
+      "network_error": "Mrežna pogreška. Provjerite vezu ili nas nazovite.",
+      "send_failed_generic": "Slanje nije uspjelo. Pokušajte ponovno kasnije.",
+      "err_captcha_failed": "Provjera protiv botova nije uspjela. Ponovno učitajte stranicu i pokušajte opet.",
+      "err_rate_limited": "Previše pokušaja. Pričekajte trenutak.",
+      "err_too_fast": "Pošaljite obrazac malo sporije.",
+      "err_form_expired": "Obrazac je istekao. Ponovno učitajte stranicu.",
+      "err_privacy_required": "Potrebna je privola za obradu podataka.",
+      "err_send_failed": "Slanje trenutačno nije moguće. Nazovite ili pošaljite e-poštu.",
+      "err_invalid_email": "Unesite valjanu adresu e-pošte.",
+      "err_invalid_message": "Unesite poruku.",
+      "err_invalid_name": "Unesite svoje ime.",
+      "err_forbidden": "Zahtjev s ovog izvora nije dopušten (allowed_origins).",
+      "help_http_prefix": "Provjera protiv botova: API je odgovorio s HTTP ",
+      "help_http_suffix": ". Provjerite ppc-contact i /api/ usmjeravanje.",
+      "help_not_json": "Provjera protiv botova: /api/altcha/challenge ne vraća JSON.",
+      "help_incomplete_json": "Provjera protiv botova: nepotpun challenge JSON.",
+      "help_unreachable": "Provjera protiv botova: /api/altcha/challenge nije dostupan."
+    }
+  },
+  "imprint": {
+    "title": "Impresum i Privatnost | Penguin Power Communication",
+    "meta_desc": "Impresum i izjava o zaštiti podataka tvrtke Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Pravne informacije",
+    "h1": "Impresum i Privatnost",
+    "imprint_h2": "Impresum",
+    "owner_label": "Vlasnik:",
+    "country": "Austrija",
+    "phone_label": "Telefon:",
+    "email_label": "E-pošta:",
+    "website_label": "Web stranica:",
+    "vat_line": "PDV ID (UID): ATU44653709",
+    "business_line": "Djelatnost: Pružanje IT usluga i trgovina računalnom opremom",
+    "chamber_line": "Član Gospodarske komore Gradišća (Wirtschaftskammer Burgenland)",
+    "authority_line": "Nadležno tijelo: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Primjenjivi propisi: Austrijski zakon o obrtu / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Internetsko rješavanje sporova: Europska komisija osigurava platformu za online rješavanje sporova (ODR): ",
+    "odr_after": ". Nismo obvezni niti spremni sudjelovati u postupcima pred tijelima za mirenje potrošača.",
+    "privacy_h2": "Zaštita podataka",
+    "controller_intro": "Voditelj obrade podataka na ovoj web stranici:",
+    "contact_data_p": "Osobni podaci obrađuju se kada nas kontaktirate telefonom, e-poštom ili putem kontaktnog obrasca.",
+    "form_h3": "Kontaktni obrazac",
+    "form_p": "Putem obrasca prikupljamo ime, e-poštu, neobavezno telefon, temu i poruku te tehničke podatke za zaštitu (npr. vrijeme, provjera botova). Provjera koristi samostalno hostani ALTCHA (proof-of-work) bez kolačića za praćenje i bez slanja trećim stranama. Poruka se dostavlja putem našeg mail konektora (M-Con) i može se kratkotrajno pohraniti radi dostave i sljedivosti.",
+    "purpose_h3": "Svrhe i pravne osnove",
+    "purpose_items": [
+      "Obrada vaših upita i predugovorne radnje (čl. 6. st. 1. t. b GDPR)",
+      "Privola za obradu putem obrasca (čl. 6. st. 1. t. a GDPR) – opoziva",
+      "Rad i sigurnost web stranice (zapisi poslužitelja, sprječavanje zlouporabe) temeljem legitimnog interesa (čl. 6. st. 1. t. f GDPR)"
+    ],
+    "hosting_h3": "Hosting i zapisnici",
+    "hosting_p": "Prilikom posjeta stranici tehnički nužni podaci o povezivanju (IP adresa, vrijeme, zatražena stranica, preglednik) mogu se pohraniti u zapisnike poslužitelja radi stabilnosti i sigurnosti te se u pravilu ubrzo brišu ili anonimiziraju.",
+    "fonts_h3": "Fontovi",
+    "fonts_p": "Fontovi se učitavaju putem Bunny Fonts (bunny.net), pri čemu se vaša IP adresa može prenijeti pružatelju. Web fontove možete onemogućiti u pregledniku pa će se koristiti sistemski font.",
+    "cookies_h3": "Kolačići i praćenje",
+    "cookies_p_before": "Ne koriste se kolačići za praćenje niti marketing. Za spremanje postavki teme i jezika koristi se isključivo lokalna pohrana vašeg preglednika (",
+    "cookies_p_after": ") bez slanja podataka nama.",
+    "retention_h3": "Rok pohrane",
+    "retention_p": "Upite putem e-pošte i telefona čuvamo onoliko dugo koliko je potrebno za obradu i ispunjenje zakonskih obveza čuvanja.",
+    "rights_h3": "Vaša prava",
+    "rights_items": [
+      "Pristup, ispravak, brisanje i ograničenje obrade",
+      "Prenosivost podataka",
+      "Prigovor na obradu temeljem legitimnog interesa"
+    ],
+    "rights_dsb_before": "Pritužba Austrijskom tijelu za zaštitu podataka (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Za pitanja o zaštiti podataka obratite nam se na gore navedene kontakte."
+  },
+  "notfound": {
+    "title": "Stranica nije pronađena | Penguin Power Communication",
+    "meta_desc": "Ova stranica nažalost ne postoji.",
+    "kicker": "Greška 404",
+    "h1_classic": "404 – Stranica nije pronađena",
+    "h1_warm": "Stranica nije pronađena",
+    "text": "Pingvin je tražio posvuda, ali ove stranice ovdje nema. Vratite se na početnu stranicu ili nas jednostavno nazovite.",
+    "btn_home": "Na početnu stranicu",
+    "btn_call": "Nazovi"
+  }
+}

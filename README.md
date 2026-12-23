@@ -4,10 +4,11 @@ Statische Website für **Penguin Power Communication** ([ppc.at](https://ppc.at)
 
 Persönlicher IT-Dienstleister in Österreich: Administration und Security. Warmes Pinguin-Branding, Hell-/Dunkelmodus, Kontakt per Telefon und E-Mail.
 
-**Aktuelle Version:** siehe Datei [`VERSION`](VERSION) (Schema `0.1.1.<Patchnummer>`)
+**Aktuelle Version:** siehe Datei [`VERSION`](VERSION) (`0.2.0.4`, Schema `0.2.0.<Patchnummer>`)
 
 **GitHub:** https://github.com/WPreier/PPCWeb · lokal unter `Meine Ablage\PPCNeu.2026\PPCWeb` (Remote `origin`)
 
+**Mehrsprachigkeit (EU-22, `/<lang>/`-Struktur & Generator):** [`docs/MEHRSPRACHIGKEIT.md`](docs/MEHRSPRACHIGKEIT.md)  
 **Neuinstallation / Update (Server):** [`docs/INSTALL_PPCWEB.md`](docs/INSTALL_PPCWEB.md)  
 **ALTCHA in andere Sites:** [`docs/ALTCHA_EINBAU.md`](docs/ALTCHA_EINBAU.md)  
 **Kontaktformular:** [`docs/KONTAKTFORMULAR.md`](docs/KONTAKTFORMULAR.md)  
@@ -21,6 +22,7 @@ Persönlicher IT-Dienstleister in Österreich: Administration und Security. Warm
 
 | Datei | Inhalt |
 |---|---|
+| [`docs/MEHRSPRACHIGKEIT.md`](docs/MEHRSPRACHIGKEIT.md) | 22 EU-Sprachen (`/<lang>/`), `i18n/*.json`, Generator `scripts/build-site.go`, SEO/hreflang |
 | [`docs/INSTALL_PPCWEB.md`](docs/INSTALL_PPCWEB.md) | Neuer Server: installieren & updaten (Website + Vollstack) |
 | [`docs/ALTCHA_EINBAU.md`](docs/ALTCHA_EINBAU.md) | ALTCHA-Captcha in andere Websites einbauen |
 | [`docs/PROXY_ALTCHA.md`](docs/PROXY_ALTCHA.md) | SeDat / Nginx / Apache: `/api/` → ppc-contact |
@@ -30,51 +32,19 @@ Persönlicher IT-Dienstleister in Österreich: Administration und Security. Warm
 
 ## Features
 
-- Responsive Design
-- Light / Dark Theme
-- Seiten: Start, Security, Administration, Referenzen, Partner, Kontakt, Impressum
-- `security.txt` unter `.well-known/`
-- Phone-first CTAs (kein Kontaktformular)
-
-## Tech
-
-Statisches HTML / CSS / JS – kein Build nötig.
-
-- CSS-Variablen für Theming (`theweb/assets/css/style.css`)
-- JS: Theme + mobiles Menü (`theweb/assets/js/main.js`)
-- Schrift: Nunito (Bunny Fonts)
-
-## Struktur
-
-```
-.
-├── VERSION / CHANGELOG.md / DOKUMENTATION.md / README.md
-└── theweb/                      ← auf den Webserver hochladen
-    ├── index.html               ← Versionsnummer (meta + Footer)
-    ├── *.html / 404.html
-    ├── robots.txt / sitemap.xml / humans.txt
-    ├── site.webmanifest
-    ├── .htaccess                ← Apache
-    ├── assets/…
-    └── .well-known/security.txt
-```
-
-## Lokal testen
-
-```bash
-cd theweb
-python -m http.server 8000
-```
-
-Dann `http://localhost:8000` öffnen.
+- **22 europäische Sprachen** jeweils im eigenen ISO-639-1-Verzeichnis (`/<lang>/`, ohne Griechisch/Bulgarisch) mit Sprachumschalter & automatischer Spracherkennung
+- Zwei vollständige Designs: `theweb/` (Classic) und `theweb2/` (Warm)
+- Responsive Design, Light / Dark Theme
+- Seiten pro Sprache: Start, Security, Administration, Referenzen, Partner, Kontakt (mit ALTCHA), Impressum/Datenschutz, 404
+- Mehrsprachige `sitemap.xml` (154 URLs mit `hreflang`) und `.well-known/security.txt`
 
 ## Neue Patch-Version
 
-1. Code in `theweb/` ändern  
-2. `VERSION` erhöhen (z. B. `0.1.1.3`)  
-3. `theweb/index.html` Version anpassen  
+1. Texte in `i18n/*.json` oder Code/Templates ändern  
+2. `VERSION` erhöhen (z. B. `0.2.0.5`)  
+3. `go run ./scripts/build-site.go` ausführen (baut & validiert `theweb/` + `theweb2/`)  
 4. Eintrag in `CHANGELOG.md` mit Datum  
-5. Commit / Deploy  
+5. Commit / Merge in `main` / Tag / Deploy  
 
 Details: [`DOKUMENTATION.md`](DOKUMENTATION.md)
 

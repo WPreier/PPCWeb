@@ -1,0 +1,358 @@
+{
+  "code": "hu",
+  "og_locale": "hu_HU",
+  "native_name": "Magyar",
+  "english_name": "Hungarian",
+  "common": {
+    "skip_to_content": "Ugrás a tartalomhoz",
+    "nav_aria": "Fő navigáció",
+    "logo_aria": "Penguin Power Communication – Kezdőlap",
+    "nav_home": "Kezdőlap",
+    "nav_security": "Biztonság",
+    "nav_administration": "Rendszergazda",
+    "nav_references": "Referenciák",
+    "nav_partner": "Partnerek",
+    "nav_contact": "Kapcsolat",
+    "call_now_title": "Hívás most",
+    "call_aria_prefix": "Hívás:",
+    "theme_dark_aria": "Sötét mód bekapcsolása",
+    "theme_light_aria": "Világos mód bekapcsolása",
+    "menu_open_aria": "Menü megnyitása",
+    "menu_close_aria": "Menü bezárása",
+    "lang_switcher_aria": "Nyelv választása",
+    "breadcrumb_aria": "Navigációs útvonal",
+    "footer_tagline_short": "IT-szolgáltató · Kelet-Ausztria",
+    "footer_tagline_long": "Ing. Wolfgang Preier · személyes IT-szolgáltató rendszergazdai és biztonsági feladatokra Kelet-Ausztriában.",
+    "footer_pages": "Oldalak",
+    "footer_legal": "Jogi információk",
+    "footer_imprint": "Impresszum",
+    "footer_privacy": "Adatvédelem",
+    "jsonld_description": "Személyes IT-szolgáltató Kelet-Ausztriában – Rendszerüzemeltetés és IT-biztonság.",
+    "area_served": "Kelet-Ausztria"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | Működő informatika",
+    "title_warm": "Penguin Power Communication – IT-üzemeltetés és Biztonság Kelet-Ausztriában",
+    "meta_desc": "Személyes IT-szolgáltató Kelet-Ausztriában: IT-biztonság és rendszerüzemeltetés szakzsargon nélkül. Ing. Wolfgang Preier – több mint 20 éve megbízhatóan.",
+    "eyebrow": "IT-szolgáltató · Kelet-Ausztria",
+    "hero_h1_before": "IT, amely ",
+    "hero_h1_accent": "működik",
+    "hero_h1_after": " – személyes gondoskodással Kelet-Ausztriában.",
+    "hero_lead": "Biztonság és üzemeltetés szakzsargon nélkül. Megbízhatóan, előrelátóan és elérhetően – több mint 20 éve.",
+    "btn_call": "Hívás",
+    "btn_callback": "Visszahívás kérése",
+    "btn_services": "Szolgáltatások",
+    "trust_years": "év tapasztalat",
+    "trust_contact": "állandó kapcsolattartó",
+    "trust_costs": "rejtett költség",
+    "penguin_alt": "A PPC-pingvin – barátságos IT-segítője",
+    "float1_title": "Védett és felügyelt",
+    "float1_sub": "Tervezett biztonság",
+    "float2_title": "Egy kapcsolattartó",
+    "float2_sub": "Egyértelmű válaszok",
+    "services_kicker": "Szolgáltatások",
+    "services_h2": "Amit átvállalunk Öntől",
+    "services_lead": "Két világos fókuszterület – hogy az informatikája működjön, Ön pedig az üzletére koncentrálhasson.",
+    "service_sec_title": "IT-biztonság",
+    "service_sec_text": "Védelem vírusok, illetéktelen hozzáférések és kiesések ellen – érthetően elmagyarázva és megbízhatóan felügyelve.",
+    "service_admin_title": "Rendszerüzemeltetés",
+    "service_admin_text": "Karbantartás, frissítések, biztonsági mentések és hálózat – gondoskodunk róla, mielőtt baj történne.",
+    "learn_more": "További részletek",
+    "compare_kicker": "A különbség",
+    "compare_h2": "A különbség, amelyet érez",
+    "compare_lead": "Kevesebb bosszúság, több tisztánlátás – ilyennek kell lennie az informatikának.",
+    "compare_bad_title": "Gyakran tapasztalt",
+    "compare_bad_items": [
+      "Halogatás egyik próbálkozástól a másikig",
+      "Szakkifejezések, amelyeket senki sem ért",
+      "Váratlan plusz költségek"
+    ],
+    "compare_good_title": "A PPC-nél",
+    "compare_good_items": [
+      "Egyértelmű válaszok és egy állandó kapcsolattartó",
+      "Magyarázatok közérthető nyelven",
+      "Átlátható árak – kiszállási díj nélkül Kelet-Ausztriában"
+    ],
+    "steps_kicker": "Három lépésben",
+    "steps_h2": "Így indulunk el együtt",
+    "steps_lead": "Egyszerűen, értékesítési nyomás nélkül – Ön nyugodtan dönthet.",
+    "steps": [
+      {
+        "title": "Hívás vagy visszahívás",
+        "text": "Ön jelentkezik – vagy visszahívjuk egy Önnek megfelelő időpontban."
+      },
+      {
+        "title": "Rövid egyeztetés",
+        "text": "Meghallgatjuk, tisztázzuk az igényeket, és megmutatjuk a lehetőségeket előnyökkel és hátrányokkal."
+      },
+      {
+        "title": "Átlátható üzemeltetés",
+        "text": "Megvalósítás és folyamatos karbantartás – partnerségben és nyomon követhetően."
+      }
+    ],
+    "cta_h2": "Hívjon bátran – a pingvin örömmel segít",
+    "cta_text": "Ingyenes és kötelezettségmentes. Megmutatjuk a lehetőségeket és költségeket – Ön dönt.",
+    "cta_contact_btn": "Kapcsolat és elérhetőség"
+  },
+  "security": {
+    "title": "IT-biztonság | Penguin Power Communication",
+    "meta_desc": "IT-biztonság a Penguin Power Communicationtől: tűzfal, VPN, vírusvédelem, hozzáférés-védelem és biztonsági oktatás Kelet-Ausztriában.",
+    "kicker": "IT-biztonság",
+    "h1": "IT-biztonság",
+    "lead": "Mert a digitális biztonság ma éppolyan fontos, mint a bejárati ajtó kulcsa.",
+    "illu_alt": "Illusztráció: ajtó védőpajzzsal és kulcslyukkal",
+    "quote": "Egy jó zár csak akkor véd, ha valóban be is van zárva.",
+    "story_p1": "A digitális világban sincs ez másként. Egy ajtót sem hagyna nyitva – miért kötne kompromisszumot az IT-biztonságban?",
+    "story_p2": "Gondoskodunk róla, hogy senki se jusson be észrevétlenül a digitális ajtókon és ablakokon. Tűzfalak, vírusvédelem és biztonságos hozzáférések: semmit sem bízunk a véletlenre. Rendszeresen és átláthatóan ellenőrzünk, figyelünk és védünk.",
+    "story_strong": "Hogy vállalkozását ne érjék meglepetések, hanem biztonságban legyen.",
+    "services_kicker": "Szolgáltatások",
+    "services_h2": "IT-biztonsági szolgáltatásaink",
+    "cards": [
+      {
+        "title": "Tűzfal-kezelés és felügyelet",
+        "text": "Rendszeres ellenőrzések támadások észlelésére és elhárítására – hogy a próbálkozások időben kiderüljenek."
+      },
+      {
+        "title": "VPN-hozzáférés-vezérlés",
+        "text": "Biztonságos távoli munkavégzés és nyomon követhető hozzáférések – ki és mikor léphet be?"
+      },
+      {
+        "title": "Vírus- és eszközvédelem",
+        "text": "Rendszeres helyi és hálózati ellenőrzések. Minden eszköz felügyelete."
+      },
+      {
+        "title": "Switchek és hozzáférés-védelem",
+        "text": "Portvédelem és modern beléptetés (pl. token vagy kártya) – csak jogosult személyek férhetnek hozzá."
+      },
+      {
+        "title": "Tűzfalak és átjárók",
+        "text": "Routerek, gateway-ek és tűzfalrendszerek spamszűrővel és további védelmi elemekkel."
+      },
+      {
+        "title": "VPN, proxyk és szűrők",
+        "text": "Biztonságos kapcsolatok, webszűrők és elkülönített böngészési környezetek – átláthatóan dokumentálva."
+      },
+      {
+        "title": "Biztonsági oktatások",
+        "text": "Érthetően és gyakorlatiasan – mert az emberi tényező gyakran a legnagyobb támadási felület."
+      },
+      {
+        "title": "Terheléselosztás és üzembiztonság",
+        "text": "Többszörös internetkapcsolat a magas rendelkezésre állásért, ha egy vonal kiesik."
+      }
+    ],
+    "cta_h2": "Ellenőriztesse most IT-biztonságát",
+    "cta_text": "Kötelezettségmentes. Bizalmas. Érthető. Hogy nyugodtan alhasson.",
+    "cta_call": "Hívás",
+    "cta_contact": "Kapcsolat"
+  },
+  "administration": {
+    "title": "IT-üzemeltetés | Penguin Power Communication",
+    "meta_desc": "IT-üzemeltetés a Penguin Power Communicationtől: rendszerfelügyelet, karbantartás, frissítések, mentések, hálózat és licencek Kelet-Ausztriában.",
+    "kicker": "IT-üzemeltetés",
+    "h1": "IT-üzemeltetés",
+    "lead": "Stabilitás, biztonság és hatékonyság – hogy Ön a fő tevékenységére összpontosíthasson.",
+    "illu_alt": "Illusztráció: szerver fogaskerékkel és felügyeleti görbével",
+    "quote": "Egy fontos projekt közepén tart – és hirtelen leáll a rendszer.",
+    "story_p1": "Olyan kiesés, amelyre senkinek sincs szüksége. A mai üzleti világban a működő informatika létfontosságú. Üzemeltetésünk gondoskodik róla, hogy rendszerei ne csak fussanak, hanem előrelátóan felügyelve legyenek.",
+    "story_strong": "Nem kioktatunk, hanem kísérjük Önt. Gondoskodunk a rendszerről, mielőtt gond adódna.",
+    "services_kicker": "Szolgáltatások",
+    "services_h2": "Rendszergazdai IT-szolgáltatásaink",
+    "cards": [
+      {
+        "title": "Rendszerfelügyelet",
+        "text": "Problémák és hibák korai felismerése – gyakran már akkor intézkedünk, mielőtt Ön észrevenné."
+      },
+      {
+        "title": "Karbantartás és frissítések",
+        "text": "Mindig naprakészen a biztonság és teljesítmény terén."
+      },
+      {
+        "title": "Hálózat- és jogosultságkezelés",
+        "text": "Átlátható felhasználókezelés és az érzékeny adatok védelme."
+      },
+      {
+        "title": "Erőforrás-gazdálkodás",
+        "text": "Optimális tárhely és terhelés – felesleges szűk keresztmetszetek nélkül."
+      },
+      {
+        "title": "Hőmérséklet-ellenőrzés",
+        "text": "Védelem a túlmelegedés okozta hardverkárok ellen szervertermekben és szekrényekben."
+      },
+      {
+        "title": "Sávszélesség-figyelés",
+        "text": "Hogy az internet ne lassítsa a munkát – a torlódások korai felismerése."
+      },
+      {
+        "title": "Biztonsági koncepciók és mentések",
+        "text": "Védelem adatvesztés, támadások és leállás ellen – valóban működő mentések."
+      },
+      {
+        "title": "Szoftverkezelés és licencek",
+        "text": "Rend és átláthatóság a használt programok és licencek terén."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Nincsenek váratlan leállások",
+        "text": "Megelőző karbantartás állandó tűzoltás helyett."
+      },
+      {
+        "title": "Nincsenek rejtett költségek",
+        "text": "Átlátható egyeztetés – tudja, miért fizet."
+      },
+      {
+        "title": "Nincs elvesztegetett idő",
+        "text": "Egy kapcsolattartó, rövid utak, gyors tájékozódás."
+      }
+    ],
+    "note": "Testreszabott IT-üzemeltetés – merev csomagok nélkül. Átláthatóan és korrekten.",
+    "cta_h2": "Kérjen kötelezettségmentes tanácsadást",
+    "cta_text": "Azoknak a cégeknek, amelyek többet várnak el egy „valahogy futó IT”-nál.",
+    "cta_call": "Hívás",
+    "cta_contact": "Kapcsolat"
+  },
+  "references": {
+    "title": "Referenciák | Penguin Power Communication",
+    "meta_desc": "A Penguin Power Communication referenciái: hosszú távú ügyfélkapcsolatok ausztriai vállalatokkal és szervezetekkel.",
+    "kicker": "Referenciák",
+    "h1": "Referenciák",
+    "lead": "Hosszú távú ügyfélkapcsolatok – bizalom az eredmények révén.",
+    "illu_alt": "Illusztráció: összekapcsolt házak dombos tájon",
+    "note": "Számos további vállalkozás és magánügyfél a térségben – gyakran évtizedek óta.",
+    "cta_h2": "Szeretne Ön is e lista része lenni?",
+    "cta_text": "Hívjon minket – kötelezettség nélkül megbeszéljük, miben segíthetünk.",
+    "cta_contact": "Kapcsolat"
+  },
+  "partner": {
+    "title": "Partnerek | Penguin Power Communication",
+    "meta_desc": "A Penguin Power Communication partnerei: Malama IT – kiegészítő IT-szolgáltatások világos egyeztetéssel és egy kapcsolattartóval.",
+    "kicker": "Partnerek",
+    "h1": "Partnerek",
+    "lead": "Együttműködés válogatott technológiai és szolgáltató partnerekkel – hogy erős hálózatból profitálhasson.",
+    "illu_alt": "Ilustráció: két összekapcsolt láncszem",
+    "malama_kicker": "Partner",
+    "malama_text": "Partnerünk kiegészítő IT-szolgáltatásokhoz. Közösen fedjük le a mindennapokon túlmutató igényeket – átlátható egyeztetéssel és egyetlen kapcsolattartóval az Ön számára.",
+    "malama_cta": "Látogassa meg a malama.at oldalt",
+    "cta_h2": "Érdekli egy partnerség?",
+    "cta_text": "Keressen minket bizalommal telefonon vagy e-mailben.",
+    "cta_call": "Hívás",
+    "cta_contact": "Kapcsolat"
+  },
+  "contact": {
+    "title": "Kapcsolat | Penguin Power Communication",
+    "meta_desc": "Kapcsolat a Penguin Power Communicationnel – botvédelemmel ellátott űrlap, telefon vagy e-mail. Ing. Wolfgang Preier, Kelet-Ausztria.",
+    "kicker": "Kapcsolat",
+    "h1_classic": "Kapcsolat",
+    "h1_warm": "Beszéljünk róla.",
+    "lead": "Kérjen visszahívást az űrlapon – vagy hívjon, illetve írjon közvetlenül e-mailt.",
+    "illu_alt": "Illusztráció: levél, telefon és szövegbuborék",
+    "form_h2": "Üzenet küldése",
+    "form_intro": "Írja meg röviden, miben segíthetünk – személyesen jelentkezünk.",
+    "label_name": "Név *",
+    "label_email": "E-mail *",
+    "label_phone": "Telefon (opcionális)",
+    "label_topic": "Téma",
+    "topic_callback": "Visszahívás",
+    "topic_security": "Biztonság",
+    "topic_administration": "Rendszergazda",
+    "topic_other": "Egyéb",
+    "label_message": "Üzenet *",
+    "privacy_before_link": "Elolvastam az ",
+    "privacy_link_text": "adatvédelmi tájékoztatót",
+    "privacy_after_link": " és hozzájárulok adataim kezeléséhez megkeresésem feldolgozása céljából. *",
+    "altcha_label": "Nem vagyok robot",
+    "altcha_verifying": "Ellenőrzés…",
+    "altcha_verified": "Ellenőrizve",
+    "altcha_error": "Ellenőrzés sikertelen – ellenőrizze az API-t",
+    "submit_btn": "Üzenet küldése",
+    "privacy_note": "Saját üzemeltetésű botvédelem (ALTCHA) – nyomkövető sütik nélkül.",
+    "aside_aria": "Közvetlen kapcsolat",
+    "card_phone": "Telefon",
+    "card_email": "E-mail",
+    "card_location": "Helyszín",
+    "card_person": "Kapcsolattartó",
+    "js": {
+      "privacy_unchecked": "Kérjük, fogadja el az adatvédelmi tájékoztatót.",
+      "altcha_incomplete": "Kérjük, végezze el a botellenőrzést (pipálja ki és várja meg az „Ellenőrizve” jelzést).",
+      "sending": "Küldés …",
+      "sent_ok": "Köszönjük! Üzenete megérkezett. Személyesen keressük Önt.",
+      "network_error": "Hálózati hiba. Ellenőrizze kapcsolatát vagy hívjon minket.",
+      "send_failed_generic": "A küldés nem sikerült. Próbálja újra később.",
+      "err_captcha_failed": "A botellenőrzés sikertelen. Töltse újra az oldalt és próbálja meg ismét.",
+      "err_rate_limited": "Túl sok próbálkozás. Kérjük, várjon egy kicsit.",
+      "err_too_fast": "Kérjük, kicsit lassabban küldje el az űrlapot.",
+      "err_form_expired": "Az űrlap lejárt. Töltse újra az oldalt.",
+      "err_privacy_required": "Adatvédelmi hozzájárulás szükséges.",
+      "err_send_failed": "A küldés átmenetileg nem elérhető. Kérjük, hívjon vagy írjon e-mailt.",
+      "err_invalid_email": "Adjon meg érvényes e-mail-címet.",
+      "err_invalid_message": "Kérjük, írjon üzenetet.",
+      "err_invalid_name": "Kérjük, adja meg a nevét.",
+      "err_forbidden": "Erről az originről a kérés nem engedélyezett (allowed_origins).",
+      "help_http_prefix": "Botellenőrzés: a challenge API HTTP ",
+      "help_http_suffix": " kóddal válaszolt. Ellenőrizze a ppc-contact és /api/ irányítást.",
+      "help_not_json": "Botellenőrzés: a /api/altcha/challenge nem JSON-t ad vissza.",
+      "help_incomplete_json": "Botellenőrzés: hiányos challenge JSON.",
+      "help_unreachable": "Botellenőrzés: a /api/altcha/challenge nem érhető el."
+    }
+  },
+  "imprint": {
+    "title": "Impresszum és Adatvédelem | Penguin Power Communication",
+    "meta_desc": "A Penguin Power Communication (Ing. Wolfgang Preier, Pilgersdorf) impresszuma és adatvédelmi tájékoztatója.",
+    "kicker": "Jogi információk",
+    "h1": "Impresszum és Adatvédelem",
+    "imprint_h2": "Impresszum",
+    "owner_label": "Tulajdonos:",
+    "country": "Ausztria",
+    "phone_label": "Telefon:",
+    "email_label": "E-mail:",
+    "website_label": "Weboldal:",
+    "vat_line": "Közösségi adószám (UID): ATU44653709",
+    "business_line": "Tevékenységi kör: IT-szolgáltatások nyújtása és számítástechnikai tartozékok kereskedelme",
+    "chamber_line": "A Burgenlandi Gazdasági Kamara tagja (Wirtschaftskammer Burgenland)",
+    "authority_line": "Illetékes hatóság: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Alkalmazandó jogszabályok: Osztrák iparűzési törvény / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Online vitarendezés: Az Európai Bizottság online vitarendezési platformot (ODR) biztosít: ",
+    "odr_after": ". Nem vagyunk kötelesek és nem kívánunk fogyasztói békéltető testület előtti eljárásban részt venni.",
+    "privacy_h2": "Adatvédelem",
+    "controller_intro": "Az adatkezelésért felelős ezen a weboldalon:",
+    "contact_data_p": "Személyes adatokat akkor kezelünk, amikor telefonon, e-mailben vagy a kapcsolatfelvételi űrlapon keresztül megkeres minket.",
+    "form_h3": "Kapcsolatfelvételi űrlap",
+    "form_p": "Az űrlapon nevet, e-mail-címet, opcionálisan telefonszámot, témát és üzenetet, valamint technikai védelmi adatokat (pl. időbélyeg, botellenőrzés) gyűjtünk. Az ellenőrzés saját üzemeltetésű ALTCHA (proof-of-work) megoldással működik, nyomkövető sütik és külső captcha-szolgáltatók bevonása nélkül. Az üzenetet saját mail-csatlakozónk (M-Con) továbbítja, ahol rövid ideig tárolható a kézbesítés és nyomon követhetőség érdekében.",
+    "purpose_h3": "Célok és jogalapok",
+    "purpose_items": [
+      "Megkeresések feldolgozása és szerződés-előkészítés (GDPR 6. cikk (1) b) pont)",
+      "Hozzájárulás az űrlap adatainak kezeléséhez (GDPR 6. cikk (1) a) pont) – visszavonható",
+      "A weboldal működtetése és biztonsága (szervernaplók, visszaélés elleni védelem) jogos érdek alapján (GDPR 6. cikk (1) f) pont)"
+    ],
+    "hosting_h3": "Tárhely és naplófájlok",
+    "hosting_p": "A weboldal megnyitásakor technikailag szükséges kapcsolati adatok (IP-cím, időpont, lekért oldal, böngészőtípus) kerülhetnek a szervernaplókba a stabilitás és biztonság érdekében, amelyek rövid időn belül törlődnek vagy anonimizálódnak.",
+    "fonts_h3": "Betűtípusok",
+    "fonts_p": "A betűtípusok a Bunny Fonts (bunny.net) szolgáltatáson keresztül töltődnek be, ami továbbíthatja IP-címét a szolgáltatónak. A böngészőben letilthatja a webes betűtípusokat, ekkor rendszerbetűtípus jelenik meg.",
+    "cookies_h3": "Sütik és követés",
+    "cookies_p_before": "Nem használunk nyomkövető vagy marketing sütiket. A téma- és nyelvbeállítás mentéséhez kizárólag a böngésző helyi tárhelyét (",
+    "cookies_p_after": ") használjuk, hozzánk történő adattovábbítás nélkül.",
+    "retention_h3": "Megőrzési idő",
+    "retention_p": "Az e-mailes és telefonos megkereséseket addig őrizzük meg, amíg a feldolgozáshoz és a jogszabályi megőrzési kötelezettségekhez szükséges.",
+    "rights_h3": "Az Ön jogai",
+    "rights_items": [
+      "Hozzáférés, helyesbítés, törlés és az adatkezelés korlátozása",
+      "Adathordozhatóság",
+      "Tiltakozás a jogos érdeken alapuló adatkezelés ellen"
+    ],
+    "rights_dsb_before": "Panasztétel az Osztrák Adatvédelmi Hatóságnál (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Adatvédelmi kérdéseivel kérjük, forduljon hozzánk a fenti elérhetőségeken."
+  },
+  "notfound": {
+    "title": "Az oldal nem található | Penguin Power Communication",
+    "meta_desc": "Ez az oldal sajnos nem létezik.",
+    "kicker": "404-es hiba",
+    "h1_classic": "404 – Az oldal nem található",
+    "h1_warm": "Az oldal nem található",
+    "text": "A pingvin mindenhol kereste, de ez az oldal nem létezik itt. Térjen vissza a kezdőlapra vagy hívjon minket.",
+    "btn_home": "Vissza a kezdőlapra",
+    "btn_call": "Hívás"
+  }
+}

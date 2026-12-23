@@ -1,0 +1,358 @@
+{
+  "code": "ga",
+  "og_locale": "ga_IE",
+  "native_name": "Gaeilge",
+  "english_name": "Irish",
+  "common": {
+    "skip_to_content": "Léim go dtí an t-ábhar",
+    "nav_aria": "Príomhnascleanúint",
+    "logo_aria": "Penguin Power Communication – Baile",
+    "nav_home": "Baile",
+    "nav_security": "Slándáil",
+    "nav_administration": "Riarachán",
+    "nav_references": "Tagairtí",
+    "nav_partner": "Comhpháirtithe",
+    "nav_contact": "Teagmháil",
+    "call_now_title": "Glaoigh anois",
+    "call_aria_prefix": "Glaoigh:",
+    "theme_dark_aria": "Cumasaigh an mód dorcha",
+    "theme_light_aria": "Cumasaigh an mód geal",
+    "menu_open_aria": "Oscail an roghchlár",
+    "menu_close_aria": "Dún an roghchlár",
+    "lang_switcher_aria": "Roghnaigh teanga",
+    "breadcrumb_aria": "Grabhróga aráin",
+    "footer_tagline_short": "Soláthraí TF · Oirthear na hOstaire",
+    "footer_tagline_long": "Ing. Wolfgang Preier · soláthraí pearsanta seirbhísí TF do riarachán agus slándáil in Oirthear na hOstaire.",
+    "footer_pages": "Leathanaigh",
+    "footer_legal": "Dlíthiúil",
+    "footer_imprint": "Fógra dlíthiúil",
+    "footer_privacy": "Príobháideachas",
+    "jsonld_description": "Soláthraí pearsanta seirbhísí TF in Oirthear na hOstaire – Riarachán agus Slándáil.",
+    "area_served": "Oirthear na hOstaire"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | TF a oibríonn",
+    "title_warm": "Penguin Power Communication – Riarachán & Slándáil TF in Oirthear na hOstaire",
+    "meta_desc": "Soláthraí pearsanta seirbhísí TF in Oirthear na hOstaire: slándáil agus riarachán TF gan bhéarlagair. Ing. Wolfgang Preier – iontaofa le breis agus 20 bliain.",
+    "eyebrow": "Seirbhísí TF · Oirthear na hOstaire",
+    "hero_h1_before": "TF a ",
+    "hero_h1_accent": "oibríonn",
+    "hero_h1_after": " – cúram pearsanta in Oirthear na hOstaire.",
+    "hero_lead": "Slándáil agus riarachán gan bhéarlagair theicniúil. Iontaofa, réamhbhreathnaitheach agus inrochtana – le breis agus 20 bliain.",
+    "btn_call": "Glaoigh",
+    "btn_callback": "Iarr glaoch ar ais",
+    "btn_services": "Féach ar sheirbhísí",
+    "trust_years": "bliain de thaithí",
+    "trust_contact": "teagmhálaí seasta",
+    "trust_costs": "costais fholaithe",
+    "penguin_alt": "Piongain PPC – do chompánach cairdiúil TF",
+    "float1_title": "Cosanta & faoi chúram",
+    "float1_sub": "Slándáil pleanáilte",
+    "float2_title": "Teagmhálaí amháin",
+    "float2_sub": "Freagraí soiléire",
+    "services_kicker": "Seirbhísí",
+    "services_h2": "A bhfuil faoinár gcúram duit",
+    "services_lead": "Dhá réimse soiléire – ionas go rithfidh do TF go réidh agus go bhféadfaidh tú díriú ar do ghnó.",
+    "service_sec_title": "Slándáil",
+    "service_sec_text": "Cosaint ar víris, rochtain neamhúdaraithe agus briseadh seirbhíse – mínithe go soiléir agus á bainistiú go hiontaofa.",
+    "service_admin_title": "Riarachán",
+    "service_admin_text": "Cothabháil, nuashonruithe, cúltacaí agus líonra – gníomhaímid sula mbíonn aon mhoill ann.",
+    "learn_more": "Tuilleadh eolais",
+    "compare_kicker": "An difríocht",
+    "compare_h2": "An difríocht a mhothaíonn tú",
+    "compare_lead": "Níos lú frustrachais, níos mó soiléireachta – mar is ceart do TF a bheith.",
+    "compare_bad_title": "Coitianta go minic",
+    "compare_bad_items": [
+      "Leithscéalta síoraí ó iarracht amháin go dtí an chéad cheann eile",
+      "Téarmaí teicniúla nach dtuigeann aon duine",
+      "Costais bhreise gan choinne"
+    ],
+    "compare_good_title": "Le PPC",
+    "compare_good_items": [
+      "Freagraí díreacha agus teagmhálaí seasta amháin",
+      "Mínithe i ngnáthchaint shoiléir",
+      "Praghsáil thrédhearcach – gan táillí taistil in Oirthear na hOstaire"
+    ],
+    "steps_kicker": "I dtrí chéim",
+    "steps_h2": "Mar a thosaímid le chéile",
+    "steps_lead": "Simplí, gan brú díolacháin – déanann tú cinneadh go suaimhneach.",
+    "steps": [
+      {
+        "title": "Glaoch nó glaoch ar ais",
+        "text": "Déan teagmháil linn – nó glaoimid ar ais ort ag am a oireann duit."
+      },
+      {
+        "title": "Comhrá gairid",
+        "text": "Éistimid, soiléirímid do riachtanais agus taispeánaimid roghanna le buntáistí agus míbhuntáistí."
+      },
+      {
+        "title": "Cúram soiléir",
+        "text": "Cur i bhfeidhm agus cothabháil leanúnach – i gcomhpháirtíocht agus go trédhearcach."
+      }
+    ],
+    "cta_h2": "Cuir glaoch orainn – tá áthas ar an bpiongain cabhrú",
+    "cta_text": "Saor in aisce agus gan cheangal. Taispeánaimid roghanna agus costais – is leatsa an cinneadh.",
+    "cta_contact_btn": "Teagmháil & infhaighteacht"
+  },
+  "security": {
+    "title": "Slándáil TF | Penguin Power Communication",
+    "meta_desc": "Slándáil TF ó Penguin Power Communication: ballaí dóiteáin, VPN, frithvíreas, rialú rochtana agus oiliúint in Oirthear na hOstaire.",
+    "kicker": "Slándáil TF",
+    "h1": "Slándáil TF",
+    "lead": "Mar tá slándáil dhigiteach chomh tábhachtach inniu le heochair an dorais tosaigh.",
+    "illu_alt": "Léaráid: doras le sciath chosanta agus poll eochrach",
+    "quote": "Ní thugann glas maith cosaint ach nuair atá sé faoi ghlas.",
+    "story_p1": "Níl aon difríocht sa domhan digiteach. Ní fhágfá doras ar leathadh – cén fáth a ndéanfá comhréiteach ar shlándáil TF?",
+    "story_p2": "Cinntímid nach sleamhnaíonn aon duine gan fhios trí do dhoirse agus d'fhuinneoga digiteacha. Ballaí dóiteáin, frithvíreas agus rochtain shlán: ní fhágtar aon rud faoin seans. Déanaimid seiceáil, monatóireacht agus cosaint go rialta.",
+    "story_strong": "Ionas go mbeidh do ghnó cosanta seachas gafa gan choinne.",
+    "services_kicker": "Seirbhísí",
+    "services_h2": "Ár seirbhísí slándála TF",
+    "cards": [
+      {
+        "title": "Bainistíocht & monatóireacht ballaí dóiteáin",
+        "text": "Seiceálacha rialta chun ionsaithe a bhrath agus a chosc go luath."
+      },
+      {
+        "title": "Rialú rochtana VPN",
+        "text": "Obair chianda shlán agus rochtain inrianaithe – cé a fhaigheann isteach agus cathain?"
+      },
+      {
+        "title": "Frithvíreas & cosaint gléasanna",
+        "text": "Seiceálacha rialta go háitiúil agus ar an líonra. Monatóireacht ar gach gléas."
+      },
+      {
+        "title": "Lasca & cosaint rochtana",
+        "text": "Slándáil port agus rialú rochtana nua-aimseartha (m.sh. comhartha nó cárta) – do dhaoine údaraithe amháin."
+      },
+      {
+        "title": "Ballaí dóiteáin & geataí",
+        "text": "Ródairí, geataí agus córais bhalla dóiteáin lena n-áirítear scagaire turscair."
+      },
+      {
+        "title": "VPN, seachfhreastalaithe & scagairí",
+        "text": "Naisc shlána, scagairí gréasáin agus timpeallachtaí brabhsála scartha – doiciméadaithe go soiléir."
+      },
+      {
+        "title": "Oiliúint slándála",
+        "text": "Soiléir agus praiticiúil – mar is minic an duine féin an pointe iontrála is éasca."
+      },
+      {
+        "title": "Cothromú ualaigh & athléimneacht",
+        "text": "Ilnaisc idirlín ar mhaithe le hard-infhaighteacht má chliseann ar líne amháin."
+      }
+    ],
+    "cta_h2": "Déan athbhreithniú ar do shlándáil TF anois",
+    "cta_text": "Gan cheangal. Faoi rún. Éasca le tuiscint. Chun codladh sámh a bheith agat.",
+    "cta_call": "Glaoigh",
+    "cta_contact": "Teagmháil"
+  },
+  "administration": {
+    "title": "Riarachán TF | Penguin Power Communication",
+    "meta_desc": "Riarachán TF ó Penguin Power Communication: monatóireacht córais, cothabháil, nuashonruithe, cúltacaí, líonra agus ceadúnais in Oirthear na hOstaire.",
+    "kicker": "Riarachán TF",
+    "h1": "Riarachán TF",
+    "lead": "Cobhsaíocht, slándáil agus éifeachtúlacht – ionas gur féidir leat díriú ar do phríomhghnó.",
+    "illu_alt": "Léaráid: freastalaí le giar agus cuar monatóireachta",
+    "quote": "Tá tú i lár tionscadail thábhachtaigh – agus stadann an córas go tobann.",
+    "story_p1": "Briseadh nach dteastaíonn ó éinne. Sa ghnó inniu, tá TF iontaofa ríthábhachtach. Cinntíonn ár riarachán go dtugtar aire réamhghníomhach do do chórais.",
+    "story_strong": "Ní thugaimid léachtaí, ach siúlaimid leat. Tugaimid aire roimh ré sula n-éiríonn fadhbanna.",
+    "services_kicker": "Seirbhísí",
+    "services_h2": "Ár seirbhísí riaracháin TF",
+    "cards": [
+      {
+        "title": "Monatóireacht córais",
+        "text": "Fadhbanna agus cliseadh a aithint go luath – go minic sula dtugann tú faoi deara iad."
+      },
+      {
+        "title": "Cothabháil & nuashonruithe",
+        "text": "I gcónaí cothrom le dáta ó thaobh slándála agus feidhmíochta de."
+      },
+      {
+        "title": "Bainistíocht líonra & rochtana",
+        "text": "Bainistíocht struchtúrtha úsáideoirí agus cosaint sonraí íogaire."
+      },
+      {
+        "title": "Bainistíocht acmhainní",
+        "text": "Stóráil agus úsáid optamach – gan bhaic gan ghá."
+      },
+      {
+        "title": "Rialú teochta",
+        "text": "Cosaint ar dhamáiste crua-earraí ó róthéamh i seomraí agus caibinéid fhreastalaithe."
+      },
+      {
+        "title": "Monatóireacht bandaleithead",
+        "text": "Ionas nach gcuirfidh an t-idirlíon moill ar an obair – plódú a bhrath go luath."
+      },
+      {
+        "title": "Coincheapa slándála & cúltacaí",
+        "text": "Cosaint ar chaillteanas sonraí, ionsaithe agus stad – cúltacaí a oibríonn i ndáiríre."
+      },
+      {
+        "title": "Cúram bogearraí & ceadúnais",
+        "text": "Ord agus soiléireacht ar na cláir agus na ceadúnais go léir."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Gan bhriseadh gan choinne",
+        "text": "Cothabháil réamhghníomhach in ionad tinte a mhúchadh i gcónaí."
+      },
+      {
+        "title": "Gan chostais fholaithe",
+        "text": "Comhordú trédhearcach – bíonn a fhios agat i gcónaí cad atá á íoc agat."
+      },
+      {
+        "title": "Gan am curtha amú",
+        "text": "Teagmhálaí amháin, cosáin ghearra, treoshuíomh tapa."
+      }
+    ],
+    "note": "Riarachán TF saincheaptha – gan phacáistí righne. Trédhearcach agus cothrom.",
+    "cta_h2": "Faigh comhairle gan cheangal anois",
+    "cta_text": "Do ghnólachtaí a bhfuil níos mó uathu ná «TF a ritheann ar éigean».",
+    "cta_call": "Glaoigh",
+    "cta_contact": "Teagmháil"
+  },
+  "references": {
+    "title": "Tagairtí | Penguin Power Communication",
+    "meta_desc": "Tagairtí Penguin Power Communication: caidrimh fhadtéarmacha le cuideachtaí agus eagraíochtaí san Ostair.",
+    "kicker": "Tagairtí",
+    "h1": "Tagairtí",
+    "lead": "Caidrimh fhadtéarmacha le custaiméirí – muinín trí thorthaí.",
+    "illu_alt": "Léaráid: tithe ceangailte i dtírdhreach cnocach",
+    "note": "Go leor cuideachtaí agus custaiméirí príobháideacha eile sa réigiún – go minic le blianta fada.",
+    "cta_h2": "Ar mhaith leat a bheith ar an liosta seo?",
+    "cta_text": "Cuir glaoch orainn – pléifimid gan cheangal conas is féidir linn cabhrú.",
+    "cta_contact": "Teagmháil"
+  },
+  "partner": {
+    "title": "Comhpháirtithe | Penguin Power Communication",
+    "meta_desc": "Comhpháirtithe Penguin Power Communication: Malama IT – seirbhísí TF comhlántacha le comhordú soiléir agus teagmhálaí amháin.",
+    "kicker": "Comhpháirtithe",
+    "h1": "Comhpháirtithe",
+    "lead": "Comhoibriú le comhpháirtithe roghnaithe teicneolaíochta agus seirbhíse – buntáiste líonra láidir.",
+    "illu_alt": "Léaráid: dhá nasc slabhra ceangailte le chéile",
+    "malama_kicker": "Comhpháirtí",
+    "malama_text": "Ár gcomhpháirtí do sheirbhísí TF comhlántacha. Le chéile clúdaímid riachtanais thar an ngnáthlá – le comhordú soiléir agus teagmhálaí amháin duitse.",
+    "malama_cta": "Tabhair cuairt ar malama.at",
+    "cta_h2": "Suim agat i gcomhpháirtíocht?",
+    "cta_text": "Déan teagmháil linn ar an teileafón nó trí ríomhphost.",
+    "cta_call": "Glaoigh",
+    "cta_contact": "Teagmháil"
+  },
+  "contact": {
+    "title": "Teagmháil | Penguin Power Communication",
+    "meta_desc": "Déan teagmháil le Penguin Power Communication – foirm le cosaint bot, teileafón nó ríomhphost. Ing. Wolfgang Preier, Oirthear na hOstaire.",
+    "kicker": "Teagmháil",
+    "h1_classic": "Teagmháil",
+    "h1_warm": "Labhraímis faoi.",
+    "lead": "Iarr glaoch ar ais tríd an bhfoirm – nó glaoigh nó seol ríomhphost go díreach.",
+    "illu_alt": "Léaráid: litir, teileafón agus bolgán cainte",
+    "form_h2": "Seol teachtaireacht",
+    "form_intro": "Inis dúinn go hachomair cad atá i gceist – rachaimid i dteagmháil leat go pearsanta.",
+    "label_name": "Ainm *",
+    "label_email": "Ríomhphost *",
+    "label_phone": "Teileafón (roghnach)",
+    "label_topic": "Ábhar",
+    "topic_callback": "Glaoch ar ais",
+    "topic_security": "Slándáil",
+    "topic_administration": "Riarachán",
+    "topic_other": "Eile",
+    "label_message": "Teachtaireacht *",
+    "privacy_before_link": "Tá an ",
+    "privacy_link_text": "fógra príobháideachais",
+    "privacy_after_link": " léite agam agus toilím le próiseáil mo shonraí chun m'fhiosrúchán a láimhseáil. *",
+    "altcha_label": "Ní róbat mé",
+    "altcha_verifying": "Ag fíorú…",
+    "altcha_verified": "Fíoraithe",
+    "altcha_error": "Theip ar fhíorú – seiceáil API",
+    "submit_btn": "Seol teachtaireacht",
+    "privacy_note": "Cosaint bot féin-óstáilte (ALTCHA) – gan fhianáin rianaithe.",
+    "aside_aria": "Teagmháil dhíreach",
+    "card_phone": "Teileafón",
+    "card_email": "Ríomhphost",
+    "card_location": "Suíomh",
+    "card_person": "Duine teagmhála",
+    "js": {
+      "privacy_unchecked": "Glac leis an bhfógra príobháideachais le do thoil.",
+      "altcha_incomplete": "Críochnaigh an seiceáil bot (cuir tic sa bhosca agus fan go «Fíoraithe»).",
+      "sending": "Á sheoladh …",
+      "sent_ok": "Go raibh maith agat! Fuarthas do theachtaireacht. Rachaimid i dteagmháil go pearsanta.",
+      "network_error": "Earráid líonra. Seiceáil do nasc nó glaoigh orainn.",
+      "send_failed_generic": "Theip ar sheoladh. Bain triail as arís níos déanaí.",
+      "err_captcha_failed": "Theip ar an seiceáil bot. Athlódáil an leathanach agus bain triail as arís.",
+      "err_rate_limited": "An iomarca iarrachtaí. Fan nóiméad le do thoil.",
+      "err_too_fast": "Seol an fhoirm beagán níos moille le do thoil.",
+      "err_form_expired": "Tá an fhoirm imithe in éag. Athlódáil an leathanach.",
+      "err_privacy_required": "Tá toiliú príobháideachais ag teastáil.",
+      "err_send_failed": "Níl seoladh ar fáil go sealadach. Glaoigh nó seol ríomhphost.",
+      "err_invalid_email": "Cuir isteach seoladh ríomhphoist bailí.",
+      "err_invalid_message": "Cuir isteach teachtaireacht.",
+      "err_invalid_name": "Cuir isteach d'ainm.",
+      "err_forbidden": "Ní cheadaítear iarratas ón mbunús seo (allowed_origins).",
+      "help_http_prefix": "Seiceáil bot: d'fhreagair an API le HTTP ",
+      "help_http_suffix": ". Seiceáil ppc-contact agus ródú /api/.",
+      "help_not_json": "Seiceáil bot: ní thugann /api/altcha/challenge JSON ar ais.",
+      "help_incomplete_json": "Seiceáil bot: JSON dúshláin neamhiomlán.",
+      "help_unreachable": "Seiceáil bot: níl /api/altcha/challenge inrochtana."
+    }
+  },
+  "imprint": {
+    "title": "Fógra dlíthiúil & Príobháideachas | Penguin Power Communication",
+    "meta_desc": "Fógra dlíthiúil agus polasaí príobháideachais Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Dlíthiúil",
+    "h1": "Fógra dlíthiúil & Príobháideachas",
+    "imprint_h2": "Fógra dlíthiúil",
+    "owner_label": "Úinéir:",
+    "country": "An Ostair",
+    "phone_label": "Teileafón:",
+    "email_label": "Ríomhphost:",
+    "website_label": "Suíomh gréasáin:",
+    "vat_line": "Uimhir CBL (UID): ATU44653709",
+    "business_line": "Cuspóir gnó: Soláthar seirbhísí TF agus trádáil i ngabhálais ríomhaireachta",
+    "chamber_line": "Ball de Chomhlachas Eacnamaíoch Burgenland (Wirtschaftskammer Burgenland)",
+    "authority_line": "Údarás ceadúnaithe: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Rialacháin is infheidhme: Acht Trádála na hOstaire / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Réiteach díospóide ar líne: Soláthraíonn an Coimisiún Eorpach ardán ODR: ",
+    "odr_after": ". Níl oibleagáid orainn ná toil againn páirt a ghlacadh i nósanna imeachta eadrána tomhaltóirí.",
+    "privacy_h2": "Polasaí príobháideachais",
+    "controller_intro": "Rialaitheoir sonraí ar an suíomh gréasáin seo:",
+    "contact_data_p": "Próiseáiltear sonraí pearsanta nuair a dhéanann tú teagmháil linn ar an teileafón, trí ríomhphost nó tríd an bhfoirm teagmhála.",
+    "form_h3": "Foirm teagmhála",
+    "form_p": "Tríd an bhfoirm bailímid ainm, ríomhphost, teileafón roghnach, ábhar agus teachtaireacht chomh maith le sonraí cosanta teicniúla (m.sh. stampa ama, seiceáil bot). Úsáideann an seiceáil ALTCHA féin-óstáilte (proof-of-work) gan fhianáin rianaithe ná roinnt le tríú páirtithe. Seachadtar an teachtaireacht trínár nascóir ríomhphoist (M-Con) agus d'fhéadfadh sé a bheith stóráilte go gairid chun seachadadh a chinntiú.",
+    "purpose_h3": "Cuspóirí agus bunúis dhlíthiúla",
+    "purpose_items": [
+      "Do chuid fiosrúchán a láimhseáil agus bearta réamhchonartha (Airt. 6(1)(b) GDPR)",
+      "Toiliú do phróiseáil na foirme (Airt. 6(1)(a) GDPR) – in-aisghairthe",
+      "Oibriú agus slándáil an tsuímh (comhaid loga freastalaí, cosc mí-úsáide) ar bhonn leasa dhlisteanaigh (Airt. 6(1)(f) GDPR)"
+    ],
+    "hosting_h3": "Óstáil agus comhaid loga",
+    "hosting_p": "Nuair a thugtar cuairt ar an suíomh, féadfar sonraí ceangail riachtanacha (seoladh IP, am, leathanach, brabhsálaí) a stóráil i logaí an fhreastalaí ar mhaithe le cobhsaíocht agus slándáil; scriostar nó anaithnidítear iad go luath de ghnáth.",
+    "fonts_h3": "Clónna",
+    "fonts_p": "Lódáiltear clónna trí Bunny Fonts (bunny.net), rud a d'fhéadfadh do sheoladh IP a tharchur chuig an soláthraí. Is féidir clónna gréasáin a dhíchumasú sa bhrabhsálaí chun cló córais a úsáid.",
+    "cookies_h3": "Fianáin & rianú",
+    "cookies_p_before": "Ní shocraítear aon fhianáin rianaithe ná margaíochta. Ní úsáidtear ach stóráil áitiúil do bhrabhsálaí (",
+    "cookies_p_after": ") chun do roghanna téama agus teanga a shábháil – gan aon tarchur chugainn.",
+    "retention_h3": "Tréimhse choinneála",
+    "retention_p": "Coinnímid fiosrúcháin ríomhphoist agus teileafóin fad is gá chun iad a láimhseáil agus oibleagáidí reachtúla a chomhlíonadh.",
+    "rights_h3": "Do chearta",
+    "rights_items": [
+      "Rochtain, ceartú, léirscriosadh agus srianadh próiseála",
+      "Iniomparthacht sonraí",
+      "Agóid in aghaidh próiseála bunaithe ar leas dlisteanach"
+    ],
+    "rights_dsb_before": "Gearán le hÚdarás Cosanta Sonraí na hOstaire (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Má tá ceisteanna agat faoi chosaint sonraí, déan teagmháil linn ag baint úsáide as na sonraí thuas."
+  },
+  "notfound": {
+    "title": "Leathanach gan aimsiú | Penguin Power Communication",
+    "meta_desc": "Faraor, níl an leathanach seo ann.",
+    "kicker": "Earráid 404",
+    "h1_classic": "404 – Leathanach gan aimsiú",
+    "h1_warm": "Leathanach gan aimsiú",
+    "text": "Rinne an piongain cuardach i ngach áit, ach níl an leathanach seo anseo. Fill ar an leathanach baile nó glaoigh orainn.",
+    "btn_home": "Ar ais go dtí an baile",
+    "btn_call": "Glaoigh"
+  }
+}

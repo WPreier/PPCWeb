@@ -1,0 +1,358 @@
+{
+  "code": "pl",
+  "og_locale": "pl_PL",
+  "native_name": "Polski",
+  "english_name": "Polish",
+  "common": {
+    "skip_to_content": "Przejdź do treści",
+    "nav_aria": "Nawigacja główna",
+    "logo_aria": "Penguin Power Communication – Strona główna",
+    "nav_home": "Start",
+    "nav_security": "Bezpieczeństwo",
+    "nav_administration": "Administracja",
+    "nav_references": "Referencje",
+    "nav_partner": "Partnerzy",
+    "nav_contact": "Kontakt",
+    "call_now_title": "Zadzwoń teraz",
+    "call_aria_prefix": "Zadzwoń:",
+    "theme_dark_aria": "Włącz tryb ciemny",
+    "theme_light_aria": "Włącz tryb jasny",
+    "menu_open_aria": "Otwórz menu",
+    "menu_close_aria": "Zamknij menu",
+    "lang_switcher_aria": "Wybierz język",
+    "breadcrumb_aria": "Ścieżka nawigacji",
+    "footer_tagline_short": "Usługi IT · Wschodnia Austria",
+    "footer_tagline_long": "Ing. Wolfgang Preier · osobisty dostawca usług IT w zakresie administracji i bezpieczeństwa we wschodniej Austrii.",
+    "footer_pages": "Strony",
+    "footer_legal": "Informacje prawne",
+    "footer_imprint": "Nota prawna",
+    "footer_privacy": "Prywatność",
+    "jsonld_description": "Osobisty dostawca usług IT we wschodniej Austrii – Administracja i Bezpieczeństwo.",
+    "area_served": "Wschodnia Austria"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT, które działa",
+    "title_warm": "Penguin Power Communication – Administracja i Bezpieczeństwo IT we wschodniej Austrii",
+    "meta_desc": "Osobisty dostawca usług IT we wschodniej Austrii: bezpieczeństwo i administracja bez żargonu. Ing. Wolfgang Preier – niezawodnie od ponad 20 lat.",
+    "eyebrow": "Usługi IT · Wschodnia Austria",
+    "hero_h1_before": "IT, które ",
+    "hero_h1_accent": "działa",
+    "hero_h1_after": " – z osobistą opieką we wschodniej Austrii.",
+    "hero_lead": "Bezpieczeństwo i administracja bez technicznego żargonu. Niezawodnie, zapobiegliwie i na wyciągnięcie ręki – od ponad 20 lat.",
+    "btn_call": "Zadzwoń",
+    "btn_callback": "Poproś o oddzwonienie",
+    "btn_services": "Zobacz usługi",
+    "trust_years": "lat doświadczenia",
+    "trust_contact": "stały opiekun",
+    "trust_costs": "ukrytych kosztów",
+    "penguin_alt": "Pingwin PPC – Twój przyjazny towarzysz IT",
+    "float1_title": "Ochrona i opieka",
+    "float1_sub": "Przemyślane bezpieczeństwo",
+    "float2_title": "Jeden opiekun",
+    "float2_sub": "Jasne odpowiedzi",
+    "services_kicker": "Usługi",
+    "services_h2": "Czym się dla Ciebie zajmujemy",
+    "services_lead": "Dwa jasne obszary – aby Twoje IT działało sprawnie, a Ty mógł skupić się na firmie.",
+    "service_sec_title": "Bezpieczeństwo",
+    "service_sec_text": "Ochrona przed wirusami, nieuprawnionym dostępem i awariami – wyjaśniona zrozumiale i prowadzona niezawodnie.",
+    "service_admin_title": "Administracja",
+    "service_admin_text": "Konserwacja, aktualizacje, kopie zapasowe i sieć – reagujemy, zanim cokolwiek się zatnie.",
+    "learn_more": "Dowiedz się więcej",
+    "compare_kicker": "Różnica",
+    "compare_h2": "Różnica, którą odczujesz",
+    "compare_lead": "Mniej frustracji, więcej jasności – tak powinno działać IT.",
+    "compare_bad_title": "Często spotykane",
+    "compare_bad_items": [
+      "Zbywanie obietnicami od jednej próby do kolejnej",
+      "Żargon techniczny, którego nikt nie rozumie",
+      "Nieoczekiwane dodatkowe koszty"
+    ],
+    "compare_good_title": "W PPC",
+    "compare_good_items": [
+      "Konkretne odpowiedzi i jeden stały opiekun",
+      "Wyjaśnienia w codziennym języku",
+      "Przejrzyste ceny – bez opłat za dojazd we wschodniej Austrii"
+    ],
+    "steps_kicker": "W trzech krokach",
+    "steps_h2": "Tak zaczynamy współpracę",
+    "steps_lead": "Prosto i bez presji sprzedażowej – decydujesz w spokoju.",
+    "steps": [
+      {
+        "title": "Telefon lub oddzwonienie",
+        "text": "Kontaktujesz się z nami – lub oddzwaniamy w dogodnym dla Ciebie terminie."
+      },
+      {
+        "title": "Krótka rozmowa",
+        "text": "Słuchamy, ustalamy potrzeby i przedstawiamy opcje wraz z zaletami i wadami."
+      },
+      {
+        "title": "Przejrzysta opieka",
+        "text": "Wdrożenie i bieżąca opieka – po partnersku i w pełni przejrzyście."
+      }
+    ],
+    "cta_h2": "Po prostu zadzwoń – pingwin chętnie pomoże",
+    "cta_text": "Bezpłatnie i bez zobowiązań. Pokażemy możliwości i koszty – decyzja należy do Ciebie.",
+    "cta_contact_btn": "Kontakt i dostępność"
+  },
+  "security": {
+    "title": "Bezpieczeństwo IT | Penguin Power Communication",
+    "meta_desc": "Bezpieczeństwo IT od Penguin Power Communication: zapory sieciowe, VPN, antywirus, kontrola dostępu i szkolenia we wschodniej Austrii.",
+    "kicker": "Bezpieczeństwo IT",
+    "h1": "Bezpieczeństwo IT",
+    "lead": "Ponieważ bezpieczeństwo cyfrowe jest dziś tak samo ważne jak klucz do drzwi wejściowych.",
+    "illu_alt": "Ilustracja: drzwi z tarczą ochronną i dziurką od klucza",
+    "quote": "Dobry zamek chroni tylko wtedy, gdy jest zamknięty.",
+    "story_p1": "W świecie cyfrowym jest tak samo. Nie zostawiłbyś otwartych drzwi – dlaczego więc iść na kompromisy w kwestii bezpieczeństwa IT?",
+    "story_p2": "Dbamy o to, by nikt nie prześlizgnął się niezauważony przez Twoje cyfrowe drzwi i okna. Zapory, ochrona antywirusowa i bezpieczny dostęp – nic nie jest dziełem przypadku. Regularnie kontrolujemy, monitorujemy i zabezpieczamy.",
+    "story_strong": "Aby Twoja firma nie była zaskoczona, lecz skutecznie chroniona.",
+    "services_kicker": "Usługi",
+    "services_h2": "Nasze usługi w zakresie bezpieczeństwa IT",
+    "cards": [
+      {
+        "title": "Zarządzanie i monitoring zapór",
+        "text": "Regularne kontrole wykrywania i odpierania ataków – by próby włamania wychwytywać wcześnie."
+      },
+      {
+        "title": "Kontrola dostępu VPN",
+        "text": "Bezpieczna praca zdalna i przejrzysty dostęp – kto i kiedy może wejść?"
+      },
+      {
+        "title": "Ochrona antywirusowa i urządzeń",
+        "text": "Regularne kontrole lokalne i w sieci. Monitoring wszystkich urządzeń."
+      },
+      {
+        "title": "Przełączniki i kontrola dostępu",
+        "text": "Zabezpieczenie portów i nowoczesna kontrola dostępu (np. token lub karta) – tylko dla uprawnionych osób."
+      },
+      {
+        "title": "Zapory i bramy sieciowe",
+        "text": "Routery, bramy i systemy firewall wraz z filtrem antyspamowym i dodatkowymi zabezpieczeniami."
+      },
+      {
+        "title": "VPN, proxy i filtry",
+        "text": "Bezpieczne połączenia, filtry treści i odseparowane środowiska przeglądania – jasno udokumentowane."
+      },
+      {
+        "title": "Szkolenia z bezpieczeństwa",
+        "text": "Zrozumiałe i praktyczne – ponieważ człowiek często stanowi najsłabsze ogniwo."
+      },
+      {
+        "title": "Równoważenie obciążenia i niezawodność",
+        "text": "Wielokrotne łącza internetowe dla wysokiej dostępności w razie awarii jednego łącza."
+      }
+    ],
+    "cta_h2": "Sprawdź teraz swoje bezpieczeństwo IT",
+    "cta_text": "Bez zobowiązań. Poufnie. Zrozumiale. Abyś mógł spać spokojnie.",
+    "cta_call": "Zadzwoń",
+    "cta_contact": "Kontakt"
+  },
+  "administration": {
+    "title": "Administracja IT | Penguin Power Communication",
+    "meta_desc": "Administracja IT od Penguin Power Communication: monitoring systemów, konserwacja, aktualizacje, kopie zapasowe, sieć i licencje we wschodniej Austrii.",
+    "kicker": "Administracja IT",
+    "h1": "Administracja IT",
+    "lead": "Stabilność, bezpieczeństwo i wydajność – abyś mógł skupić się na głównym biznesie.",
+    "illu_alt": "Ilustracja: serwer z kołem zębatym i wykresem monitoringu",
+    "quote": "Jesteś w środku ważnego projektu – i nagle system odmawia posłuszeństwa.",
+    "story_p1": "Awaria, której nikt nie potrzebuje. W dzisiejszym biznesie sprawne IT ma kluczowe znaczenie. Nasza administracja dba o to, aby Twoje systemy nie tylko działały, lecz były proaktywnie nadzorowane.",
+    "story_strong": "Nie pouczamy, lecz towarzyszymy. Działamy, zanim pojawią się problemy.",
+    "services_kicker": "Usługi",
+    "services_h2": "Nasze usługi administracji IT",
+    "cards": [
+      {
+        "title": "Monitoring systemów",
+        "text": "Wczesne wykrywanie usterek i awarii – często reagujemy, zanim cokolwiek zauważysz."
+      },
+      {
+        "title": "Konserwacja i aktualizacje",
+        "text": "Zawsze na bieżąco pod względem bezpieczeństwa i wydajności."
+      },
+      {
+        "title": "Zarządzanie siecią i dostępami",
+        "text": "Uporządkowane zarządzanie użytkownikami i ochrona wrażliwych danych."
+      },
+      {
+        "title": "Zarządzanie zasobami",
+        "text": "Optymalne wykorzystanie przestrzeni dyskowej i mocy – bez zbędnych wąskich gardeł."
+      },
+      {
+        "title": "Kontrola temperatury",
+        "text": "Ochrona sprzętu przed przegrzaniem w serwerowniach i szafach rack."
+      },
+      {
+        "title": "Monitoring przepustowości",
+        "text": "Aby Internet nie spowalniał pracy – wczesne wykrywanie przeciążeń."
+      },
+      {
+        "title": "Koncepcje bezpieczeństwa i kopie zapasowe",
+        "text": "Ochrona przed utratą danych, atakami i przestojem – kopie zapasowe, które naprawdę działają."
+      },
+      {
+        "title": "Oprogramowanie i licencje",
+        "text": "Porządek i przejrzystość w używanych programach i licencjach."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Bez nieoczekiwanych awarii",
+        "text": "Zapobiegawcza konserwacja zamiast ciągłego gaszenia pożarów."
+      },
+      {
+        "title": "Bez ukrytych kosztów",
+        "text": "Przejrzyste ustalenia – zawsze wiesz, za co płacisz."
+      },
+      {
+        "title": "Bez straty czasu",
+        "text": "Jeden opiekun, krótkie ścieżki, szybka orientacja."
+      }
+    ],
+    "note": "Administracja IT szyta na miarę – bez sztywnych ryczałtów. Przejrzyście i uczciwie.",
+    "cta_h2": "Umów niezobowiązującą konsultację",
+    "cta_text": "Dla firm, które oczekują więcej niż tylko „jakoś działającego IT”.",
+    "cta_call": "Zadzwoń",
+    "cta_contact": "Kontakt"
+  },
+  "references": {
+    "title": "Referencje | Penguin Power Communication",
+    "meta_desc": "Referencje Penguin Power Communication: wieloletnie relacje z firmami i organizacjami w Austrii.",
+    "kicker": "Referencje",
+    "h1": "Referencje",
+    "lead": "Wieloletnie relacje z klientami – zaufanie potwierdzone rezultatami.",
+    "illu_alt": "Ilustracja: połączone domy na pagórkowatym krajobrazie",
+    "note": "Wiele innych firm i klientów indywidualnych z regionu – często od dziesięcioleci.",
+    "cta_h2": "Chcesz dołączyć do tej listy?",
+    "cta_text": "Zadzwoń – porozmawiamy niezobowiązująco, jak możemy pomóc.",
+    "cta_contact": "Kontakt"
+  },
+  "partner": {
+    "title": "Partnerzy | Penguin Power Communication",
+    "meta_desc": "Partnerzy Penguin Power Communication: Malama IT – uzupełniające usługi IT z jasną koordynacją i jednym opiekunem.",
+    "kicker": "Partnerzy",
+    "h1": "Partnerzy",
+    "lead": "Współpraca z wybranymi partnerami technologicznymi i usługowymi – korzyść z silnej sieci.",
+    "illu_alt": "Ilustracja: dwa połączone ogniwa łańcucha",
+    "malama_kicker": "Partner",
+    "malama_text": "Nasz partner w zakresie uzupełniających usług IT. Wspólnie realizujemy potrzeby wykraczające poza codzienność – z jasną koordynacją i jednym opiekunem dla Ciebie.",
+    "malama_cta": "Odwiedź malama.at",
+    "cta_h2": "Zainteresowany współpracą partnerską?",
+    "cta_text": "Zapraszamy do kontaktu telefonicznego lub mailowego.",
+    "cta_call": "Zadzwoń",
+    "cta_contact": "Kontakt"
+  },
+  "contact": {
+    "title": "Kontakt | Penguin Power Communication",
+    "meta_desc": "Kontakt z Penguin Power Communication – formularz z ochroną przed botami, telefon lub e-mail. Ing. Wolfgang Preier, wschodnia Austria.",
+    "kicker": "Kontakt",
+    "h1_classic": "Kontakt",
+    "h1_warm": "Porozmawiajmy.",
+    "lead": "Poproś o oddzwonienie przez formularz – albo zadzwoń lub napisz bezpośrednio.",
+    "illu_alt": "Ilustracja: list, telefon i dymek rozmowy",
+    "form_h2": "Wyślij wiadomość",
+    "form_intro": "Napisz krótko, w czym możemy pomóc – odezwiemy się osobiście.",
+    "label_name": "Imię i nazwisko *",
+    "label_email": "E-mail *",
+    "label_phone": "Telefon (opcjonalnie)",
+    "label_topic": "Temat",
+    "topic_callback": "Oddzwonienie",
+    "topic_security": "Bezpieczeństwo",
+    "topic_administration": "Administracja",
+    "topic_other": "Inne",
+    "label_message": "Wiadomość *",
+    "privacy_before_link": "Zapoznałem(-am) się z ",
+    "privacy_link_text": "informacją o ochronie danych",
+    "privacy_after_link": " i wyrażam zgodę na przetwarzanie danych w celu obsługi zapytania. *",
+    "altcha_label": "Nie jestem botem",
+    "altcha_verifying": "Sprawdzanie…",
+    "altcha_verified": "Zweryfikowano",
+    "altcha_error": "Weryfikacja nie powiodła się – sprawdź API",
+    "submit_btn": "Wyślij wiadomość",
+    "privacy_note": "Własna ochrona przed botami (ALTCHA) – bez plików cookie śledzących.",
+    "aside_aria": "Kontakt bezpośredni",
+    "card_phone": "Telefon",
+    "card_email": "E-mail",
+    "card_location": "Lokalizacja",
+    "card_person": "Osoba kontaktowa",
+    "js": {
+      "privacy_unchecked": "Zaakceptuj informację o ochronie danych.",
+      "altcha_incomplete": "Ukończ weryfikację antybotową (zaznacz pole i poczekaj na „Zweryfikowano”).",
+      "sending": "Wysyłanie …",
+      "sent_ok": "Dziękujemy! Twoja wiadomość dotarła. Odezwiemy się osobiście.",
+      "network_error": "Błąd sieci. Sprawdź połączenie lub zadzwoń.",
+      "send_failed_generic": "Wysyłanie nie powiodło się. Spróbuj ponownie później.",
+      "err_captcha_failed": "Weryfikacja antybotowa nie powiodła się. Odśwież stronę i spróbuj ponownie.",
+      "err_rate_limited": "Zbyt wiele prób. Odczekaj chwilę.",
+      "err_too_fast": "Proszę wysłać formularz nieco wolniej.",
+      "err_form_expired": "Formularz wygasł. Odśwież stronę.",
+      "err_privacy_required": "Wymagana jest zgoda na przetwarzanie danych.",
+      "err_send_failed": "Wysyłka tymczasowo niedostępna. Zadzwoń lub napisz e-mail.",
+      "err_invalid_email": "Podaj prawidłowy adres e-mail.",
+      "err_invalid_message": "Wpisz treść wiadomości.",
+      "err_invalid_name": "Podaj swoje imię i nazwisko.",
+      "err_forbidden": "Żądanie z tego źródła jest niedozwolone (allowed_origins).",
+      "help_http_prefix": "Weryfikacja antybotowa: API zwróciło kod HTTP ",
+      "help_http_suffix": ". Sprawdź ppc-contact oraz routing /api/.",
+      "help_not_json": "Weryfikacja antybotowa: /api/altcha/challenge nie zwraca JSON.",
+      "help_incomplete_json": "Weryfikacja antybotowa: niepełny JSON wyzwania.",
+      "help_unreachable": "Weryfikacja antybotowa: brak dostępu do /api/altcha/challenge."
+    }
+  },
+  "imprint": {
+    "title": "Nota prawna i Prywatność | Penguin Power Communication",
+    "meta_desc": "Nota prawna i polityka prywatności Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Informacje prawne",
+    "h1": "Nota prawna i Prywatność",
+    "imprint_h2": "Nota prawna",
+    "owner_label": "Właściciel:",
+    "country": "Austria",
+    "phone_label": "Telefon:",
+    "email_label": "E-mail:",
+    "website_label": "Strona www:",
+    "vat_line": "NIP UE (UID): ATU44653709",
+    "business_line": "Przedmiot działalności: Świadczenie usług IT oraz handel akcesoriami komputerowymi",
+    "chamber_line": "Członek Izby Gospodarczej Burgenlandu (Wirtschaftskammer Burgenland)",
+    "authority_line": "Organ właściwy: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Obowiązujące przepisy: Austriackie prawo gospodarcze / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Internetowe rozstrzyganie sporów: Komisja Europejska udostępnia platformę ODR: ",
+    "odr_after": ". Nie jesteśmy zobowiązani ani gotowi do udziału w postępowaniu przed konsumenckim sądem polubownym.",
+    "privacy_h2": "Ochrona danych",
+    "controller_intro": "Administrator danych przetwarzanych na tej stronie:",
+    "contact_data_p": "Dane osobowe są przetwarzane, gdy kontaktujesz się z nami telefonicznie, mailowo lub przez formularz kontaktowy.",
+    "form_h3": "Formularz kontaktowy",
+    "form_p": "Za pośrednictwem formularza zbieramy imię i nazwisko, e-mail, opcjonalnie telefon, temat i wiadomość oraz techniczne dane ochronne (np. znacznik czasu, test antybotowy). Weryfikacja korzysta z samodzielnie hostowanego ALTCHA (proof-of-work) bez plików cookie śledzących i bez przekazywania danych podmiotom trzecim. Wiadomość jest dostarczana przez nasz konektor pocztowy (M-Con) i może być tam krótko przechowywana w celu dostarczenia i weryfikacji.",
+    "purpose_h3": "Cele i podstawy prawne",
+    "purpose_items": [
+      "Obsługa zapytań i działania przed zawarciem umowy (art. 6 ust. 1 lit. b RODO)",
+      "Zgoda na przetwarzanie danych z formularza (art. 6 ust. 1 lit. a RODO) – możliwa do odwołania",
+      "Działanie i bezpieczeństwo strony (logi serwera, ochrona przed nadużyciami) na podstawie prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO)"
+    ],
+    "hosting_h3": "Hosting i logi serwera",
+    "hosting_p": "Podczas odwiedzania strony technicznie niezbędne dane połączenia (adres IP, czas, żądana strona, przeglądarka) mogą być zapisywane w logach serwera dla stabilności i bezpieczeństwa, a następnie szybko usuwane lub anonimizowane.",
+    "fonts_h3": "Czcionki",
+    "fonts_p": "Czcionki są ładowane przez Bunny Fonts (bunny.net), co może wiązać się z przekazaniem adresu IP dostawcy. Możesz wyłączyć czcionki sieciowe w przeglądarce, aby używać czcionek systemowych.",
+    "cookies_h3": "Pliki cookie i śledzenie",
+    "cookies_p_before": "Nie stosujemy plików cookie śledzących ani marketingowych. Do zapisania ustawień motywu i języka używana jest wyłącznie lokalna pamięć przeglądarki (",
+    "cookies_p_after": ") – bez przesyłania danych do nas.",
+    "retention_h3": "Okres przechowywania",
+    "retention_p": "Zapytania mailowe i telefoniczne przechowujemy tak długo, jak wymaga tego ich obsługa oraz ustawowe obowiązki archiwizacji.",
+    "rights_h3": "Twoje prawa",
+    "rights_items": [
+      "Dostęp, sprostowanie, usunięcie i ograniczenie przetwarzania",
+      "Przenoszenie danych",
+      "Sprzeciw wobec przetwarzania opartego na uzasadnionym interesie"
+    ],
+    "rights_dsb_before": "Skarga do Austriackiego Organu Ochrony Danych (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "W razie pytań dotyczących ochrony danych prosimy o kontakt pod powyższymi danymi."
+  },
+  "notfound": {
+    "title": "Nie znaleziono strony | Penguin Power Communication",
+    "meta_desc": "Niestety ta strona nie istnieje.",
+    "kicker": "Błąd 404",
+    "h1_classic": "404 – Nie znaleziono strony",
+    "h1_warm": "Nie znaleziono strony",
+    "text": "Pingwin szukał wszędzie, ale tej strony tu nie ma. Wróć na stronę główną lub po prostu zadzwoń.",
+    "btn_home": "Na stronę główną",
+    "btn_call": "Zadzwoń"
+  }
+}

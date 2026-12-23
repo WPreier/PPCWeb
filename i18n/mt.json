@@ -1,0 +1,358 @@
+{
+  "code": "mt",
+  "og_locale": "mt_MT",
+  "native_name": "Malti",
+  "english_name": "Maltese",
+  "common": {
+    "skip_to_content": "Aqbeż għall-kontenut",
+    "nav_aria": "Navigazzjoni prinċipali",
+    "logo_aria": "Penguin Power Communication – Paġna ewlenija",
+    "nav_home": "Bidu",
+    "nav_security": "Sigurtà",
+    "nav_administration": "Amministrazzjoni",
+    "nav_references": "Referenzi",
+    "nav_partner": "Imsieħba",
+    "nav_contact": "Kuntatt",
+    "call_now_title": "Ċempel issa",
+    "call_aria_prefix": "Ċempel:",
+    "theme_dark_aria": "Attiva l-modalità skura",
+    "theme_light_aria": "Attiva l-modalità ċara",
+    "menu_open_aria": "Iftaħ il-menu",
+    "menu_close_aria": "Agħlaq il-menu",
+    "lang_switcher_aria": "Agħżel il-lingwa",
+    "breadcrumb_aria": "Mogħdija",
+    "footer_tagline_short": "Servizzi tal-IT · Lvant tal-Awstrija",
+    "footer_tagline_long": "Ing. Wolfgang Preier · fornitur personali ta' servizzi tal-IT għall-amministrazzjoni u s-sigurtà fil-Lvant tal-Awstrija.",
+    "footer_pages": "Paġni",
+    "footer_legal": "Legali",
+    "footer_imprint": "Avviż legali",
+    "footer_privacy": "Privatezza",
+    "jsonld_description": "Fornitur personali ta' servizzi tal-IT fil-Lvant tal-Awstrija – Amministrazzjoni u Sigurtà.",
+    "area_served": "Lvant tal-Awstrija"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT li taħdem",
+    "title_warm": "Penguin Power Communication – Amministrazzjoni u Sigurtà tal-IT fil-Lvant tal-Awstrija",
+    "meta_desc": "Fornitur personali tal-IT fil-Lvant tal-Awstrija: sigurtà u amministrazzjoni tal-IT mingħajr ġargon. Ing. Wolfgang Preier – affidabbli għal aktar minn 20 sena.",
+    "eyebrow": "Servizzi tal-IT · Lvant tal-Awstrija",
+    "hero_h1_before": "IT li ",
+    "hero_h1_accent": "taħdem",
+    "hero_h1_after": " – b'kura personali fil-Lvant tal-Awstrija.",
+    "hero_lead": "Sigurtà u amministrazzjoni mingħajr kliem tekniku kkumplikat. Affidabbli, proattiv u aċċessibbli – għal aktar minn 20 sena.",
+    "btn_call": "Ċempel",
+    "btn_callback": "Itlob telefonata lura",
+    "btn_services": "Ara s-servizzi",
+    "trust_years": "sena ta' esperjenza",
+    "trust_contact": "persuna ta' kuntatt fissa",
+    "trust_costs": "spejjeż moħbija",
+    "penguin_alt": "Il-pingwin ta' PPC – is-sieħeb dħuli tiegħek tal-IT",
+    "float1_title": "Protett u mħares",
+    "float1_sub": "Sigurtà bi pjan",
+    "float2_title": "Kuntatt wieħed",
+    "float2_sub": "Tweġibiet ċari",
+    "services_kicker": "Servizzi",
+    "services_h2": "X'nieħdu ħsieb għalik",
+    "services_lead": "Żewġ oqsma ċari – biex l-IT tiegħek taħdem sew u int tkun tista' tiffoka fuq in-negozju tiegħek.",
+    "service_sec_title": "Sigurtà",
+    "service_sec_text": "Protezzjoni kontra viruses, aċċess mhux awtorizzat u waqfien – spjegata b'mod ċar u mmaniġġjata b'mod affidabbli.",
+    "service_admin_title": "Amministrazzjoni",
+    "service_admin_text": "Manutenzjoni, aġġornamenti, backups u netwerk – nieħdu ħsieb qabel ma jinqala' xi xkiel.",
+    "learn_more": "Sir af aktar",
+    "compare_kicker": "Id-differenza",
+    "compare_h2": "Id-differenza li tħoss",
+    "compare_lead": "Inqas frustrazzjoni, aktar ċarezza – hekk għandha tkun l-IT.",
+    "compare_bad_title": "Spiss esperjenzat",
+    "compare_bad_items": [
+      "Posponimenti minn tentattiv għall-ieħor",
+      "Kliem tekniku li ħadd ma jifhem",
+      "Spejjeż żejda mhux mistennija"
+    ],
+    "compare_good_title": "Ma' PPC",
+    "compare_good_items": [
+      "Tweġibiet ċari u persuna waħda ta' kuntatt fissa",
+      "Spjegazzjonijiet b'lingwaġġ ta' kuljum",
+      "Prezzijiet trasparenti – mingħajr ħlas għall-ivvjaġġar fil-Lvant tal-Awstrija"
+    ],
+    "steps_kicker": "Fi tliet passi",
+    "steps_h2": "Kif nibdew flimkien",
+    "steps_lead": "Sempliċi u mingħajr pressjoni – tiddeċiedi bil-kwiet.",
+    "steps": [
+      {
+        "title": "Telefonata jew sejħa lura",
+        "text": "Ikkuntattjana – jew inċemplulek lura f'ħin li jaqbel lilek."
+      },
+      {
+        "title": "Taħdita qasira",
+        "text": "Nisimgħu, niċċaraw il-ħtiġijiet u nuru l-għażliet bil-vantaġġi u l-iżvantaġġi."
+      },
+      {
+        "title": "Kura ċara",
+        "text": "Implimentazzjoni u manutenzjoni kontinwa – bi sħubija u trasparenza."
+      }
+    ],
+    "cta_h2": "Ċempel bla tlaqliq – il-pingwin jilqgħek bil-ferħ",
+    "cta_text": "Mingħajr ħlas u mingħajr obbligu. Nuru l-għażliet u l-ispejjeż – int tiddeċiedi.",
+    "cta_contact_btn": "Kuntatt u disponibbiltà"
+  },
+  "security": {
+    "title": "Sigurtà tal-IT | Penguin Power Communication",
+    "meta_desc": "Sigurtà tal-IT minn Penguin Power Communication: firewalls, VPN, antivirus, kontroll tal-aċċess u taħriġ fil-Lvant tal-Awstrija.",
+    "kicker": "Sigurtà tal-IT",
+    "h1": "Sigurtà tal-IT",
+    "lead": "Għax is-sigurtà diġitali llum hija importanti daqs iċ-ċavetta tal-bieb ta' barra.",
+    "illu_alt": "Illustrazzjoni: bieb bi tarka protettiva u toqba taċ-ċavetta",
+    "quote": "Serratura tajba tipproteġi biss meta tkun imsakkra.",
+    "story_p1": "Fid-dinja diġitali m'hemmx differenza. Qatt ma tħalli bieb miftuħ – mela għaliex tagħmel kompromessi fuq is-sigurtà tal-IT?",
+    "story_p2": "Naċċertaw li ħadd ma jidħol mingħajr ma tinduna mill-bibien u t-twieqi diġitali tiegħek. Firewalls, antivirus u aċċess sikur: xejn ma jitħalla għall-kumbinazzjoni. Niċċekkjaw, nimmonitorjaw u nipproteġu regolarment.",
+    "story_strong": "Sabiex in-negozju tiegħek ma jinqabadx fuq sieq waħda, iżda jibqa' protett.",
+    "services_kicker": "Servizzi",
+    "services_h2": "Is-servizzi tagħna fis-sigurtà tal-IT",
+    "cards": [
+      {
+        "title": "Ġestjoni u monitoraġġ tal-firewalls",
+        "text": "Kontrolli regolari biex jinstabu u jitwaqqfu attakki u tentattivi ta' dħul kmieni."
+      },
+      {
+        "title": "Kontroll tal-aċċess VPN",
+        "text": "Xogħol mill-bogħod sikur u aċċess traċċabbli – min jista' jidħol u meta?"
+      },
+      {
+        "title": "Antivirus u protezzjoni tal-apparat",
+        "text": "Kontrolli regolari lokalment u fin-netwerk. Monitoraġġ tal-apparati kollha."
+      },
+      {
+        "title": "Switches u protezzjoni tal-aċċess",
+        "text": "Sigurtà tal-portijiet u kontroll modern tal-aċċess (eż. token jew badge) – għal persuni awtorizzati biss."
+      },
+      {
+        "title": "Firewalls u gateways",
+        "text": "Routers, gateways u sistemi ta' firewall inkluż filtru tal-ispam u protezzjoni addizzjonali."
+      },
+      {
+        "title": "VPN, proxies u filtri",
+        "text": "Konnessjonijiet sikuri, filtri tal-web u ambjenti separati tal-ibbrawżjar – dokumentati b'mod ċar."
+      },
+      {
+        "title": "Taħriġ fis-sigurtà",
+        "text": "Ċar u prattiku – għax il-fattur uman spiss huwa l-akbar punt ta' dħul."
+      },
+      {
+        "title": "Bilanċjar tat-tagħbija u kontinwità",
+        "text": "Konnessjonijiet multipli tal-internet għal disponibbiltà għolja jekk linja waħda taqa'."
+      }
+    ],
+    "cta_h2": "Iċċekkja s-sigurtà tal-IT tiegħek issa",
+    "cta_text": "Mingħajr obbligu. Kunfidenzjali. Faċli biex tifhem. Biex torqod moħħok mistrieħ.",
+    "cta_call": "Ċempel",
+    "cta_contact": "Kuntatt"
+  },
+  "administration": {
+    "title": "Amministrazzjoni tal-IT | Penguin Power Communication",
+    "meta_desc": "Amministrazzjoni tal-IT minn Penguin Power Communication: monitoraġġ tas-sistemi, manutenzjoni, aġġornamenti, backups, netwerk u liċenzji fil-Lvant tal-Awstrija.",
+    "kicker": "Amministrazzjoni tal-IT",
+    "h1": "Amministrazzjoni tal-IT",
+    "lead": "Stabbiltà, sigurtà u effiċjenza – biex tiffoka fuq in-negozju ewlieni tiegħek.",
+    "illu_alt": "Illustrazzjoni: server b'ger u kurva ta' monitoraġġ",
+    "quote": "Qiegħed f'nofs proġett importanti – u f'daqqa waħda s-sistema tieqaf taħdem.",
+    "story_p1": "Waqfien li ħadd ma jrid. Fid-dinja tan-negozju tal-lum, IT li taħdem hija vitali. L-amministrazzjoni tagħna tiżgura li s-sistemi mhux biss jaħdmu, iżda jiġu mħarsa b'mod preventiv.",
+    "story_strong": "Ma nagħtux priedki, iżda nimxu miegħek. Nieħdu ħsieb qabel ma jinħolqu l-problemi.",
+    "services_kicker": "Servizzi",
+    "services_h2": "Is-servizzi tagħna tal-amministrazzjoni tal-IT",
+    "cards": [
+      {
+        "title": "Monitoraġġ tas-sistemi",
+        "text": "Sejbien bikri ta' problemi u ħsarat – spiss nintervjenu qabel ma tinduna b'xejn."
+      },
+      {
+        "title": "Manutenzjoni u aġġornamenti",
+        "text": "Dejjem aġġornat fejn jidħlu sigurtà u prestazzjoni."
+      },
+      {
+        "title": "Ġestjoni tan-netwerk u l-aċċess",
+        "text": "Ġestjoni strutturata tal-utenti u protezzjoni ta' data sensittiva."
+      },
+      {
+        "title": "Ġestjoni tar-riżorsi",
+        "text": "Spazju tal-ħażna u tagħbija ottimizzati – mingħajr ostakli żejda."
+      },
+      {
+        "title": "Kontroll tat-temperatura",
+        "text": "Protezzjoni kontra ħsara fil-hardware minħabba sħana żejda fi kmamar u kabinetti tas-servers."
+      },
+      {
+        "title": "Monitoraġġ tal-bandwidth",
+        "text": "Biex l-internet ma jnaqqasx ir-ritmu – niskopru l-konġestjoni kmieni."
+      },
+      {
+        "title": "Kunċetti ta' sigurtà u backups",
+        "text": "Protezzjoni kontra telf ta' data, attakki u waqfien – backups li jaħdmu tassew."
+      },
+      {
+        "title": "Kura tas-software u liċenzji",
+        "text": "Ordni u ċarezza fil-programmi installati u l-liċenzji."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "L-ebda waqfien mhux mistenni",
+        "text": "Manutenzjoni preventiva minflok ma titfi n-nirien il-ħin kollu."
+      },
+      {
+        "title": "L-ebda spejjeż moħbija",
+        "text": "Ftehim trasparenti – dejjem taf għal xiex qed tħallas."
+      },
+      {
+        "title": "L-ebda ħin moħli",
+        "text": "Persuna waħda ta' kuntatt, mogħdijiet qosra, orjentazzjoni rapida."
+      }
+    ],
+    "note": "Amministrazzjoni tal-IT imfassla apposta – mingħajr pakketti riġidi. Trasparenti u ġusta.",
+    "cta_h2": "Itlob parir mingħajr obbligu issa",
+    "cta_text": "Għal kumpaniji li jistennew aktar minn «IT li b'xi mod taħdem».",
+    "cta_call": "Ċempel",
+    "cta_contact": "Kuntatt"
+  },
+  "references": {
+    "title": "Referenzi | Penguin Power Communication",
+    "meta_desc": "Referenzi ta' Penguin Power Communication: relazzjonijiet fit-tul ma' kumpaniji u organizzazzjonijiet fl-Awstrija.",
+    "kicker": "Referenzi",
+    "h1": "Referenzi",
+    "lead": "Relazzjonijiet fit-tul mal-klijenti – fiduċja mibnija fuq ir-riżultati.",
+    "illu_alt": "Illustrazzjoni: djar konnessi f'pajsaġġ bl-għoljiet",
+    "note": "Ħafna aktar kumpaniji u klijenti privati fir-reġjun – spiss għal għexieren ta' snin.",
+    "cta_h2": "Tixtieq tkun parti minn din il-lista?",
+    "cta_text": "Ċemplilna – niddiskutu mingħajr obbligu kif nistgħu ngħinuk.",
+    "cta_contact": "Kuntatt"
+  },
+  "partner": {
+    "title": "Imsieħba | Penguin Power Communication",
+    "meta_desc": "Imsieħba ta' Penguin Power Communication: Malama IT – servizzi komplementari tal-IT b'koordinazzjoni ċara u punt wieħed ta' kuntatt.",
+    "kicker": "Imsieħba",
+    "h1": "Imsieħba",
+    "lead": "Kollaborazzjoni ma' msieħba magħżula tat-teknoloġija u s-servizzi – biex tibbenefika minn netwerks b'saħħithom.",
+    "illu_alt": "Illustrazzjoni: żewġ ħoloq ta' katina magħqudin",
+    "malama_kicker": "Sieħeb",
+    "malama_text": "Is-sieħeb tagħna għal servizzi komplementari tal-IT. Flimkien nkopru ħtiġijiet lil hinn mill-ħidma ta' kuljum – b'koordinazzjoni ċara u kuntatt wieħed għalik.",
+    "malama_cta": "Żur malama.at",
+    "cta_h2": "Interessat fi sħubija?",
+    "cta_text": "Ikkuntattjana bil-ferħ bit-telefon jew bl-e-mail.",
+    "cta_call": "Ċempel",
+    "cta_contact": "Kuntatt"
+  },
+  "contact": {
+    "title": "Kuntatt | Penguin Power Communication",
+    "meta_desc": "Ikkuntattja lil Penguin Power Communication – formola bi protezzjoni kontra bots, telefon jew e-mail. Ing. Wolfgang Preier, Lvant tal-Awstrija.",
+    "kicker": "Kuntatt",
+    "h1_classic": "Kuntatt",
+    "h1_warm": "Ejjew nitkellmu.",
+    "lead": "Itlob telefonata lura permezz tal-formola – jew ċempel jew ibgħat e-mail direttament.",
+    "illu_alt": "Illustrazzjoni: ittra, telefon u bużżieqa tad-diskors",
+    "form_h2": "Ibgħat messaġġ",
+    "form_intro": "Iktbilna fil-qosor x'għandek bżonn – inwieġbuk personalment.",
+    "label_name": "Isem *",
+    "label_email": "E-mail *",
+    "label_phone": "Telefon (mhux obbligatorju)",
+    "label_topic": "Suġġett",
+    "topic_callback": "Telefonata lura",
+    "topic_security": "Sigurtà",
+    "topic_administration": "Amministrazzjoni",
+    "topic_other": "Ieħor",
+    "label_message": "Messaġġ *",
+    "privacy_before_link": "Qrajt l-",
+    "privacy_link_text": "avviż dwar il-privatezza",
+    "privacy_after_link": " u nagħti l-kunsens tiegħi għall-ipproċessar tad-data tiegħi biex tiġi ttrattata t-talba tiegħi. *",
+    "altcha_label": "M'iniex robot",
+    "altcha_verifying": "Qed jivverifika…",
+    "altcha_verified": "Ivverifikat",
+    "altcha_error": "Il-verifika falliet – iċċekkja l-API",
+    "submit_btn": "Ibgħat messaġġ",
+    "privacy_note": "Protezzjoni kontra bots ospitata minna stess (ALTCHA) – mingħajr cookies ta' traċċar.",
+    "aside_aria": "Kuntatt dirett",
+    "card_phone": "Telefon",
+    "card_email": "E-mail",
+    "card_location": "Post",
+    "card_person": "Persuna ta' kuntatt",
+    "js": {
+      "privacy_unchecked": "Jekk jogħġbok aċċetta l-avviż dwar il-privatezza.",
+      "altcha_incomplete": "Lesti l-verifika kontra bots (immarka l-kaxxa u stenna «Ivverifikat»).",
+      "sending": "Qed jintbagħat …",
+      "sent_ok": "Grazzi! Il-messaġġ tiegħek wasal. Ser nikkuntattjawk personalment.",
+      "network_error": "Żball fin-netwerk. Iċċekkja l-konnessjoni jew ċemplilna.",
+      "send_failed_generic": "Ma rnexxiex jintbagħat. Erġa' pprova aktar tard.",
+      "err_captcha_failed": "Il-verifika kontra bots falliet. Erġa' tagħbija l-paġna u pprova mill-ġdid.",
+      "err_rate_limited": "Wisq tentattivi. Stenna ftit jekk jogħġbok.",
+      "err_too_fast": "Ibgħat il-formola ftit aktar bil-mod.",
+      "err_form_expired": "Il-formola skadiet. Erġa' tagħbija l-paġna.",
+      "err_privacy_required": "Huwa meħtieġ il-kunsens tal-privatezza.",
+      "err_send_failed": "It-trażmissjoni mhix disponibbli bħalissa. Ċempel jew ibgħat e-mail.",
+      "err_invalid_email": "Daħħal indirizz tal-e-mail validu.",
+      "err_invalid_message": "Daħħal messaġġ.",
+      "err_invalid_name": "Daħħal ismek.",
+      "err_forbidden": "Talba minn dan l-oriġini mhix permessa (allowed_origins).",
+      "help_http_prefix": "Verifika kontra bots: l-API wieġbet b'HTTP ",
+      "help_http_suffix": ". Iċċekkja ppc-contact u r-routing /api/.",
+      "help_not_json": "Verifika kontra bots: /api/altcha/challenge ma tirritornax JSON.",
+      "help_incomplete_json": "Verifika kontra bots: JSON mhux komplut.",
+      "help_unreachable": "Verifika kontra bots: /api/altcha/challenge mhux aċċessibbli."
+    }
+  },
+  "imprint": {
+    "title": "Avviż legali u Privatezza | Penguin Power Communication",
+    "meta_desc": "Avviż legali u politika tal-privatezza ta' Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Legali",
+    "h1": "Avviż legali u Privatezza",
+    "imprint_h2": "Avviż legali",
+    "owner_label": "Sid:",
+    "country": "L-Awstrija",
+    "phone_label": "Telefon:",
+    "email_label": "E-mail:",
+    "website_label": "Sit web:",
+    "vat_line": "Numru tal-VAT (UID): ATU44653709",
+    "business_line": "Għan tan-negozju: Provvista ta' servizzi tal-IT u kummerċ f'aċċessorji tal-kompjuter",
+    "chamber_line": "Membru tal-Kamra Ekonomika ta' Burgenland (Wirtschaftskammer Burgenland)",
+    "authority_line": "Awtorità kummerċjali: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Regolamenti applikabbli: Kodiċi Kummerċjali Awstrijak / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Soluzzjoni ta' tilwim online: Il-Kummissjoni Ewropea tipprovdi pjattaforma ODR: ",
+    "odr_after": ". La aħna obbligati u lanqas lesti nipparteċipaw fi proċeduri quddiem bord ta' arbitraġġ għall-konsumaturi.",
+    "privacy_h2": "Politika tal-privatezza",
+    "controller_intro": "Kontrollur tad-data responsabbli għal dan is-sit web:",
+    "contact_data_p": "Id-data personali tiġi pproċessata meta tikkuntattjana bit-telefon, bl-e-mail jew permezz tal-formola ta' kuntatt.",
+    "form_h3": "Formola ta' kuntatt",
+    "form_p": "Permezz tal-formola niġbru isem, e-mail, telefon fakultattiv, suġġett u messaġġ kif ukoll data teknika ta' protezzjoni (eż. ħin, verifika kontra bots). Il-verifika tuża ALTCHA ospitat minna stess (proof-of-work) mingħajr cookies ta' traċċar u mingħajr qsim ma' partijiet terzi. Il-messaġġ jitwassal permezz tal-konnettur tal-posta tagħna (M-Con) u jista' jinħażen għal żmien qasir għat-twassil u t-traċċabbiltà.",
+    "purpose_h3": "Għanijiet u bażijiet legali",
+    "purpose_items": [
+      "Ipproċessar tat-talbiet tiegħek u passi prekuntrattwali (Art. 6(1)(b) GDPR)",
+      "Kunsens għall-ipproċessar tal-formola (Art. 6(1)(a) GDPR) – revokabbli",
+      "Tħaddim u sigurtà tas-sit web (logs tas-server, prevenzjoni ta' abbuż) fuq bażi ta' interess leġittimu (Art. 6(1)(f) GDPR)"
+    ],
+    "hosting_h3": "Hosting u logs tas-server",
+    "hosting_p": "Meta żżur is-sit web, data teknika tal-konnessjoni (indirizz IP, ħin, paġna mitluba, browser) tista' tinħażen fil-logs tas-server għall-istabbiltà u s-sigurtà; ġeneralment titħassar jew tiġi anonimizzata malajr.",
+    "fonts_h3": "Fonts",
+    "fonts_p": "Il-fonts jitgħabbew permezz ta' Bunny Fonts (bunny.net), u l-indirizz IP tiegħek jista' jintbagħat lill-fornitur. Tista' tiddiżattiva l-web fonts fil-browser tiegħek biex jintuża font tas-sistema.",
+    "cookies_h3": "Cookies u traċċar",
+    "cookies_p_before": "Ma jintużaw l-ebda cookies ta' traċċar jew marketing. Il-ħażna lokali tal-browser tiegħek biss (",
+    "cookies_p_after": ") tintuża biex jiġu salvati l-preferenzi tat-tema u tal-lingwa – mingħajr ma jintbagħat xejn lilna.",
+    "retention_h3": "Perjodu ta' żamma",
+    "retention_p": "Inżommu t-talbiet bl-e-mail u bit-telefon biss sakemm ikun meħtieġ biex jiġu ttrattati u skont l-obbligi legali.",
+    "rights_h3": "Id-drittijiet tiegħek",
+    "rights_items": [
+      "Aċċess, rettifika, tħassir u restrizzjoni tal-ipproċessar",
+      "Portabbiltà tad-data",
+      "Oġġezzjoni għall-ipproċessar ibbażat fuq interess leġittimu"
+    ],
+    "rights_dsb_before": "Ilment lill-Awtorità Awstrijaka għall-Protezzjoni tad-Data (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Għal mistoqsijiet dwar il-protezzjoni tad-data, jekk jogħġbok ikkuntattjana bid-dettalji ta' hawn fuq."
+  },
+  "notfound": {
+    "title": "Paġna ma nstabitx | Penguin Power Communication",
+    "meta_desc": "Sfortunatament din il-paġna ma teżistix.",
+    "kicker": "Żball 404",
+    "h1_classic": "404 – Paġna ma nstabitx",
+    "h1_warm": "Paġna ma nstabitx",
+    "text": "Il-pingwin fittex kullimkien, iżda din il-paġna mhix hawn. Mur lura fil-paġna ewlenija jew ċemplilna.",
+    "btn_home": "Lura għall-bidu",
+    "btn_call": "Ċempel"
+  }
+}

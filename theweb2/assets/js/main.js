@@ -4,17 +4,20 @@ document.addEventListener('DOMContentLoaded', () => {
   /* Mobiles Menü */
   const toggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.nav-links');
+  const openLabel = (toggle && toggle.dataset.labelOpen) || 'Menü öffnen';
+  const closeLabel = (toggle && toggle.dataset.labelClose) || 'Menü schließen';
+
   const closeMenu = () => {
     if (!nav || !toggle) return;
     nav.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Menü öffnen');
+    toggle.setAttribute('aria-label', openLabel);
   };
   if (toggle && nav) {
     toggle.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      toggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+      toggle.setAttribute('aria-label', open ? closeLabel : openLabel);
     });
     nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
     document.addEventListener('keydown', (e) => {
@@ -25,13 +28,59 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* Sprachumschalter */
+  const langSwitcher = document.querySelector('.lang-switcher');
+  if (langSwitcher) {
+    const langBtn = langSwitcher.querySelector('.lang-toggle');
+    const langMenu = langSwitcher.querySelector('.lang-menu');
+    const closeLang = () => {
+      if (!langBtn || !langMenu) return;
+      langSwitcher.classList.remove('open');
+      langBtn.setAttribute('aria-expanded', 'false');
+    };
+    if (langBtn && langMenu) {
+      langBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = langSwitcher.classList.toggle('open');
+        langBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      langMenu.querySelectorAll('a[data-lang]').forEach((a) => {
+        a.addEventListener('click', () => {
+          try {
+            localStorage.setItem('ppc_lang', a.dataset.lang);
+          } catch (e) {}
+        });
+      });
+      document.addEventListener('click', (e) => {
+        if (!langSwitcher.contains(e.target)) closeLang();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && langSwitcher.classList.contains('open')) {
+          closeLang();
+          langBtn.focus();
+        }
+      });
+    }
+  }
+
+  document.querySelectorAll('a[data-lang-choice]').forEach((a) => {
+    a.addEventListener('click', () => {
+      try {
+        localStorage.setItem('ppc_lang', a.dataset.langChoice);
+      } catch (e) {}
+    });
+  });
+
   /* Hell / Dunkel */
   const themeBtn = document.getElementById('theme-toggle');
+  const darkLabel = (themeBtn && themeBtn.dataset.labelDark) || 'Dunkelmodus aktivieren';
+  const lightLabel = (themeBtn && themeBtn.dataset.labelLight) || 'Hellmodus aktivieren';
+
   const applyTheme = (theme) => {
     if (theme === 'dark') root.setAttribute('data-theme', 'dark');
     else root.removeAttribute('data-theme');
     if (themeBtn) {
-      themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Hellmodus aktivieren' : 'Dunkelmodus aktivieren');
+      themeBtn.setAttribute('aria-label', theme === 'dark' ? lightLabel : darkLabel);
     }
   };
   let saved = null;
@@ -65,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    items.forEach((el, i) => {
+    items.forEach((el) => {
       el.style.transitionDelay = (el.dataset.delay || 0) + 'ms';
       io.observe(el);
     });

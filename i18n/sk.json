@@ -1,0 +1,358 @@
+{
+  "code": "sk",
+  "og_locale": "sk_SK",
+  "native_name": "Slovenčina",
+  "english_name": "Slovak",
+  "common": {
+    "skip_to_content": "Preskočiť na obsah",
+    "nav_aria": "Hlavná navigácia",
+    "logo_aria": "Penguin Power Communication – Úvod",
+    "nav_home": "Úvod",
+    "nav_security": "Bezpečnosť",
+    "nav_administration": "Správa IT",
+    "nav_references": "Referencie",
+    "nav_partner": "Partneri",
+    "nav_contact": "Kontakt",
+    "call_now_title": "Zavolať teraz",
+    "call_aria_prefix": "Zavolať:",
+    "theme_dark_aria": "Zapnúť tmavý režim",
+    "theme_light_aria": "Zapnúť svetlý režim",
+    "menu_open_aria": "Otvoriť menu",
+    "menu_close_aria": "Zavrieť menu",
+    "lang_switcher_aria": "Vybrať jazyk",
+    "breadcrumb_aria": "Navigačná cesta",
+    "footer_tagline_short": "Poskytovateľ IT · Východné Rakúsko",
+    "footer_tagline_long": "Ing. Wolfgang Preier · osobný poskytovateľ IT služieb pre správu a bezpečnosť vo východnom Rakúsku.",
+    "footer_pages": "Stránky",
+    "footer_legal": "Právne informácie",
+    "footer_imprint": "Tiráž",
+    "footer_privacy": "Ochrana údajov",
+    "jsonld_description": "Osobný poskytovateľ IT služieb vo východnom Rakúsku – Správa a bezpečnosť.",
+    "area_served": "Východné Rakúsko"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT, ktoré funguje",
+    "title_warm": "Penguin Power Communication – Správa a bezpečnosť IT vo východnom Rakúsku",
+    "meta_desc": "Osobný poskytovateľ IT služieb vo východnom Rakúsku: bezpečnosť a správa IT bez zbytočného žargónu. Ing. Wolfgang Preier – spoľahlivo vyše 20 rokov.",
+    "eyebrow": "IT služby · Východné Rakúsko",
+    "hero_h1_before": "IT, ktoré ",
+    "hero_h1_accent": "funguje",
+    "hero_h1_after": " – s osobnou starostlivosťou vo východnom Rakúsku.",
+    "hero_lead": "Bezpečnosť a správa bez technického žargónu. Spoľahlivo, prezieravo a na dosah – už vyše 20 rokov.",
+    "btn_call": "Zavolať",
+    "btn_callback": "Požiadať o zavolanie",
+    "btn_services": "Zobraziť služby",
+    "trust_years": "rokov skúseností",
+    "trust_contact": "stála kontaktná osoba",
+    "trust_costs": "skrytých nákladov",
+    "penguin_alt": "Tučniak PPC – váš priateľský IT sprievodca",
+    "float1_title": "Chránené a strážené",
+    "float1_sub": "Bezpečnosť podľa plánu",
+    "float2_title": "Jedna kontaktná osoba",
+    "float2_sub": "Jasné odpovede",
+    "services_kicker": "Služby",
+    "services_h2": "Čo za vás preberieme",
+    "services_lead": "Dve jasné oblasti – aby vaše IT bežalo a vy ste sa mohli sústrediť na svoje podnikanie.",
+    "service_sec_title": "Bezpečnosť",
+    "service_sec_text": "Ochrana pred vírusmi, neoprávneným prístupom a výpadkami – zrozumiteľne vysvetlená a spoľahlivo spravovaná.",
+    "service_admin_title": "Správa IT",
+    "service_admin_text": "Údržba, aktualizácie, zálohy a sieť – staráme sa skôr, než sa niečo zasekne.",
+    "learn_more": "Zistiť viac",
+    "compare_kicker": "Rozdiel",
+    "compare_h2": "Rozdiel, ktorý pocítite",
+    "compare_lead": "Menej frustrácie, viac jasnosti – tak by malo IT pôsobiť.",
+    "compare_bad_title": "Častá skúsenosť",
+    "compare_bad_items": [
+      "Výhovorky od jedného pokusu k ďalšiemu",
+      "Odborné pojmy, ktorým nikto nerozumie",
+      "Neočakávané dodatočné náklady"
+    ],
+    "compare_good_title": "U PPC",
+    "compare_good_items": [
+      "Jasné vyjadrenia a jedna stála kontaktná osoba",
+      "Vysvetlenia v bežnej reči",
+      "Transparentné ceny – bez poplatkov za výjazd vo východnom Rakúsku"
+    ],
+    "steps_kicker": "V troch krokoch",
+    "steps_h2": "Ako spoločne začneme",
+    "steps_lead": "Jednoducho, bez predajného nátlaku – rozhodujete v pokoji.",
+    "steps": [
+      {
+        "title": "Hovor alebo zavolanie späť",
+        "text": "Ozvete sa nám – alebo vám zavoláme späť v čase, ktorý vám vyhovuje."
+      },
+      {
+        "title": "Krátky rozhovor",
+        "text": "Počúvame, ujasníme potreby a ukážeme možnosti s výhodami aj nevýhodami."
+      },
+      {
+        "title": "Prehľadná starostlivosť",
+        "text": "Realizácia a priebežná údržba – partnersky a transparentne."
+      }
+    ],
+    "cta_h2": "Jednoducho zavolajte – tučniak sa teší",
+    "cta_text": "Bezplatne a nezáväzne. Ukážeme možnosti aj náklady – rozhodnutie je na vás.",
+    "cta_contact_btn": "Kontakt a dostupnosť"
+  },
+  "security": {
+    "title": "IT bezpečnosť | Penguin Power Communication",
+    "meta_desc": "IT bezpečnosť od Penguin Power Communication: firewally, VPN, antivírus, riadenie prístupu a školenia vo východnom Rakúsku.",
+    "kicker": "IT bezpečnosť",
+    "h1": "IT bezpečnosť",
+    "lead": "Pretože digitálna bezpečnosť je dnes rovnako dôležitá ako kľúč od vchodových dverí.",
+    "illu_alt": "Ilustrácia: dvere s ochranným štítom a kľúčovou dierkou",
+    "quote": "Dobrý zámok chráni len vtedy, keď je zamknutý.",
+    "story_p1": "V digitálnom svete to nie je inak. Nenechali by ste dvere dokorán – prečo robiť kompromisy pri IT bezpečnosti?",
+    "story_p2": "Dohliadame na to, aby nikto nepozorovane neprenikol cez vaše digitálne dvere a okná. Firewally, antivírusová ochrana a bezpečný prístup: nič nenechávame na náhodu. Pravidelne a dohľadateľne kontrolujeme, monitorujeme a chránime.",
+    "story_strong": "Aby vašu firmu nič nezaskočilo, ale bola chránená.",
+    "services_kicker": "Služby",
+    "services_h2": "Naše služby v oblasti IT bezpečnosti",
+    "cards": [
+      {
+        "title": "Správa a dohľad firewallov",
+        "text": "Pravidelné kontroly detekcie a obrany pred útokmi – pokusy o prienik odhalíme včas."
+      },
+      {
+        "title": "Riadenie prístupu cez VPN",
+        "text": "Bezpečná vzdialená práca a dohľadateľné prístupy – kto a kedy smie vstúpiť?"
+      },
+      {
+        "title": "Antivírus a ochrana zariadení",
+        "text": "Pravidelné kontroly lokálne aj v sieti. Monitoring všetkých zariadení."
+      },
+      {
+        "title": "Switche a zabezpečenie prístupu",
+        "text": "Zabezpečenie portov a moderná kontrola prístupu (napr. token alebo karta) – len pre oprávnené osoby."
+      },
+      {
+        "title": "Firewally a brány",
+        "text": "Routery, brány a firewallové systémy vrátane antispamu a ďalších ochranných prvkov."
+      },
+      {
+        "title": "VPN, proxy a filtre",
+        "text": "Bezpečné spojenia, webové filtre a oddelené prostredia na prehliadanie – jasne zdokumentované."
+      },
+      {
+        "title": "Bezpečnostné školenia",
+        "text": "Zrozumiteľné a praktické – pretože človek býva najčastejšie najslabším miestom."
+      },
+      {
+        "title": "Vyvažovanie záťaže a záloha linky",
+        "text": "Viacnásobné internetové pripojenie pre vysokú dostupnosť pri výpadku jednej linky."
+      }
+    ],
+    "cta_h2": "Nechajte si preveriť IT bezpečnosť",
+    "cta_text": "Nezáväzne. Dôverne. Zrozumiteľne. Aby ste mohli pokojne spať.",
+    "cta_call": "Zavolať",
+    "cta_contact": "Kontakt"
+  },
+  "administration": {
+    "title": "Správa IT | Penguin Power Communication",
+    "meta_desc": "Správa IT od Penguin Power Communication: monitoring systémov, údržba, aktualizácie, zálohy, siete a licencie vo východnom Rakúsku.",
+    "kicker": "Správa IT",
+    "h1": "Správa IT",
+    "lead": "Stabilita, bezpečnosť a efektivita – aby ste sa mohli sústrediť na hlavné podnikanie.",
+    "illu_alt": "Ilustrácia: server s ozubeným kolesom a krivkou monitoringu",
+    "quote": "Ste uprostred dôležitého projektu – a zrazu systém prestane fungovať.",
+    "story_p1": "Výpadok, ktorý nikto nepotrebuje. V dnešnom podnikaní je funkčné IT kľúčové. Naša správa zabezpečuje, aby systémy nielen bežali, ale mali aj preventívnu starostlivosť.",
+    "story_strong": "Nepoučujeme, ale sprevádzame vás. Staráme sa skôr, než vzniknú problémy.",
+    "services_kicker": "Služby",
+    "services_h2": "Naše služby správy IT",
+    "cards": [
+      {
+        "title": "Monitoring systémov",
+        "text": "Včasné rozpoznanie problémov a výpadkov – často zasahujeme skôr, než si niečo všimnete."
+      },
+      {
+        "title": "Údržba a aktualizácie",
+        "text": "Vždy aktuálne z hľadiska bezpečnosti aj výkonu."
+      },
+      {
+        "title": "Správa siete a prístupov",
+        "text": "Prehľadná správa používateľov a ochrana citlivých údajov."
+      },
+      {
+        "title": "Správa zdrojov",
+        "text": "Optimálne využitie úložiska a výkonu – bez zbytočných obmedzení."
+      },
+      {
+        "title": "Kontrola teploty",
+        "text": "Ochrana hardvéru pred prehriatím v serverovniach a rozvádzačoch."
+      },
+      {
+        "title": "Monitoring šírky pásma",
+        "text": "Aby internet nebrzdil prácu – včasné odhalenie preťaženia."
+      },
+      {
+        "title": "Bezpečnostné koncepty a zálohy",
+        "text": "Ochrana pred stratou dát, útokmi a výpadkami – zálohy, ktoré skutočne fungujú."
+      },
+      {
+        "title": "Správa softvéru a licencií",
+        "text": "Poriadok a prehľad v používaných programoch a licenciách."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Žiadne nečakané výpadky",
+        "text": "Preventívna údržba namiesto neustáleho hasenia problémov."
+      },
+      {
+        "title": "Žiadne skryté náklady",
+        "text": "Transparentná dohoda – vždy viete, za čo platíte."
+      },
+      {
+        "title": "Žiadny stratený čas",
+        "text": "Jedna kontaktná osoba, priame cesty, rýchla orientácia."
+      }
+    ],
+    "note": "Správa IT na mieru – bez strnulých paušálov. Transparentne a férovo.",
+    "cta_h2": "Nechajte si nezáväzne poradiť",
+    "cta_text": "Pre firmy, ktoré očakávajú viac než len „IT, ktoré nejako beží“.",
+    "cta_call": "Zavolať",
+    "cta_contact": "Kontakt"
+  },
+  "references": {
+    "title": "Referencie | Penguin Power Communication",
+    "meta_desc": "Referencie Penguin Power Communication: dlhodobé vzťahy so spoločnosťami a organizáciami v Rakúsku.",
+    "kicker": "Referencie",
+    "h1": "Referencie",
+    "lead": "Dlhodobé vzťahy so zákazníkmi – dôvera podložená výsledkami.",
+    "illu_alt": "Ilustrácia: prepojené domy v kopcovitej krajine",
+    "note": "Mnoho ďalších firiem a súkromných klientov v regióne – často už desaťročia.",
+    "cta_h2": "Chcete byť súčasťou tohto zoznamu?",
+    "cta_text": "Zavolajte nám – nezáväzne preberieme, ako vás môžeme podporiť.",
+    "cta_contact": "Kontakt"
+  },
+  "partner": {
+    "title": "Partneri | Penguin Power Communication",
+    "meta_desc": "Partneri Penguin Power Communication: Malama IT – doplnkové IT služby s jasnou koordináciou a jednou kontaktnou osobou.",
+    "kicker": "Partneri",
+    "h1": "Partneri",
+    "lead": "Spolupráca s vybranými technologickými a servisnými partnermi – výhoda silnej siete.",
+    "illu_alt": "Ilustrácia: dva spojené články reťaze",
+    "malama_kicker": "Partner",
+    "malama_text": "Náš partner pre doplnkové IT služby. Spoločne pokrývame potreby presahujúce bežnú prevádzku – s jasnou koordináciou a jedinou kontaktnou osobou pre vás.",
+    "malama_cta": "Navštíviť malama.at",
+    "cta_h2": "Máte záujem o partnerstvo?",
+    "cta_text": "Ozvite sa nám telefonicky alebo e-mailom.",
+    "cta_call": "Zavolať",
+    "cta_contact": "Kontakt"
+  },
+  "contact": {
+    "title": "Kontakt | Penguin Power Communication",
+    "meta_desc": "Kontakt na Penguin Power Communication – formulár s ochranou proti botom, telefón alebo e-mail. Ing. Wolfgang Preier, východné Rakúsko.",
+    "kicker": "Kontakt",
+    "h1_classic": "Kontakt",
+    "h1_warm": "Porozprávajme sa o tom.",
+    "lead": "Požiadajte o zavolanie cez formulár – alebo rovno zavolajte či napíšte e-mail.",
+    "illu_alt": "Ilustrácia: list, telefón a rečová bublina",
+    "form_h2": "Odoslať správu",
+    "form_intro": "Napíšte nám stručne, o čo ide – ozveme sa vám osobne.",
+    "label_name": "Meno *",
+    "label_email": "E-mail *",
+    "label_phone": "Telefón (voliteľne)",
+    "label_topic": "Téma",
+    "topic_callback": "Zavolanie späť",
+    "topic_security": "Bezpečnosť",
+    "topic_administration": "Správa IT",
+    "topic_other": "Iné",
+    "label_message": "Správa *",
+    "privacy_before_link": "Prečítal(a) som si ",
+    "privacy_link_text": "informácie o ochrane osobných údajov",
+    "privacy_after_link": " a súhlasím so spracovaním údajov na vybavenie mojej požiadavky. *",
+    "altcha_label": "Nie som robot",
+    "altcha_verifying": "Overovanie…",
+    "altcha_verified": "Overené",
+    "altcha_error": "Overenie zlyhalo – skontrolujte API",
+    "submit_btn": "Odoslať správu",
+    "privacy_note": "Vlastná ochrana proti botom (ALTCHA) – bez sledovacích cookies.",
+    "aside_aria": "Priamy kontakt",
+    "card_phone": "Telefón",
+    "card_email": "E-mail",
+    "card_location": "Sídlo",
+    "card_person": "Kontaktná osoba",
+    "js": {
+      "privacy_unchecked": "Potvrďte prosím súhlas s ochranou osobných údajov.",
+      "altcha_incomplete": "Dokončite prosím overenie proti botom (zaškrtnite a počkajte na „Overené“).",
+      "sending": "Odosiela sa …",
+      "sent_ok": "Ďakujeme! Vaša správa bola prijatá. Ozveme sa vám osobne.",
+      "network_error": "Chyba siete. Skontrolujte pripojenie alebo nám zavolajte.",
+      "send_failed_generic": "Odoslanie zlyhalo. Skúste to prosím neskôr.",
+      "err_captcha_failed": "Overenie proti botom zlyhalo. Obnovte stránku a skúste znova.",
+      "err_rate_limited": "Príliš veľa pokusov. Chvíľu prosím počkajte.",
+      "err_too_fast": "Odošlite prosím formulár o niečo pomalšie.",
+      "err_form_expired": "Platnosť formulára vypršala. Obnovte stránku.",
+      "err_privacy_required": "Vyžaduje sa súhlas so spracovaním údajov.",
+      "err_send_failed": "Odosielanie je dočasne nedostupné. Zavolajte alebo napíšte e-mail.",
+      "err_invalid_email": "Zadajte prosím platnú e-mailovú adresu.",
+      "err_invalid_message": "Zadajte prosím správu.",
+      "err_invalid_name": "Zadajte prosím svoje meno.",
+      "err_forbidden": "Požiadavka z tohto zdroja nie je povolená (allowed_origins).",
+      "help_http_prefix": "Overenie proti botom: API vrátilo HTTP ",
+      "help_http_suffix": ". Skontrolujte ppc-contact a smerovanie /api/.",
+      "help_not_json": "Overenie proti botom: /api/altcha/challenge nevracia JSON.",
+      "help_incomplete_json": "Overenie proti botom: neúplný JSON výzvy.",
+      "help_unreachable": "Overenie proti botom: /api/altcha/challenge nie je dostupné."
+    }
+  },
+  "imprint": {
+    "title": "Tiráž a ochrana údajov | Penguin Power Communication",
+    "meta_desc": "Tiráž a zásady ochrany osobných údajov Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Právne informácie",
+    "h1": "Tiráž a ochrana údajov",
+    "imprint_h2": "Tiráž",
+    "owner_label": "Majiteľ:",
+    "country": "Rakúsko",
+    "phone_label": "Telefón:",
+    "email_label": "E-mail:",
+    "website_label": "Web:",
+    "vat_line": "IČ DPH (UID): ATU44653709",
+    "business_line": "Predmet podnikania: Poskytovanie IT služieb a obchod s výpočtovým príslušenstvom",
+    "chamber_line": "Člen Hospodárskej komory Burgenlandu (Wirtschaftskammer Burgenland)",
+    "authority_line": "Živnostenský úrad: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Platné predpisy: Rakúsky živnostenský poriadok / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Riešenie sporov online: Európska komisia poskytuje platformu na riešenie sporov online (ODR): ",
+    "odr_after": ". Nie sme povinní ani ochotní zúčastniť sa konania pred spotrebiteľským zmierovacím orgánom.",
+    "privacy_h2": "Ochrana osobných údajov",
+    "controller_intro": "Prevádzkovateľ zodpovedný za spracúvanie údajov na tomto webe:",
+    "contact_data_p": "Osobné údaje spracúvame, keď nás kontaktujete telefonicky, e-mailom alebo prostredníctvom kontaktného formulára.",
+    "form_h3": "Kontaktný formulár",
+    "form_p": "Prostredníctvom formulára zbierame meno, e-mail, voliteľne telefón, tému a správu, ako aj technické ochranné údaje (napr. časovú pečiatku, overenie proti botom). Overenie využíva vlastne hostované riešenie ALTCHA (proof-of-work) bez sledovacích cookies a bez odovzdávania tretím stranám. Správa sa doručuje cez náš poštový konektor (M-Con) a môže byť krátkodobo uložená na doručenie a dohľadateľnosť.",
+    "purpose_h3": "Účely a právne základy",
+    "purpose_items": [
+      "Vybavenie vašich otázok a predzmluvné vzťahy (čl. 6 ods. 1 písm. b GDPR)",
+      "Súhlas so spracúvaním formulára (čl. 6 ods. 1 písm. a GDPR) – odvolateľný",
+      "Prevádzka a bezpečnosť webu (serverové logy, prevencia zneužitia) na základe oprávneného záujmu (čl. 6 ods. 1 písm. f GDPR)"
+    ],
+    "hosting_h3": "Hosting a logy",
+    "hosting_p": "Pri návšteve webu sa do serverových logov môžu ukladať technicky nevyhnutné údaje o spojení (IP adresa, čas, zobrazená stránka, prehliadač) pre stabilitu a bezpečnosť; spravidla sa krátko nato vymažú alebo anonymizujú.",
+    "fonts_h3": "Písma",
+    "fonts_p": "Písma sa načítavajú cez Bunny Fonts (bunny.net), pričom môže byť poskytovateľovi odovzdaná vaša IP adresa. Webové písma možno v prehliadači vypnúť a použiť systémové písmo.",
+    "cookies_h3": "Cookies a sledovanie",
+    "cookies_p_before": "Nepoužívame sledovacie ani marketingové cookies. Na uloženie nastavenia motívu a jazyka sa používa výlučne lokálne úložisko prehliadača (",
+    "cookies_p_after": ") bez prenosu k nám.",
+    "retention_h3": "Doba uchovávania",
+    "retention_p": "E-mailové a telefonické požiadavky uchovávame len po dobu potrebnú na ich vybavenie a splnenie zákonných povinností.",
+    "rights_h3": "Vaše práva",
+    "rights_items": [
+      "Prístup, oprava, vymazanie a obmedzenie spracúvania",
+      "Prenosnosť údajov",
+      "Námietka proti spracúvaniu na základe oprávneného záujmu"
+    ],
+    "rights_dsb_before": "Sťažnosť na Rakúskom úrade na ochranu osobných údajov (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "V prípade otázok k ochrane údajov nás kontaktujte prostredníctvom vyššie uvedených údajov."
+  },
+  "notfound": {
+    "title": "Stránka sa nenašla | Penguin Power Communication",
+    "meta_desc": "Táto stránka bohužiaľ neexistuje.",
+    "kicker": "Chyba 404",
+    "h1_classic": "404 – Stránka sa nenašla",
+    "h1_warm": "Stránka sa nenašla",
+    "text": "Tučniak hľadal všade, ale táto stránka tu nie je. Vráťte sa na úvodnú stránku alebo nám jednoducho zavolajte.",
+    "btn_home": "Na úvodnú stránku",
+    "btn_call": "Zavolať"
+  }
+}

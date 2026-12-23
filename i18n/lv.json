@@ -1,0 +1,358 @@
+{
+  "code": "lv",
+  "og_locale": "lv_LV",
+  "native_name": "Latviešu",
+  "english_name": "Latvian",
+  "common": {
+    "skip_to_content": "Doties uz saturu",
+    "nav_aria": "Galvenā navigācija",
+    "logo_aria": "Penguin Power Communication – Sākums",
+    "nav_home": "Sākums",
+    "nav_security": "Drošība",
+    "nav_administration": "Administrēšana",
+    "nav_references": "Atsauksmes",
+    "nav_partner": "Partneri",
+    "nav_contact": "Kontakti",
+    "call_now_title": "Zvanīt tagad",
+    "call_aria_prefix": "Zvanīt:",
+    "theme_dark_aria": "Ieslēgt tumšo režīmu",
+    "theme_light_aria": "Ieslēgt gaišo režīmu",
+    "menu_open_aria": "Atvērt izvēlni",
+    "menu_close_aria": "Aizvērt izvēlni",
+    "lang_switcher_aria": "Izvēlēties valodu",
+    "breadcrumb_aria": "Navigācijas ceļš",
+    "footer_tagline_short": "IT pakalpojumi · Austrumaustrija",
+    "footer_tagline_long": "Ing. Wolfgang Preier · personisks IT pakalpojumu sniedzējs administrēšanai un drošībai Austrumaustrijā.",
+    "footer_pages": "Lapas",
+    "footer_legal": "Juridiskā informācija",
+    "footer_imprint": "Rekvizīti",
+    "footer_privacy": "Privātums",
+    "jsonld_description": "Personisks IT pakalpojumu sniedzējs Austrumaustrijā – Administrēšana un drošība.",
+    "area_served": "Austrumaustrija"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT, kas darbojas",
+    "title_warm": "Penguin Power Communication – IT administrēšana un drošība Austrumaustrijā",
+    "meta_desc": "Personisks IT pakalpojumu sniedzējs Austrumaustrijā: IT drošība un administrēšana bez žargona. Ing. Wolfgang Preier – uzticami vairāk nekā 20 gadus.",
+    "eyebrow": "IT pakalpojumi · Austrumaustrija",
+    "hero_h1_before": "IT, kas ",
+    "hero_h1_accent": "darbojas",
+    "hero_h1_after": " – ar personisku aprūpi Austrumaustrijā.",
+    "hero_lead": "Drošība un administrēšana bez sarežģīta žargona. Uzticami, tālredzīgi un sasniedzami – jau vairāk nekā 20 gadus.",
+    "btn_call": "Zvanīt",
+    "btn_callback": "Pieprasīt atzvanu",
+    "btn_services": "Skatīt pakalpojumus",
+    "trust_years": "gadu pieredze",
+    "trust_contact": "pastāvīga kontaktpersona",
+    "trust_costs": "slēptu izmaksu",
+    "penguin_alt": "PPC pingvīns – jūsu draudzīgais IT pavadonis",
+    "float1_title": "Aizsargāts un uzraudzīts",
+    "float1_sub": "Drošība ar plānu",
+    "float2_title": "Viena kontaktpersona",
+    "float2_sub": "Skaidras atbildes",
+    "services_kicker": "Pakalpojumi",
+    "services_h2": "Ko mēs uzņemamies jūsu vietā",
+    "services_lead": "Divi skaidri virzieni – lai jūsu IT strādātu nevainojami un jūs varētu koncentrēties uz savu uzņēmumu.",
+    "service_sec_title": "Drošība",
+    "service_sec_text": "Aizsardzība pret vīrusiem, nesankcionētu piekļuvi un traucējumiem – saprotami izskaidrota un uzticami uzturēta.",
+    "service_admin_title": "Administrēšana",
+    "service_admin_text": "Apkope, atjauninājumi, rezerves kopijas un tīkls – rīkojamies, pirms kaut kas sāk buksēt.",
+    "learn_more": "Uzzināt vairāk",
+    "compare_kicker": "Atšķirība",
+    "compare_h2": "Atšķirība, ko sajūtat",
+    "compare_lead": "Mazāk raižu, vairāk skaidrības – tādam jābūt IT.",
+    "compare_bad_title": "Bieži pieredzēts",
+    "compare_bad_items": [
+      "Solījumu atlikšana no viena mēģinājuma uz nākamo",
+      "Tehniski termini, kurus neviens nesaprot",
+      "Negaidītas papildu izmaksas"
+    ],
+    "compare_good_title": "Pie PPC",
+    "compare_good_items": [
+      "Skaidra valoda un viena pastāvīga kontaktpersona",
+      "Paskaidrojumi ikdienas valodā",
+      "Caurspīdīgas cenas – bez ceļa izdevumiem Austrumaustrijā"
+    ],
+    "steps_kicker": "Trīs soļos",
+    "steps_h2": "Kā uzsākam sadarbību",
+    "steps_lead": "Vienkārši, bez pārdošanas spiediena – jūs lemjat mierīgi.",
+    "steps": [
+      {
+        "title": "Zvans vai atzvans",
+        "text": "Sazinieties ar mums – vai arī mēs jums piezvanīsim ērtā laikā."
+      },
+      {
+        "title": "Īsa saruna",
+        "text": "Uzklausām, noskaidrojam vajadzības un parādām iespējas ar plusiem un mīnusiem."
+      },
+      {
+        "title": "Skaidra apkalpošana",
+        "text": "Ieviešana un pastāvīga uzturēšana – partnerībā un pārredzami."
+      }
+    ],
+    "cta_h2": "Vienkārši piezvaniet – pingvīns priecāsies",
+    "cta_text": "Bezmaksas un bez saistībām. Parādīsim iespējas un izmaksas – lēmums ir jūsu.",
+    "cta_contact_btn": "Kontakti un sasniedzamība"
+  },
+  "security": {
+    "title": "IT drošība | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communication IT drošība: ugunsmūri, VPN, antivīruss, piekļuves kontrole un apmācības Austrumaustrijā.",
+    "kicker": "IT drošība",
+    "h1": "IT drošība",
+    "lead": "Jo digitālā drošība šodien ir tikpat svarīga kā ieejas durvju atslēga.",
+    "illu_alt": "Ilustrācija: durvis ar aizsargvairogu un atslēgas caurumu",
+    "quote": "Laba slēdzene sargā tikai tad, kad tā ir aizslēgta.",
+    "story_p1": "Digitālajā pasaulē ir tāpat. Jūs neatstātu durvis vaļā – kāpēc pieļaut kompromisus IT drošībā?",
+    "story_p2": "Mēs gādājam, lai neviens nemanīti neiekļūtu pa jūsu digitālajām durvīm un logiem. Ugunsmūri, antivīrusu aizsardzība un droša piekļuve: nekas netiek atstāts nejaušībai. Regulāri un izsekojami pārbaudām, uzraugām un aizsargājam.",
+    "story_strong": "Lai jūsu uzņēmums netiktu pārsteigts, bet būtu aizsargāts.",
+    "services_kicker": "Pakalpojumi",
+    "services_h2": "Mūsu IT drošības pakalpojumi",
+    "cards": [
+      {
+        "title": "Ugunsmūru pārvaldība un uzraudzība",
+        "text": "Regulāras pārbaudes uzbrukumu atklāšanai un atvairīšanai – lai ielaušanās mēģinājumus pamanītu laikus."
+      },
+      {
+        "title": "VPN piekļuves kontrole",
+        "text": "Drošs attālinātais darbs un izsekojama piekļuve – kurš un kad drīkst pieslēgties?"
+      },
+      {
+        "title": "Antivīruss un ierīču aizsardzība",
+        "text": "Regulāras pārbaudes lokāli un tīklā. Visu ierīču monitorings."
+      },
+      {
+        "title": "Komutatori un piekļuves aizsardzība",
+        "text": "Portu aizsardzība un mūsdienīga piekļuves kontrole (piem., žetons vai karte) – tikai pilnvarotām personām."
+      },
+      {
+        "title": "Ugunsmūri un vārtejas",
+        "text": "Maršrutētāji, vārtejas un ugunsmūru sistēmas ar surogātpasta filtru un papildu drošības moduļiem."
+      },
+      {
+        "title": "VPN, starpniekserveri un filtri",
+        "text": "Droši savienojumi, tīmekļa filtri un nodalītas pārlūkošanas vides – skaidri dokumentēts."
+      },
+      {
+        "title": "Drošības apmācības",
+        "text": "Saprotamas un praktiskas – jo cilvēciskais faktors bieži ir vājākais posms."
+      },
+      {
+        "title": "Slodzes balansēšana un rezervēšana",
+        "text": "Vairāki interneta pieslēgumi augstai pieejamībai, ja viena līnija nedarbojas."
+      }
+    ],
+    "cta_h2": "Pārbaudiet savu IT drošību jau tagad",
+    "cta_text": "Bez saistībām. Konfidenciāli. Saprotami. Lai jūs varētu gulēt mierīgi.",
+    "cta_call": "Zvanīt",
+    "cta_contact": "Kontakti"
+  },
+  "administration": {
+    "title": "IT administrēšana | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communication IT administrēšana: sistēmu uzraudzība, apkope, atjauninājumi, rezerves kopijas, tīkls un licences Austrumaustrijā.",
+    "kicker": "IT administrēšana",
+    "h1": "IT administrēšana",
+    "lead": "Stabilitāte, drošība un efektivitāte – lai varētu koncentrēties uz pamatdarbību.",
+    "illu_alt": "Ilustrācija: serveris ar zobratu un uzraudzības līkni",
+    "quote": "Esat svarīga projekta vidū – un pēkšņi sistēma apstājas.",
+    "story_p1": "Dīkstāve, kas nevienam nav vajadzīga. Mūsdienu uzņēmējdarbībā strādājoša IT ir izšķiroša. Mūsu administrēšana gādā, lai sistēmas ne tikai darbotos, bet tiktu preventīvi uzturētas.",
+    "story_strong": "Mēs nepamācām, bet atbalstām jūs. Rīkojamies, pirms rodas problēmas.",
+    "services_kicker": "Pakalpojumi",
+    "services_h2": "Mūsu IT administrēšanas pakalpojumi",
+    "cards": [
+      {
+        "title": "Sistēmu uzraudzība",
+        "text": "Agrīna kļūmju un traucējumu atklāšana – bieži reaģējam, pirms kaut ko pamanāt."
+      },
+      {
+        "title": "Apkope un atjauninājumi",
+        "text": "Vienmēr aktuāli drošības un veiktspējas ziņā."
+      },
+      {
+        "title": "Tīkla un piekļuves pārvaldība",
+        "text": "Sakārtota lietotāju pārvaldība un jutīgu datu aizsardzība."
+      },
+      {
+        "title": "Resursu pārvaldība",
+        "text": "Optimāla krātuves un noslodzes izmantošana – bez liekiem sastrēgumiem."
+      },
+      {
+        "title": "Temperatūras kontrole",
+        "text": "Aizsardzība pret aparatūras bojājumiem pārkaršanas dēļ serveru telpās un skapjos."
+      },
+      {
+        "title": "Joslas platuma uzraudzība",
+        "text": "Lai internets nekļūtu par bremzi – laikus pamanām pārslodzi."
+      },
+      {
+        "title": "Drošības koncepcijas un rezerves kopijas",
+        "text": "Aizsardzība pret datu zudumu, uzbrukumiem un dīkstāvi – rezerves kopijas, kas patiešām strādā."
+      },
+      {
+        "title": "Programmatūra un licences",
+        "text": "Kārtība un skaidrība izmantotajās programmās un licencēs."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Nav negaidītu pārtraukumu",
+        "text": "Preventīva apkope pastāvīgas ugunsgrēku dzēšanas vietā."
+      },
+      {
+        "title": "Nav slēptu izmaksu",
+        "text": "Caurspīdīga vienošanās – vienmēr zināt, par ko maksājat."
+      },
+      {
+        "title": "Nav izšķērdēta laika",
+        "text": "Viena kontaktpersona, skaidri ceļi, ātra orientēšanās."
+      }
+    ],
+    "note": "Individuāli pielāgota IT administrēšana – bez stingrām paketēm. Caurspīdīgi un godīgi.",
+    "cta_h2": "Saņemiet neobligātu konsultāciju",
+    "cta_text": "Uzņēmumiem, kas sagaida vairāk nekā tikai «IT, kas kaut kā darbojas».",
+    "cta_call": "Zvanīt",
+    "cta_contact": "Kontakti"
+  },
+  "references": {
+    "title": "Atsauksmes | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communication atsauksmes: ilgstoša sadarbība ar uzņēmumiem un organizācijām Austrijā.",
+    "kicker": "Atsauksmes",
+    "h1": "Atsauksmes",
+    "lead": "Ilgtermiņa attiecības ar klientiem – uzticība, ko apliecina rezultāti.",
+    "illu_alt": "Ilustrācija: savienotas mājas paugurainā ainavā",
+    "note": "Daudzi citi reģiona uzņēmumi un privātklienti – bieži jau gadu desmitiem.",
+    "cta_h2": "Vai vēlaties pievienoties šim sarakstam?",
+    "cta_text": "Zvaniet mums – bez saistībām pārrunāsim, kā varam palīdzēt.",
+    "cta_contact": "Kontakti"
+  },
+  "partner": {
+    "title": "Partneri | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communication partneri: Malama IT – papildinoši IT pakalpojumi ar skaidru koordināciju un vienu kontaktpersonu.",
+    "kicker": "Partneri",
+    "h1": "Partneri",
+    "lead": "Sadarbība ar pārbaudītiem tehnoloģiju un pakalpojumu partneriem – stipra tīkla priekšrocība.",
+    "illu_alt": "Ilustrācija: divi savienoti ķēdes posmi",
+    "malama_kicker": "Partneris",
+    "malama_text": "Mūsu partneris papildinošiem IT pakalpojumiem. Kopā sedzam vajadzības ārpus ikdienas – ar skaidru koordināciju un vienu kontaktpersonu jums.",
+    "malama_cta": "Apmeklēt malama.at",
+    "cta_h2": "Interesē partnerība?",
+    "cta_text": "Sazinieties ar mums pa tālruni vai e-pastu.",
+    "cta_call": "Zvanīt",
+    "cta_contact": "Kontakti"
+  },
+  "contact": {
+    "title": "Kontakti | Penguin Power Communication",
+    "meta_desc": "Sazinieties ar Penguin Power Communication – forma ar aizsardzību pret botiem, tālrunis vai e-pasts. Ing. Wolfgang Preier, Austrumaustrija.",
+    "kicker": "Kontakti",
+    "h1_classic": "Kontakti",
+    "h1_warm": "Parunāsim par to.",
+    "lead": "Pieprasiet atzvanu ar formu – vai zvaniet un rakstiet e-pastu tieši.",
+    "illu_alt": "Ilustrācija: vēstule, tālrunis un runas burbulis",
+    "form_h2": "Nosūtīt ziņu",
+    "form_intro": "Īsi uzrakstiet, par ko ir runa – sazināsimies personīgi.",
+    "label_name": "Vārds, uzvārds *",
+    "label_email": "E-pasts *",
+    "label_phone": "Tālrunis (neobligāti)",
+    "label_topic": "Tēma",
+    "topic_callback": "Atzvans",
+    "topic_security": "Drošība",
+    "topic_administration": "Administrēšana",
+    "topic_other": "Cits",
+    "label_message": "Ziņa *",
+    "privacy_before_link": "Esmu iepazinies(-usies) ar ",
+    "privacy_link_text": "privātuma paziņojumu",
+    "privacy_after_link": " un piekrītu manu datu apstrādei pieprasījuma izskatīšanai. *",
+    "altcha_label": "Es neesmu robots",
+    "altcha_verifying": "Pārbauda…",
+    "altcha_verified": "Apstiprināts",
+    "altcha_error": "Pārbaude neizdevās – pārbaudiet API",
+    "submit_btn": "Nosūtīt ziņu",
+    "privacy_note": "Pašmitināta aizsardzība pret botiem (ALTCHA) – bez izsekošanas sīkdatnēm.",
+    "aside_aria": "Tiešais kontakts",
+    "card_phone": "Tālrunis",
+    "card_email": "E-pasts",
+    "card_location": "Atrašanās vieta",
+    "card_person": "Kontaktpersona",
+    "js": {
+      "privacy_unchecked": "Lūdzu, apstipriniet piekrišanu privātuma paziņojumam.",
+      "altcha_incomplete": "Lūdzu, pabeidziet botu pārbaudi (atzīmējiet un sagaidiet «Apstiprināts»).",
+      "sending": "Sūta …",
+      "sent_ok": "Paldies! Jūsu ziņa ir saņemta. Sazināsimies personīgi.",
+      "network_error": "Tīkla kļūda. Pārbaudiet savienojumu vai piezvaniet mums.",
+      "send_failed_generic": "Nosūtīšana neizdevās. Mēģiniet vēlāk.",
+      "err_captcha_failed": "Botu pārbaude neizdevās. Pārlādējiet lapu un mēģiniet vēlreiz.",
+      "err_rate_limited": "Pārāk daudz mēģinājumu. Lūdzu, uzgaidiet brīdi.",
+      "err_too_fast": "Lūdzu, nosūtiet formu nedaudz lēnāk.",
+      "err_form_expired": "Formas derīguma termiņš beidzies. Pārlādējiet lapu.",
+      "err_privacy_required": "Nepieciešama piekrišana datu apstrādei.",
+      "err_send_failed": "Sūtīšana īslaicīgi nav pieejama. Piezvaniet vai rakstiet e-pastu.",
+      "err_invalid_email": "Lūdzu, ievadiet derīgu e-pasta adresi.",
+      "err_invalid_message": "Lūdzu, ievadiet ziņu.",
+      "err_invalid_name": "Lūdzu, ievadiet savu vārdu.",
+      "err_forbidden": "Pieprasījums no šīs izcelsmes nav atļauts (allowed_origins).",
+      "help_http_prefix": "Botu pārbaude: API atbildēja ar HTTP ",
+      "help_http_suffix": ". Pārbaudiet ppc-contact un /api/ maršrutēšanu.",
+      "help_not_json": "Botu pārbaude: /api/altcha/challenge neatgriež JSON.",
+      "help_incomplete_json": "Botu pārbaude: nepilnīgs izaicinājuma JSON.",
+      "help_unreachable": "Botu pārbaude: /api/altcha/challenge nav sasniedzams."
+    }
+  },
+  "imprint": {
+    "title": "Rekvizīti un Privātums | Penguin Power Communication",
+    "meta_desc": "Penguin Power Communication (Ing. Wolfgang Preier, Pilgersdorf) rekvizīti un privātuma politika.",
+    "kicker": "Juridiskā informācija",
+    "h1": "Rekvizīti un Privātums",
+    "imprint_h2": "Rekvizīti",
+    "owner_label": "Īpašnieks:",
+    "country": "Austrija",
+    "phone_label": "Tālrunis:",
+    "email_label": "E-pasts:",
+    "website_label": "Tīmekļa vietne:",
+    "vat_line": "PVN numurs (UID): ATU44653709",
+    "business_line": "Darbības joma: IT pakalpojumu sniegšana un tirdzniecība ar datortehnikas piederumiem",
+    "chamber_line": "Burgenlandes Ekonomikas kameras biedrs (Wirtschaftskammer Burgenland)",
+    "authority_line": "Uzraudzības iestāde: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Piemērojamie tiesību akti: Austrijas komerclikums / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Strīdu izšķiršana tiešsaistē: Eiropas Komisija nodrošina ODR platformu: ",
+    "odr_after": ". Mums nav pienākuma un neplānojam piedalīties patērētāju strīdu izšķiršanas procedūrās.",
+    "privacy_h2": "Privātuma politika",
+    "controller_intro": "Datu pārzinis šajā tīmekļa vietnē:",
+    "contact_data_p": "Personas dati tiek apstrādāti, kad sazināties ar mums pa tālruni, e-pastu vai ar kontaktformas starpniecību.",
+    "form_h3": "Kontaktforma",
+    "form_p": "Ar formu apkopojam vārdu, e-pastu, neobligātu tālruni, tēmu un ziņu, kā arī tehniskos drošības datus (piem., laika zīmogu, botu pārbaudi). Pārbaude izmanto pašmitinātu ALTCHA (proof-of-work) bez izsekošanas sīkdatnēm un bez nodošanas trešajām pusēm. Ziņa tiek piegādāta caur mūsu pasta savienotāju (M-Con), kur tā var tikt īslaicīgi saglabāta piegādes nodrošināšanai.",
+    "purpose_h3": "Mērķi un tiesiskais pamats",
+    "purpose_items": [
+      "Jūsu pieprasījumu izskatīšana un pirmslīguma darbības (VDAR 6. p. 1. d. b p.)",
+      "Piekrišana formas datu apstrādei (VDAR 6. p. 1. d. a p.) – atsaucama",
+      "Vietnes darbība un drošība (servera žurnāli, aizsardzība pret ļaunprātīgu izmantošanu) leģitīmo interešu pamatojumā (VDAR 6. p. 1. d. f p.)"
+    ],
+    "hosting_h3": "Mitināšana un žurnālfaili",
+    "hosting_p": "Apmeklējot vietni, tehniski nepieciešamie savienojuma dati (IP adrese, laiks, skatītā lapa, pārlūks) var tikt ierakstīti servera žurnālos stabilitātei un drošībai; tie parasti īsā laikā tiek dzēsti vai anonimizēti.",
+    "fonts_h3": "Fonti",
+    "fonts_p": "Fonti tiek ielādēti no Bunny Fonts (bunny.net), kā rezultātā jūsu IP adrese var tikt nosūtīta pakalpojuma sniedzējam. Pārlūkā varat atspējot tīmekļa fontus, tad tiks izmantots sistēmas fonts.",
+    "cookies_h3": "Sīkdatnes un izsekošana",
+    "cookies_p_before": "Izsekošanas vai mārketinga sīkdatnes netiek izmantotas. Tēmas un valodas iestatījumu saglabāšanai tiek izmantota tikai pārlūka lokālā krātuve (",
+    "cookies_p_after": ") bez datu nosūtīšanas mums.",
+    "retention_h3": "Glabāšanas ilgums",
+    "retention_p": "E-pasta un tālruņa pieprasījumus glabājam tikai tik ilgi, cik nepieciešams apstrādei un likumā noteiktajai glabāšanai.",
+    "rights_h3": "Jūsu tiesības",
+    "rights_items": [
+      "Piekļuve, labošana, dzēšana un apstrādes ierobežošana",
+      "Datu pārnesamība",
+      "Iebildumi pret apstrādi uz leģitīmo interešu pamata"
+    ],
+    "rights_dsb_before": "Sūdzība Austrijas Datu aizsardzības iestādē (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Jautājumu gadījumā par datu aizsardzību sazinieties ar mums, izmantojot iepriekš norādīto kontaktinformāciju."
+  },
+  "notfound": {
+    "title": "Lapa nav atrasta | Penguin Power Communication",
+    "meta_desc": "Diemžēl šī lapa neeksistē.",
+    "kicker": "Kļūda 404",
+    "h1_classic": "404 – Lapa nav atrasta",
+    "h1_warm": "Lapa nav atrasta",
+    "text": "Pingvīns meklēja visur, bet šīs lapas šeit nav. Atgriezieties sākumlapā vai vienkārši piezvaniet.",
+    "btn_home": "Uz sākumlapu",
+    "btn_call": "Zvanīt"
+  }
+}

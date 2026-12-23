@@ -1,6 +1,6 @@
 # Design „Warm“ – theweb2/
 
-Stand: 2026-12-03 · Entwurfsversion 0.2.0.1 (basiert auf Inhalten von 0.1.1.10)
+Stand: 2026-12-23 · Aktuelle Version: siehe `VERSION` (`0.2.0.4`, mehrsprachig in 22 EU-Sprachen)
 
 Neues, eigenständiges Web im Ordner `theweb2/`. Das bisherige `theweb/` bleibt unverändert.
 Reines statisches HTML/CSS/JS – kein Build auf dem Server nötig.
@@ -48,7 +48,6 @@ Server-seitig ist **keine** Änderung nötig. `.htaccess`, `_headers`, `.well-kn
 Inhalt von `theweb2/` statt `theweb/` nach Seda/Webroot deployen.
 Lokal testen: `cd theweb2 && python -m http.server 8000`.
 
-## Seiten-Generator
+## Seiten-Generator (seit 0.2.0.4)
 
-Die HTML-Dateien wurden einmalig aus einer gemeinsamen Vorlage erzeugt (Header/Footer identisch auf allen Seiten).
-Änderungen können direkt in den HTML-Dateien erfolgen.
+Alle 22 Sprachverzeichnisse (`cs/` … `sv/`), die Root-Weiterleitungen und `sitemap.xml` werden gemeinsam für `theweb/` und `theweb2/` aus `i18n/*.json` durch `go run ./scripts/build-site.go` erzeugt und validiert – Details siehe [`MEHRSPRACHIGKEIT.md`](MEHRSPRACHIGKEIT.md).

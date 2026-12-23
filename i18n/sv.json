@@ -1,0 +1,358 @@
+{
+  "code": "sv",
+  "og_locale": "sv_SE",
+  "native_name": "Svenska",
+  "english_name": "Swedish",
+  "common": {
+    "skip_to_content": "Hoppa till innehållet",
+    "nav_aria": "Huvudnavigering",
+    "logo_aria": "Penguin Power Communication – Startsida",
+    "nav_home": "Start",
+    "nav_security": "Säkerhet",
+    "nav_administration": "Administration",
+    "nav_references": "Referenser",
+    "nav_partner": "Partner",
+    "nav_contact": "Kontakt",
+    "call_now_title": "Ring nu",
+    "call_aria_prefix": "Ring:",
+    "theme_dark_aria": "Aktivera mörkt läge",
+    "theme_light_aria": "Aktivera ljust läge",
+    "menu_open_aria": "Öppna meny",
+    "menu_close_aria": "Stäng meny",
+    "lang_switcher_aria": "Välj språk",
+    "breadcrumb_aria": "Brödsmulor",
+    "footer_tagline_short": "IT-tjänster · Östra Österrike",
+    "footer_tagline_long": "Ing. Wolfgang Preier · personlig IT-partner för administration och säkerhet i östra Österrike.",
+    "footer_pages": "Sidor",
+    "footer_legal": "Juridiskt",
+    "footer_imprint": "Företagsuppgifter",
+    "footer_privacy": "Integritet",
+    "jsonld_description": "Personlig IT-leverantör i östra Österrike – Administration och säkerhet.",
+    "area_served": "Östra Österrike"
+  },
+  "home": {
+    "title_classic": "Penguin Power Communication | IT som fungerar",
+    "title_warm": "Penguin Power Communication – IT-administration & säkerhet i östra Österrike",
+    "meta_desc": "Personlig IT-leverantör i östra Österrike: IT-säkerhet och administration utan fackspråk. Ing. Wolfgang Preier – pålitlig i över 20 år.",
+    "eyebrow": "IT-leverantör · Östra Österrike",
+    "hero_h1_before": "IT som ",
+    "hero_h1_accent": "fungerar",
+    "hero_h1_after": " – med personlig omsorg i östra Österrike.",
+    "hero_lead": "Säkerhet och administration utan krångligt teknikspråk. Pålitlig, förutseende och lätt att nå – i över 20 år.",
+    "btn_call": "Ring",
+    "btn_callback": "Be om återuppringning",
+    "btn_services": "Se tjänster",
+    "trust_years": "års erfarenhet",
+    "trust_contact": "fast kontaktperson",
+    "trust_costs": "dolda kostnader",
+    "penguin_alt": "PPC-pingvinen – din vänliga IT-följeslagare",
+    "float1_title": "Skyddad & övervakad",
+    "float1_sub": "Planerad säkerhet",
+    "float2_title": "En kontaktperson",
+    "float2_sub": "Tydliga besked",
+    "services_kicker": "Tjänster",
+    "services_h2": "Det här tar vi hand om åt dig",
+    "services_lead": "Två tydliga fokusområden – så att din IT rullar på och du kan fokusera på verksamheten.",
+    "service_sec_title": "Säkerhet",
+    "service_sec_text": "Skydd mot virus, obehörig åtkomst och avbrott – begripligt förklarat och pålitligt skött.",
+    "service_admin_title": "Administration",
+    "service_admin_text": "Underhåll, uppdateringar, säkerhetskopior och nätverk – vi agerar innan något hakar upp sig.",
+    "learn_more": "Läs mer",
+    "compare_kicker": "Skillnaden",
+    "compare_h2": "Skillnaden du märker",
+    "compare_lead": "Mindre frustration, mer klarhet – så ska IT kännas.",
+    "compare_bad_title": "Alltför vanligt",
+    "compare_bad_items": [
+      "Bortförklaringar från ett försök till nästa",
+      "Facktermer som ingen förstår",
+      "Oväntade tilläggskostnader"
+    ],
+    "compare_good_title": "Hos PPC",
+    "compare_good_items": [
+      "Tydliga besked och en fast kontaktperson",
+      "Förklaringar på vanlig svenska – utan fikonspråk",
+      "Transparenta priser – inga resekostnader i östra Österrike"
+    ],
+    "steps_kicker": "I tre steg",
+    "steps_h2": "Så kommer vi igång tillsammans",
+    "steps_lead": "Enkelt och utan säljtryck – du bestämmer i lugn och ro.",
+    "steps": [
+      {
+        "title": "Samtal eller återuppringning",
+        "text": "Du hör av dig – eller så ringer vi upp på en tid som passar dig."
+      },
+      {
+        "title": "Kort samtal",
+        "text": "Vi lyssnar, ringar in behovet och visar alternativ med för- och nackdelar."
+      },
+      {
+        "title": "Tydlig förvaltning",
+        "text": "Genomförande och löpande skötsel – i partnerskap och med full insyn."
+      }
+    ],
+    "cta_h2": "Ring bara – pingvinen blir glad",
+    "cta_text": "Kostnadsfritt och helt utan förpliktelser. Vi visar alternativ och kostnader – du väljer.",
+    "cta_contact_btn": "Kontakt & tillgänglighet"
+  },
+  "security": {
+    "title": "IT-säkerhet | Penguin Power Communication",
+    "meta_desc": "IT-säkerhet från Penguin Power Communication: brandvägg, VPN, antivirusskydd, åtkomstkontroll och utbildning i östra Österrike.",
+    "kicker": "IT-säkerhet",
+    "h1": "IT-säkerhet",
+    "lead": "För att digital säkerhet idag är lika viktig som nyckeln till ytterdörren.",
+    "illu_alt": "Illustration: dörr med skyddssköld och nyckelhål",
+    "quote": "Ett bra lås skyddar bara när det faktiskt är låst.",
+    "story_p1": "I den digitala världen är det likadant. Du skulle inte lämna en dörr vidöppen – varför kompromissa med IT-säkerheten?",
+    "story_p2": "Vi ser till att ingen smyger obemärkt genom dina digitala dörrar och fönster. Brandväggar, virusskydd och säker åtkomst – inget lämnas åt slumpen. Vi kontrollerar, övervakar och säkrar regelbundet och spårbart.",
+    "story_strong": "Så att ditt företag inte överraskas, utan är skyddat.",
+    "services_kicker": "Tjänster",
+    "services_h2": "Våra tjänster inom IT-säkerhet",
+    "cards": [
+      {
+        "title": "Brandväggshantering & övervakning",
+        "text": "Regelbundna kontroller för att upptäcka och avvärja intrångsförsök i tid."
+      },
+      {
+        "title": "VPN-åtkomstkontroll",
+        "text": "Säkra distansarbetsplatser och spårbar åtkomst – vem får komma in och när?"
+      },
+      {
+        "title": "Virus- & enhetsskydd",
+        "text": "Regelbundna kontroller lokalt och i nätverket. Övervakning av alla enheter."
+      },
+      {
+        "title": "Switchar & åtkomstskydd",
+        "text": "Portsäkerhet och modern åtkomstkontroll (t.ex. token eller bricka) – bara behöriga släpps in."
+      },
+      {
+        "title": "Brandväggar & gateways",
+        "text": "Routrar, gateways och brandväggssystem inklusive skräppostfilter och extra skydd."
+      },
+      {
+        "title": "VPN, proxy & filter",
+        "text": "Säkra förbindelser, webbfilter och separerade surfmiljöer – tydligt dokumenterade."
+      },
+      {
+        "title": "Säkerhetsutbildningar",
+        "text": "Begripliga och praktiska – eftersom människan ofta är den lättaste vägen in."
+      },
+      {
+        "title": "Lastbalansering & redundans",
+        "text": "Dubbla internetförbindelser för hög tillgänglighet om en lina går ner."
+      }
+    ],
+    "cta_h2": "Låt oss granska din IT-säkerhet nu",
+    "cta_text": "Förutsättningslöst. Konfidentiellt. Begripligt. Så att du kan sova lugnt.",
+    "cta_call": "Ring",
+    "cta_contact": "Kontakt"
+  },
+  "administration": {
+    "title": "IT-administration | Penguin Power Communication",
+    "meta_desc": "IT-administration från Penguin Power Communication: systemövervakning, underhåll, uppdateringar, backup, nätverk och licenser i östra Österrike.",
+    "kicker": "IT-administration",
+    "h1": "IT-administration",
+    "lead": "Stabilitet, säkerhet och effektivitet – så att du kan fokusera på kärnverksamheten.",
+    "illu_alt": "Illustration: server med kugghjul och övervakningskurva",
+    "quote": "Du är mitt i ett viktigt projekt – och plötsligt strejkar systemet.",
+    "story_p1": "Ett avbrott som ingen vill ha. I dagens arbetsliv är fungerande IT affärskritisk. Vår administration ser till att dina system inte bara rullar, utan sköts proaktivt.",
+    "story_strong": "Vi skriver inte på näsan, utan går bredvid dig. Vi tar hand om det innan problem uppstår.",
+    "services_kicker": "Tjänster",
+    "services_h2": "Våra administrativa IT-tjänster",
+    "cards": [
+      {
+        "title": "Systemövervakning",
+        "text": "Tidig upptäckt av fel och avbrott – ofta är vi redan på plats innan du märker något."
+      },
+      {
+        "title": "Underhåll & uppdateringar",
+        "text": "Alltid uppdaterat vad gäller säkerhet och prestanda."
+      },
+      {
+        "title": "Nätverks- & behörighetshantering",
+        "text": "Strukturerad användarhantering och skydd av känsliga uppgifter."
+      },
+      {
+        "title": "Resurshantering",
+        "text": "Optimal lagring och belastning – utan onödiga flaskhalsar."
+      },
+      {
+        "title": "Temperaturkontroll",
+        "text": "Skydd mot hårdvaruskador från överhettning i serverrum och rackskåp."
+      },
+      {
+        "title": "Bandbreddsövervakning",
+        "text": "Så att internet inte blir en bromskloss – upptäck trånga sektorer i tid."
+      },
+      {
+        "title": "Säkerhetskoncept & backuper",
+        "text": "Skydd mot dataförlust, attacker och driftstopp – säkerhetskopior som verkligen fungerar."
+      },
+      {
+        "title": "Programvara & licenser",
+        "text": "Ordning och reda på installerade program och licenser."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Inga oväntade avbrott",
+        "text": "Förebyggande underhåll istället för ständig brandsläckning."
+      },
+      {
+        "title": "Inga dolda kostnader",
+        "text": "Transparent avstämning – du vet alltid vad du betalar för."
+      },
+      {
+        "title": "Ingen bortkastad tid",
+        "text": "En kontaktperson, korta beslutsvägar, snabb överblick."
+      }
+    ],
+    "note": "Skräddarsydd IT-administration – utan stela paketlösningar. Transparent och rättvist.",
+    "cta_h2": "Få förutsättningslös rådgivning nu",
+    "cta_text": "För företag som förväntar sig mer än ”IT som funkar någorlunda”.",
+    "cta_call": "Ring",
+    "cta_contact": "Kontakt"
+  },
+  "references": {
+    "title": "Referenser | Penguin Power Communication",
+    "meta_desc": "Referenser för Penguin Power Communication: långvariga kundrelationer med företag och organisationer i Österrike.",
+    "kicker": "Referenser",
+    "h1": "Referenser",
+    "lead": "Långvariga kundrelationer – förtroende genom resultat.",
+    "illu_alt": "Illustration: sammankopplade hus i ett kuperat landskap",
+    "note": "Många fler företag och privatkunder i regionen – ofta i årtionden.",
+    "cta_h2": "Vill du också finnas med på listan?",
+    "cta_text": "Ring oss – vi går förutsättningslöst igenom hur vi kan stötta er.",
+    "cta_contact": "Kontakt"
+  },
+  "partner": {
+    "title": "Partner | Penguin Power Communication",
+    "meta_desc": "Partner till Penguin Power Communication: Malama IT – kompletterande IT-tjänster med tydlig samordning och en kontaktperson.",
+    "kicker": "Partner",
+    "h1": "Partner",
+    "lead": "Samarbete med utvalda teknik- och servicepartner – så att du drar nytta av starka nätverk.",
+    "illu_alt": "Illustration: två sammankopplade kedjelänkar",
+    "malama_kicker": "Partner",
+    "malama_text": "Vår partner för kompletterande IT-tjänster. Tillsammans täcker vi behov som går bortom vardagen – med tydlig samordning och en enda kontaktperson för dig.",
+    "malama_cta": "Besök malama.at",
+    "cta_h2": "Intresserad av ett partnerskap?",
+    "cta_text": "Hör gärna av dig via telefon eller e-post.",
+    "cta_call": "Ring",
+    "cta_contact": "Kontakt"
+  },
+  "contact": {
+    "title": "Kontakt | Penguin Power Communication",
+    "meta_desc": "Kontakta Penguin Power Communication – formulär med botskydd, telefon eller e-post. Ing. Wolfgang Preier, östra Österrike.",
+    "kicker": "Kontakt",
+    "h1_classic": "Kontakt",
+    "h1_warm": "Låt oss prata om det.",
+    "lead": "Be om återuppringning via formuläret – eller ring eller mejla oss direkt.",
+    "illu_alt": "Illustration: brev, telefon och pratbubbla",
+    "form_h2": "Skicka meddelande",
+    "form_intro": "Skriv kort vad det gäller – vi återkommer personligen.",
+    "label_name": "Namn *",
+    "label_email": "E-post *",
+    "label_phone": "Telefon (valfritt)",
+    "label_topic": "Ämne",
+    "topic_callback": "Återuppringning",
+    "topic_security": "Säkerhet",
+    "topic_administration": "Administration",
+    "topic_other": "Övrigt",
+    "label_message": "Meddelande *",
+    "privacy_before_link": "Jag har läst ",
+    "privacy_link_text": "integritetspolicyn",
+    "privacy_after_link": " och samtycker till att mina uppgifter behandlas för att hantera min förfrågan. *",
+    "altcha_label": "Jag är inte en robot",
+    "altcha_verifying": "Kontrollerar…",
+    "altcha_verified": "Verifierad",
+    "altcha_error": "Verifiering misslyckades – kontrollera API",
+    "submit_btn": "Skicka meddelande",
+    "privacy_note": "Eget botskydd (ALTCHA) – helt utan spårningscookies.",
+    "aside_aria": "Direktkontakt",
+    "card_phone": "Telefon",
+    "card_email": "E-post",
+    "card_location": "Plats",
+    "card_person": "Kontaktperson",
+    "js": {
+      "privacy_unchecked": "Godkänn integritetspolicyn för att fortsätta.",
+      "altcha_incomplete": "Slutför botkontrollen (kryssa i rutan och vänta på ”Verifierad”).",
+      "sending": "Skickar …",
+      "sent_ok": "Tack! Ditt meddelande har tagits emot. Vi återkommer personligen.",
+      "network_error": "Nätverksfel. Kontrollera anslutningen eller ring oss.",
+      "send_failed_generic": "Det gick inte att skicka. Försök igen senare.",
+      "err_captcha_failed": "Botkontrollen misslyckades. Ladda om sidan och försök igen.",
+      "err_rate_limited": "För många försök. Vänta en stund.",
+      "err_too_fast": "Skicka formuläret lite långsammare.",
+      "err_form_expired": "Formuläret har löpt ut. Ladda om sidan.",
+      "err_privacy_required": "Samtycke till databehandling krävs.",
+      "err_send_failed": "Utskick tillfälligt otillgängligt. Ring eller skicka e-post.",
+      "err_invalid_email": "Ange en giltig e-postadress.",
+      "err_invalid_message": "Skriv ett meddelande.",
+      "err_invalid_name": "Ange ditt namn.",
+      "err_forbidden": "Begäran från denna origin är inte tillåten (allowed_origins).",
+      "help_http_prefix": "Botkontroll: API svarade med HTTP ",
+      "help_http_suffix": ". Kontrollera ppc-contact och /api/-routing.",
+      "help_not_json": "Botkontroll: /api/altcha/challenge returnerar inte JSON.",
+      "help_incomplete_json": "Botkontroll: ofullständig challenge-JSON.",
+      "help_unreachable": "Botkontroll: /api/altcha/challenge kan inte nås."
+    }
+  },
+  "imprint": {
+    "title": "Företagsuppgifter & Integritet | Penguin Power Communication",
+    "meta_desc": "Företagsuppgifter och integritetspolicy för Penguin Power Communication, Ing. Wolfgang Preier, Pilgersdorf.",
+    "kicker": "Juridiskt",
+    "h1": "Företagsuppgifter & Integritet",
+    "imprint_h2": "Företagsuppgifter",
+    "owner_label": "Innehavare:",
+    "country": "Österrike",
+    "phone_label": "Telefon:",
+    "email_label": "E-post:",
+    "website_label": "Webbplats:",
+    "vat_line": "Momsregistreringsnummer (UID): ATU44653709",
+    "business_line": "Verksamhet: IT-tjänster samt handel med datortillbehör",
+    "chamber_line": "Medlem i Wirtschaftskammer Burgenland",
+    "authority_line": "Tillsynsmyndighet: Bezirkshauptmannschaft Oberpullendorf",
+    "law_prefix": "Tillämpliga föreskrifter: Österrikisk näringslag / Gewerbeordnung (",
+    "law_suffix": ")",
+    "odr_before": "Tvistlösning online: Europeiska kommissionen tillhandahåller en plattform för tvistlösning online (ODR): ",
+    "odr_after": ". Vi är varken skyldiga eller beredda att delta i tvistlösningsförfaranden inför konsumenttvistnämnd.",
+    "privacy_h2": "Integritetspolicy",
+    "controller_intro": "Personuppgiftsansvarig för denna webbplats:",
+    "contact_data_p": "Personuppgifter behandlas när du kontaktar oss via telefon, e-post eller kontaktformuläret.",
+    "form_h3": "Kontaktformulär",
+    "form_p": "Via formuläret samlar vi in namn, e-post, valfritt telefonnummer, ämne och meddelande samt tekniska skyddsdata (t.ex. tidsstämpel, botkontroll). Botkontrollen använder egenhostad ALTCHA (proof-of-work) utan spårningscookies eller överföring till tredje part. Meddelandet levereras via vår e-postkoppling (M-Con) och kan lagras kortvarigt för leverans och spårbarhet.",
+    "purpose_h3": "Ändamål och rättslig grund",
+    "purpose_items": [
+      "Hantering av dina förfrågningar och avtalsförberedelser (art. 6.1 b GDPR)",
+      "Samtycke till formulärbehandling (art. 6.1 a GDPR) – kan återkallas",
+      "Drift och säkerhet för webbplatsen (serverloggar, missbruksskydd) baserat på berättigat intresse (art. 6.1 f GDPR)"
+    ],
+    "hosting_h3": "Drift och loggfiler",
+    "hosting_p": "Vid besök på webbplatsen kan tekniskt nödvändiga anslutningsuppgifter (IP-adress, tidpunkt, besökt sida, webbläsare) lagras i serverloggar för stabilitet och säkerhet och raderas eller anonymiseras normalt efter kort tid.",
+    "fonts_h3": "Typsnitt",
+    "fonts_p": "Typsnitt laddas via Bunny Fonts (bunny.net), varvid din IP-adress kan överföras till leverantören. Du kan inaktivera webbtypsnitt i webbläsaren så används ett systemtypsnitt.",
+    "cookies_h3": "Cookies & spårning",
+    "cookies_p_before": "Inga spårnings- eller marknadsföringscookies används. Endast webbläsarens lokala lagring (",
+    "cookies_p_after": ") används för att spara dina tema- och språkinställningar – utan överföring till oss.",
+    "retention_h3": "Lagringstid",
+    "retention_p": "Vi sparar e-post- och telefonförfrågningar så länge det krävs för hantering och lagstadgade lagringsskyldigheter.",
+    "rights_h3": "Dina rättigheter",
+    "rights_items": [
+      "Tillgång, rättelse, radering och begränsning av behandling",
+      "Dataportabilitet",
+      "Invändning mot behandling baserad på berättigat intresse"
+    ],
+    "rights_dsb_before": "Klagomål hos Österrikes dataskyddsmyndighet (",
+    "rights_dsb_after": ")",
+    "privacy_closing": "Vid frågor om dataskydd är du välkommen att kontakta oss via uppgifterna ovan."
+  },
+  "notfound": {
+    "title": "Sidan hittades inte | Penguin Power Communication",
+    "meta_desc": "Den här sidan finns tyvärr inte.",
+    "kicker": "Fel 404",
+    "h1_classic": "404 – Sidan hittades inte",
+    "h1_warm": "Sidan hittades inte",
+    "text": "Pingvinen har letat överallt, men den här sidan finns inte här. Gå tillbaka till startsidan eller ring oss.",
+    "btn_home": "Till startsidan",
+    "btn_call": "Ring"
+  }
+}
